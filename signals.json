@@ -1,9 +1,9 @@
 {
- "updated": "30 Nov 2026 20:40 IST",
+ "updated": "02 Dec 2026 03:57 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
- "scanned": 248,
+ "scanned": 249,
  "swing": [
   {
    "symbol": "LTTS",
@@ -88,7 +88,7 @@
    "t1": 406.89,
    "t2": 436.19,
    "rsi": 66.5,
-   "volx": 2.44,
+   "volx": 2.47,
    "rs": 1.3,
    "date": "2026-11-30",
    "news": ""
@@ -110,10 +110,10 @@
    "t1": 57031.92,
    "t2": 60963.83,
    "rsi": 69.9,
-   "volx": 6.78,
+   "volx": 6.79,
    "rs": 0.6,
    "date": "2026-11-30",
-   "news": "news+"
+   "news": ""
   },
   {
    "symbol": "HAL",
@@ -186,69 +186,38 @@
  "news": {
   "positive": [
    {
-    "symbol": "SIEMENS",
-    "score": 3.0,
-    "signal": "BUY WATCH",
-    "price": 3730.0,
-    "chg": 3.76,
-    "volx": 1.49,
-    "above20": true,
-    "news": [
-     {
-      "t": "Siemens Energy surges 8%, up 5th straight day; brokerages remain upbeat",
-      "l": "https://www.business-standard.com/markets/news/siemens-energy-surges-8-up-5th-straight-day-brokerages-remain-upbeat-126113000437_1.html",
-      "s": 2
-     },
-     {
-      "t": "Siemens Energy shares jump 8%, extend gains for third day; JPMorgan upgrades after results - CNBC TV18",
-      "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTGExcmdZNVZHT2tOUnpzdF9TYmtUNFBFaDNsbzk0a3JtcEdSV1lGamVPR0J2eXR2MHp3Z0lnNzBlZWdRdDEzMkRNTUtnd3A4YWVXMFo3MWFJMk9Nc1hRTDVqZzF0RHBoemJlRzJPcllxZGU3WUt0N3FyMldHRUpiOXJ3MzlDWFhXc2gtR1g3THhYZklIQ3dIU3dHbG83ZFRCa0R0OXBYb2xoUUx4RFNvaDFfdU5OX1lQRnNVb2hUSUNjcTBF0gHKAUFVX3lxTE90VUhxUU5zbjhRcmxfeEFSWnBMNG5ZcklZWFlGMnJaSWtDMXJlN1gyRlBldlFlbjZJZTBQZDNIbkVMREIzT2d2YmFEZzdSbURMYnhjMjRZaXB4UU5zb0R0UFdpdGQyaS1WNXB2T0V4bkJ1anRPWWxMdk8xa3ktUkFjT2hsRXBFRFRCQWpvUXFxODV2eUVKVFZYLWlVRkJENXZNR2h3RUM5MWNGYUZIOERKS3RCUS1SeVlJbmFMN0FvM2h0alBETklmRkE?oc=5",
-      "s": 2
-     },
-     {
-      "t": "Siemens Energy surges 8%, up 5th straight day; brokerages remain upbeat - Business Standard",
-      "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV3hjUGNJVURYblNkYWVwNjBNOERxZFZyN2dHdHFvV25DcXp2Vk1pRGVfX0w5QmRwWTJBRTB3ZE9BTUxBbXNrdGZya0tXSFJMQnU4bko3RVVtWmE3Uk5KZ2p1RFJjWlhmYzQwMmNKQi1GSVBjNGJqT0hwVDV3TjM3SHE0ZGgwczVOelR6U0tseGd0d2V1dW1aUGRmTGhpd2w0LTIzUVVVLXpzSGtBbGl0Ty1vVEdjUkc1aEFfRFh2bUJZOWRFN0IyWGlXU0FCT3pw0gHWAUFVX3lxTE1VRXMzNlpDRVU5NzVsc2RsNFNZYkoxa0JoblpuSFZWWkNaVzJ5UDViUno4d2RFQUFVRG5TSHVIZk9sUTB6NXdlbkdKQWZkVjdzdWQ3aHZka2hob0k5UGFDSnBOQWl3Q2N5bWRKOUVPdEZsRHViamdpOHE1UVc4d2o4UzNSdjJhUFIybkg5YnlZZjNQeFYwUXEzeHF3YklLbGdOaHJHYy1aa21LNzhfRV9GY1VMZndCRElad1U2UjNBV3JoTElNRlhNeWtFaTNUSlFEZlFVc2c?oc=5",
-      "s": 2
-     }
-    ]
-   },
-   {
-    "symbol": "BOSCHLTD",
-    "score": 2.2,
-    "signal": "BUY WATCH",
-    "price": 53100.0,
-    "chg": 7.99,
-    "volx": 6.78,
-    "above20": true,
-    "news": [
-     {
-      "t": "Bosch soars 9%, hits new high; stock rallies 87% in 8 months; here's why",
-      "l": "https://www.business-standard.com/markets/news/bosch-share-price-hits-new-high-soars-9-stock-rallies-87-in-8-months-here-s-why-126113000355_1.html",
-      "s": 2
-     },
-     {
-      "t": "Bosch soars 9%, hits new high; stock rallies 87% in 8 months; here's why - Business Standard",
-      "l": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUmtKSmdpWTExVWR0bzR2MzVDRjRuOVMxMHdxU0dYQnFOLTZ5d0M5SmtXQVpUZVlOaTdtdElKbHdwN1JSc3VTbnRIRTdEakphSjk2dk9jNngxTzRUUHRERFowQlZMbVpKWjZ5Y05aQU9FUk5Tdk5YdXdDTUlvZkRIVGF6Vk52cXljc1pPX1drSGVwZUNPd3NQQld4SjZDcnBoOU1EckY4NnJmSHo5ZTRWcXQyRDVmdzNuQk95RmhrUkdHRkI1RTROU3BMZTI2dzRaOVpBWkdXTWVpOWpmRVNj0gHkAUFVX3lxTE9oNG9VaEdNVnY0cmEwZXl5VmpXOF9fZ3poRHFnYlNLVUlpZFlIRFpXTEFIY05XSmJZczNraWZyWjlHdThuVUxhVkpsSzRGcWRTWEFiRFZLemZzdGlaa0hWUWw2cFVsa216TDdiLW1FRGNkdXk4LVZCZnlIV0NBSm0zN18wUnlwWkRCVkd3c3pxNWhJa2dlN3dmUVdzMWlEc2M3UXF1SGhlSmh3OF9MTTc2VlBodjBFU0t0RHZwZlctMVctV2ZsMDV1MWdraWs1RTlNMEx2dXkwWE8xdGRtclViMVdPYg?oc=5",
-      "s": 1
-     },
-     {
-      "t": "Bosch stock split, bonus issue 2026: Stock hits all-time high today | Here's record date, returns and other key details - Livemint",
-      "l": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORFNPcm1ZU2Foc1p2RWJBWjRiOW1nYnlBYzNnQnViclpvZkpQTkFzTDBxcWRUUkM3Y29xR2VDMGN1a215M1dEOXZZQnA0dWQ0YWVwMXJQc0xfcFpqQXVtWEhYQk9oSzUtRnMzLXZYejhzOGw1aS00M0QzV1dlNHZNT21kLUhLVmVlTlEyME9CeGNRS3B2VW9icFFjWHdfQXNKdGZ4eFBVSElRaTlzMXBaNzNZUmZhNWZHM0ZsY0I3bnhSLTFrRXBWRzRxVVZSVU53VTlEY2RsZnBhWVVZVkFXdTNValRnSmgyckt5ZjN5NEtmTTFtUExkWDJ3UzhCYk1MNko2VGFJV3p5VHFGQXl5SdIBlgJBVV95cUxON3JRb0ZORFlNZHQtclVIMnd2bEFnVzNPSDhudzBXSmxrcTU4blhUWTE1SVJzQkowSWVNNnQxM1oycGg2ZWNUbjhaU19pd0w1SENPMTRJaWtyYk5NcDNIWDVDNjRubExzYUw0NGxEMWVLN0VuMl9MNmtUYXdkUXRZdkVpWFM2OTVqTDc5MUNRNXNqbHlWVHdkZDdvclVRVkRYT0VfSG1aSDI1OUVISkF0cVJPUkZiZFlRd3pkVEF0RnRZQ0cxaVFwdzJYMlRuWVdMOEd0cUQ0WENGbXZiTUQ3bGxnanFlN29QVHEtajU0MWVya2w1SnZ0TElYQzVxUVJmV3JlalJGREJjNGs3TXp5MWNya3NWdw?oc=5",
-      "s": 1
-     }
-    ]
-   },
-   {
-    "symbol": "MEESHO",
-    "score": 1.2,
+    "symbol": "ASHOKLEY",
+    "score": 1.5,
     "signal": "NEUTRAL",
-    "price": 261.81,
-    "chg": 1.3,
-    "volx": 16.48,
+    "price": 152.22,
+    "chg": 0.53,
+    "volx": 1.57,
+    "above20": false,
+    "news": [
+     {
+      "t": "Ashok Leyland bags order for 124 blast-protected armoured vehicles - Business Standard",
+      "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMDJxRmpVWWw2RlVxbE8xRHhRLXh2RkpuMF9WX1VKejVHYVNVcTlmVXk1dFFfTWE1MnZNVXdiS2lQckhGQzFyVG80dE9udDl4dTVKVWRLaXZhVl9Fby14RWg0R3YtT3NJbFBMOWpsM3NPZXVsaVdKd2JoM1NlcTVVcFR0eUpRRFBCazJiR3NIOElhakNZS3laWnZrNmNOZzNwZWh3VmZIVUtpRnJlNG1nR0xJU2luN2E0Qko1TlQtZ2hFampmV1pYd29fN2dtTHlBZ19WV0pB0gHWAUFVX3lxTFAwMnFGalVZbDZGVXFsTzFEeFEteHZGSm4wX1ZfVUp6NUdhU1VxOWZVeTV0UV9NYTUydk1Vd2JLaVBySEZDMXJUbzR0T250OXh1NUpVZEtpdmFWX0VvLXhFaDRHdi1Pc0lsUEw5amwzc09ldWxpV0p3YmgzU2VxNVVwVHR5SlFEUEJrMmJHc0g4SWFqQ1lLeVpadms2Y05nM3BlaHdWZkhVS2lGcmU0bWdHTElTaW43YTRCSjVOVC1naEVqamZXWlh3b183Z21MeUFnX1ZXSkE?oc=5",
+      "s": 5
+     }
+    ]
+   },
+   {
+    "symbol": "LT",
+    "score": 1.4,
+    "signal": "NEUTRAL",
+    "price": 4200.0,
+    "chg": 2.23,
+    "volx": 0.95,
     "above20": true,
     "news": [
      {
-      "t": "Meesho Hits Record High as MSCI Entry Day Arrives - Equitypandit",
-      "l": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNemxnT2Z0ZDZuQjhlTmF4TER1TTFuVFVUcjhibU9YV3BsOGJENnY4c3JzbTRINnB4SVZxek9SM2ZHbXM2OG4zXzdaWTVGcExlZFVhYWdNMDNVSDdNNGFaeTl4T1JGaDFzMm5iRUw2RjlxNWtpcllVQldOd1dXODZ0akg5Q2wxZw?oc=5",
+      "t": "L&T Bags Rs 10,000-15,000 Cr Corvette Orders from GRSE - Equitypandit",
+      "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUdudmZrUXR6dVNjQXYxVUMtSk9waVQ4RnVnWGRqLWZpcV85TXVwWXQwSXo1UG94cnBWRWlocEh2N01DeHJYM1ZPOFdJUkdOOTMzSF8yYjctNHJfZU5LbDRqTXdPTXlvcWR0LXdzUUpIOU9mYXM5aVpyNEN6V3BPcVYxak5RaHdv?oc=5",
+      "s": 2
+     },
+     {
+      "t": "L&T bags \u20b910,000-15,000 cr orders from GRSE for two Navy next-gen corvettes - Business Standard",
+      "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSUhpY1k3RTZEcmZJdlBBLUM5a3JrZDUxZlFiNUdvd3NFVld0M0tyVGJHeG1mN2sxY1pWakZTdVpVNG5rZTNkdjdJc19YZG1QTlV0Skh2LUVGS00ybVg5Um1hZjRuakJKOGs0cjQ0MFVnVWhYVVZZLXlpR0UzUnd2ZmJIVWNtc1RocXJ3bkNGcldkdXotSE15SFJ0eFZpc182LThSOE94cGVxUHpVS1laQUhRV3MtWDRhX2ZSNk1YVEVCb0JiSlJ3SmxHR0FKa0VQdEt0MzRod04zR3EweDNQSdIB4AFBVV95cUxNSUhpY1k3RTZEcmZJdlBBLUM5a3JrZDUxZlFiNUdvd3NFVld0M0tyVGJHeG1mN2sxY1pWakZTdVpVNG5rZTNkdjdJc19YZG1QTlV0Skh2LUVGS00ybVg5Um1hZjRuakJKOGs0cjQ0MFVnVWhYVVZZLXlpR0UzUnd2ZmJIVWNtc1RocXJ3bkNGcldkdXotSE15SFJ0eFZpc182LThSOE94cGVxUHpVS1laQUhRV3MtWDRhX2ZSNk1YVEVCb0JiSlJ3SmxHR0FKa0VQdEt0MzRod04zR3EweDNQSQ?oc=5",
       "s": 2
      }
     ]
@@ -256,129 +225,8 @@
   ],
   "negative": [
    {
-    "symbol": "HDFCBANK",
-    "score": -4.5,
-    "signal": "NEG NEWS, price holding",
-    "price": 874.3,
-    "chg": 1.99,
-    "volx": 0.97,
-    "above20": true,
-    "news": [
-     {
-      "t": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-stock-price-today-live-30-nov-2026/liveblog/136282014.cms",
-      "s": -3
-     },
-     {
-      "t": "HDFC Bank Share Rise 2% Ahead of RBI Monetary Policy Decision - Equitypandit",
-      "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRmh6cGRveEE5NjAyVjI0bGktT3hLLVRPV1hVcDVlT3dHNWphMUNDZTdUaTJMdzhzbUk4NlYwdUNSanpqVVFFQ0dNRHpBaTAxUXR4R2REOGR1YURfcDRvVHN5NDlnX2NxMzFOTEx3bXJ0RE5MaDdlTHFDM3pkelA4cTN6amlOTVlEcmZsNDVTXzlISzVz?oc=5",
-      "s": -3
-     },
-     {
-      "t": "HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy - BusinessLine",
-      "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUWd2TmdjM3gyQjlwNmlDd1kxbzlJWTJBZGo0UDBjVzZnSHE3WHJYbmlSdk1fcEVrbXNKOXZKS0ZScjlLeVByT01RRWI3U0ZVcC1KOEtycjM3a2hPMTdCWnlueU04blB3NjJyZnQ5d09Fb2VIdi1naldGT3F3Y0YzTzRjQ1VOeEgxaWlERDNsTnJEdnVCWHkwTFozRl9rZXJRSGgzUzMybFdwcFZCXzk2SE1NSFRFaVpmNnFLNVRlUzY2M09NNmJHWC1ObTZwM0FQdnRuNlBDbGp4ejFsQ1h6LW9B0gHoAUFVX3lxTE8xNXVxSVNDX2dKQXNqTk5jaXplY3NpRV9SRnYweXBUU2VDaFkzRmhjTkt3OUx3R0ZER1g1bUNJTUtZQmJLUlp0aG9yZzhxaFljNGZiWWRGTGhiOHhWWFhwazItWnhIQmVJb1lyS2hOMlQ1T3h3R2xrYjI1UUxTa2ZGNndyTTZwWGQ1bTRKaDIzc0NNT1FFNUItR0o1Ri1xc3dudDRXdmI1OXl2X3Z0MnAxdFBRNTY5Xy1qeno5Z1VrOUVKb2dqdzhrSFIyQVNBMU5qNFF2czNET04xbjJyTzZMMTUxMkd0M1I?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "AXISBANK",
-    "score": -4.1,
-    "signal": "NEG NEWS, price holding",
-    "price": 1391.0,
-    "chg": 0.79,
-    "volx": 1.44,
-    "above20": true,
-    "news": [
-     {
-      "t": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-share-price-live-30-nov-2026/liveblog/136281878.cms",
-      "s": -3
-     },
-     {
-      "t": "Axis Bank Reiterates 3.8% Net Interest Margin Goal and 16-18% ROE Target; Shares Rise 2.43% - HDFC Sky",
-      "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZVdUMmRLSTRyQ3RiRWI3aGNsZjRLOFc0Y0huaWNXUUg2eU9WZk9QaGgxTVBJdkk2cUZBbkJXalpQdlZGRmNOVGdmc3ROSURkQ3NGejB1Y1UyY0hWYWNya2h0LW12MWo1cmJQeVYwY0RQemcySXBVYkREYUp1UVlsMmlNcV9uNmRZTk5YTVBuQkFrNXJ1Sk43MTcxMXU0aUhrcjRBLU5kdU5xNTlQRFMzc2lBYnZJUXllVnNBYkFoRGc?oc=5",
-      "s": -3
-     },
-     {
-      "t": "Axis Bank (NSE:AXISBANK) Releases Key Insights from November 2026 Analyst and Investor Meeting - Kalkine Media",
-      "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYV9LVFFqQ2dJZEtLRHRhYW53NkxuS05PMy1QNk50N1NySmNpUUxHZTMxbGJnSTN3UllEdWJXNkJ0cjJEd2NnTjNBSHJmQVZsVDdXc0V3ZXh3T2ZIeW1JZGVSNTZpYkduSm5iWklyY05pbUZ1RlB1c1ZKOG1KSjdWUV9xUkl4WVVIUTcwcmdYOTBBU3VYVkM2WFVJMWRqa0JjNlRNa29lMmpXcUdmWndsQXFFcFdhQlRrbTB1NWpHdDFvZ0x0RkFEeTJ1ZDQxa0NBQ29rSQ?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "ICICIBANK",
-    "score": -2.7,
-    "signal": "NEG NEWS, price holding",
-    "price": 1685.1,
-    "chg": 5.75,
-    "volx": 1.19,
-    "above20": true,
-    "news": [
-     {
-      "t": "ICICI Bank Share Price Highlights: ICICI Bank Stock Price History",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/icici-bank-share-price-today-live-30-nov-2026/liveblog/136281911.cms",
-      "s": -3
-     },
-     {
-      "t": "Gold, ICICI Bank, India exposure: Chris Wood's market playbook",
-      "l": "https://www.business-standard.com/markets/news/gold-icici-bank-india-exposure-chris-wood-s-market-playbook-126113000334_1.html",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "TATASTEEL",
-    "score": -2.4,
-    "signal": "AVOID/SELL",
-    "price": 165.75,
-    "chg": 1.1,
-    "volx": 0.97,
-    "above20": false,
-    "news": [
-     {
-      "t": "APL Apollo Tubes shares gain 5% as board to deliberate on Tata Steel deal",
-      "l": "https://www.business-standard.com/markets/news/apl-apollo-tubes-shares-gain-5-as-board-to-deliberate-on-tata-steel-deal-126113000555_1.html",
-      "s": -4
-     }
-    ]
-   },
-   {
-    "symbol": "APLAPOLLO",
-    "score": -2.4,
-    "signal": "AVOID/SELL",
-    "price": 1603.8,
-    "chg": 6.25,
-    "volx": 2.5,
-    "above20": false,
-    "news": [
-     {
-      "t": "APL Apollo Tubes shares gain 5% as board to deliberate on Tata Steel deal",
-      "l": "https://www.business-standard.com/markets/news/apl-apollo-tubes-shares-gain-5-as-board-to-deliberate-on-tata-steel-deal-126113000555_1.html",
-      "s": -4
-     }
-    ]
-   },
-   {
-    "symbol": "BSE",
-    "score": -2.3,
-    "signal": "NEG NEWS, price holding",
-    "price": 4052.6,
-    "chg": 2.73,
-    "volx": 0.73,
-    "above20": true,
-    "news": [
-     {
-      "t": "AU Small Financ Share Price, AU Small Financ Stock Price, AU Small Finance Bank Ltd. Stock Price, Share Price, Live BSE/NSE, AU Small Finance Bank Ltd. Bids Offers. Buy/Sell AU Small Finance Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast Ne - Moneycontrol.com",
-      "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYzk3MjFvajJxdTlCSFYyMVQyOV85VTg1SlVMTTZXRWxucTZFaDhTZUZnb0VuZzdHakpIMGd1Zm92eTkxYjZWb2pnY2NENUNUYk1TT1lrYmp6b2FQNlRmSDlsaElkUWZpYzVOVXluX01KTkU0cnRsaUlDOEQwZ3hNNTVrZk9CRzRlc014b3MtRVpHODhrQ21Od25MSjQ?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
     "symbol": "AUBANK",
-    "score": -2.3,
+    "score": -2.4,
     "signal": "NEG NEWS, price holding",
     "price": 1021.95,
     "chg": 3.77,
@@ -393,43 +241,53 @@
     ]
    },
    {
-    "symbol": "TECHM",
-    "score": -1.6,
-    "signal": "NEUTRAL",
-    "price": 950.5,
-    "chg": 4.8,
-    "volx": 1.15,
+    "symbol": "AXISBANK",
+    "score": -2.2,
+    "signal": "NEG NEWS, price holding",
+    "price": 1391.0,
+    "chg": 0.79,
+    "volx": 1.45,
     "above20": true,
     "news": [
      {
-      "t": "Tech Mahindra Share Price: Why TechM shares appear to be crashing 50%? - India Infoline",
-      "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVnlPeF9ZNzd6NUMxOW94VnRwUjVNZGlxc19QekN1dlF6dnFXQjdwZkNLRFUtU3NvV0R2bzIzN245YXpEamZrc3ZDd0UzdFloUkpGWEdGSC1tdFBSTUFhWm5KVk12OE1ZcExJcFozcm9ZTTBGRnhyV1d6SjRrTmQwbHNTZW9kSU8zX1hFci1QMUkxWTZUNk9uemJvU3BkOEZHWDlsellFMU9VLVdiSl8wLUVB?oc=5",
+      "t": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-stock-price-today-live-01-dec-2026/liveblog/136313942.cms",
       "s": -3
      },
      {
-      "t": "Did Tech Mahindra shares crash 50% today? Here's what's behind the fall | Buy, sell or hold? Experts' views - Livemint",
-      "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObk1fY0p2OGN5ZzdxcTkwc1h3VTluYVR6RmxqQ2dCdlBkYzFDbDZNRlg0WkhpSlZnNkRHLTVBam1KSEVoanoyZ2MyeTFtMEpQTVg0bmFTWVVoRnZHRzA5NkFiQVNaS0NTS0xhOXVxdVVaUExnRUVuYmxvcnlacV91QXhUQi1VZjdHRzJzN3lGS3VOTXVSbnByTDV3d1Z3RlpmUFZfbDVrN0dtak5iNC1fandxeWpPNzJUY0c1YTI4Zkxkb2NwVEZ1T1VuaVVfbjBvekxIMWdfUlh2OEV1SW5uZElyMmhFU3U3QjBINTR5ekVqUUFuNTV3eEJ1VVnSAYICQVVfeXFMTUVqS0VnLUIzNnBaQS1iUHNvZkpJaDdOS29FVTNHY0x4TDBCUFdERkZvTU92NkN6VVpTSlpURGk2TzRpdEE1cEV3NF8xX05xVmNuTUNlakhpY3dFNHVBUWw1azcxMFVfNkgzbzRwelZkaUgwTVBBdEVSWVI4b29rRE15U0tpa2dDZmlnMGxhYTZpM0VlTmZVQTB5QVI4Rjg4YWFOTkJOTWtsaXBPN29fMTNRck15bmlNdFdMenJNQ1pWUUppUFlQNWlUdXIxVUJnNUl3WHJFa0hUVUF0LTcxYVJ4YWhQQ3J1UFJReEJaYmhZdFF2azk0ZjFDSUM3T09DQ0JB?oc=5",
+      "t": "Axis Bank shares rise 2% despite weak market mood; what's driving gains?",
+      "l": "https://www.business-standard.com/markets/news/axis-bank-share-price-rise-2-percent-despite-weak-market-mood-what-s-driving-gains-126120100273_1.html",
       "s": -3
      },
      {
-      "t": "Tech Mahindra trades ex-bonus; Interarch Building Solutions turns ex-split",
-      "l": "https://www.business-standard.com/markets/news/tech-mahindra-trades-ex-bonus-interarch-building-solutions-turns-ex-split-126113000315_1.html",
-      "s": 1
+      "t": "Axis Bank shares rise 2% despite weak market mood; what's driving gains? - Business Standard",
+      "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbHNrbE9FOTBudS1iT2Nib2cyR09HSFNWZm1qTFNScHl1c1hiWDhENVZNMFRFcUp1RlE5UUM5VVgzVG44RzJ3WENKR3FOVGp5dmFJS0xWYl9hNm9DWFp5M0FnX2R0MUJiaE1WcXR2ZEQ3VTBkTGlBN1JkN0Q4S3ZwN2JFay13MzlRQUppdjNKUl9PNHp4S3p1LVhoZTl0YjBHMWRiNGxzN2RuSEdOYVhvcmhKck1PU20wMWE5anFha1dnN0diS3NFc2U5WUZUMHZ2RVc0MlpHc1JGb0ZONzBaeV9lUdIB6AFBVV95cUxPbFpydFdzbkhQMTJ1UFFZNmI0YmNIcGxGQ1RTZndjYlZZdEVlWXluTlBpQ2xLaW5vVXhuNGFpbHd0cmxRNzZ3cmNBU01NMGdOcWE5bmY1UW44azR3UFdpZTBEYld3SUd1amFmRGR5Q1dvUGh5cGR5clN1VEJySTVqNTM4V0d6c2RDQUFjLWR0TFFMQXdWLWZNdHJzVTdReWpST202V3RiVXF2Z0IxMW0ta3k5SlQzak5jeG9pNXhmZHB0WTFjdFY5bDhIZ1dZcno3X0EtNHl4aFYtSDhORS1OVkFuN3daOGJY?oc=5",
+      "s": -3
      }
     ]
    },
    {
-    "symbol": "INDUSINDBK",
-    "score": -1.2,
-    "signal": "NEUTRAL",
-    "price": 950.0,
-    "chg": -0.88,
-    "volx": 0.96,
+    "symbol": "HDFCBANK",
+    "score": -2.2,
+    "signal": "NEG NEWS, price holding",
+    "price": 874.3,
+    "chg": 1.99,
+    "volx": 0.97,
     "above20": true,
     "news": [
      {
-      "t": "IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/indusind-bank-share-price-today-live-30-nov-2026/liveblog/136281961.cms",
+      "t": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
+      "s": -3
+     },
+     {
+      "t": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-01-dec-2026/liveblog/136313977.cms",
+      "s": -3
+     },
+     {
+      "t": "Who is HDFC Bank\u2019s new CFO? Vaidyanathan retires as shares slip 0.96% - BusinessLine",
+      "l": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTnJvSlZnNTh2M2JNY01KdVdObnpldzY3UXl4Qm42bW9YVGJ5RS0yYUpDdUk0MHRKcXI1cDg2Z1dhS0JMVWhabktwblYxc2VTOGdQUlVhemtOSUZpblBhcUtTYVE5M0hPdWhsOVYwNC16RXM5REVERjJnYUdfNUc4ckpDbU5tQ3F0SENQOXh3VGpfdjdzcHpWQ0oxYkZZbWxLNXdWeFNNSjRWVmpKdm04YVpQcUtKZ0pydFBOWXpmUTJkSkgxYm5pSGNMYl9VZmZLdzBRZHI4NNIB3gFBVV95cUxPLUtpMjVoRVBUMUFHWjM2dWNraE1fZDcwZFU5RXlweVpEcWlBaVhmSGpZVnFYQkVBUW5HU0t5TVp1bjdrbzdjTzZfamtpSmg1aTk4V1V0OHdMZWY4RkYwRDFUNTZFMnBUckxQbkhpcGFqSVEtUE9hZVdiVzV1WHJHVGdfdE5hUXNEZEpWN2I5T0lZV0ExOWdtRWNrR2RKNE55QmNMcmJESzF1aVY0aWJhUlFYTUE3dDlMb21mc0tLMXhKVjc3SE5OOUpHSXprQ1ZKTEtVZkRtUTYxQmZhRXc?oc=5",
       "s": -3
      }
     ]
