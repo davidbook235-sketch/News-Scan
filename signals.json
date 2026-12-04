@@ -1,12 +1,34 @@
 {
- "updated": "04 Dec 2026 10:36 IST",
+ "updated": "04 Dec 2026 19:33 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
- "scanned": 248,
+ "scanned": 249,
  "swing": [
   {
-   "symbol": "UNOMINDA",
+   "symbol": "UNIONBANK",
+   "setup": "Pullback",
+   "score": 5,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 208.97,
+   "stop": 202.8,
+   "risk": 6.17,
+   "t1": 218.22,
+   "t2": 227.47,
+   "rsi": 57.9,
+   "volx": 2.44,
+   "rs": 6.2,
+   "date": "2026-12-04",
+   "news": ""
+  },
+  {
+   "symbol": "FLUOROCHEM",
    "setup": "Breakout",
    "score": 5,
    "checks": {
@@ -16,15 +38,15 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 1430.0,
-   "stop": 1347.33,
-   "risk": 82.67,
-   "t1": 1554.01,
-   "t2": 1678.02,
-   "rsi": 67.9,
-   "volx": 2.32,
-   "rs": 5.6,
-   "date": "2026-12-03",
+   "entry": 5180.3,
+   "stop": 4847.41,
+   "risk": 332.89,
+   "t1": 5679.64,
+   "t2": 6178.97,
+   "rsi": 66.8,
+   "volx": 3.33,
+   "rs": 2.5,
+   "date": "2026-12-04",
    "news": ""
   }
  ],
@@ -32,22 +54,27 @@
  "news": {
   "positive": [
    {
-    "symbol": "BSE",
-    "score": 1.9,
-    "signal": "NEUTRAL",
-    "price": 4078.6,
-    "chg": 2.74,
-    "volx": 1.02,
+    "symbol": "INDIGO",
+    "score": 4.1,
+    "signal": "BUY WATCH",
+    "price": 5563.5,
+    "chg": 1.17,
+    "volx": 0.86,
     "above20": true,
     "news": [
      {
-      "t": "Stock Market: This Consumer Electronics Brand Gets BSE Approval For Main Board Listing - NDTV",
-      "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUWlFMTNodUNxdldSOFlCTXZmdE4wRXM3ZG9VM29lelpJQXE5SHRqckNvUHFQTkhNcjZnN2ZwTDhqblRxWXRwSWtPZWQ1TjF3cFlGUTJmcVdHT1JuRTVScjJLbTVDTzBob29yLUdjeUpZSFdlZFI1U2tqVVpmSUstM0d0RTJLNDgyVzJ1TEpNbHhhdzVMc2FzOWMyRGl3dkwxVm9uUW91VUhacjNRY09QaHRwTVZvVmRWN0gxdS1sbjFqd0tfMUFuU9IB0AFBVV95cUxQX0syWm00ektIdTZGdVk4X3A4ejdVeDl5cWRVYnI3Y3NDVldweGhfb1RVWnViOVlnaS1pSWFFbzFFTy1jTUZhVDZCVmU5dnFfcnp4T1hlTmNpT2xLdDJkSTBzbEtsQ3NoR05fQ1hnZ2FMVmlTX3JXNGg0eVk2QkJxRWlyNkhJR0M4TG9XSl9ERklPUnVwWWhHOHlhMmtGUU14T19PYVZfakZSSUlBVWpVSW5GMVN4MDF2RUJndFFubFRhVTMyVWY5MWIzTnMxemxj?oc=5",
+      "t": "Indigo Paints Share Price Ends Over 7% Higher After Board Approves \u20b9200 Crore Buyback at \u20b91,400 per Share - Kotak Neo",
+      "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX0VKUF9QNFVpZWhJcXdqTk9YWjI0T2tkTEpfUDN6VUN5M0lRTnJMMjN0SktEdC1lNHZxV0RrRzZ4eGRLVFI2RUdLZm9ZdHdwd1QxV0VmTjhqeHFRTTdWbHlYSjFGRW10NlNQWWFsLWFoWVVXbEQ1Uy1OM01Jd2JqWVNKSm5pYVNLVm5pY0x5YmtKTWl1RE9aOE1IbllYcjRyUlcwWnJjX3JhXzZjZUNkQ2xNaDJIQjJPYi1QNTlfdnVrYmxzRVZJbTVxaTlPRUt6TFRxSGtXOGs?oc=5",
       "s": 2
      },
      {
-      "t": "NSE SME stock with 1:10 stock split history jumps despite weak bias on Dalal Street, gets BSE nod for mainboard listing - Livemint",
-      "l": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMzlqa2V5dGRzY3RKZml1dUVtOVlfM0paTjNWVzhWT3NDeF9QTkU5bm5uaDBDYVZHVGYwcWhaZzFJcExrenpXc1dzUEl4VjlSR3pJb3B3WnVzbGNMR24xM0dDVzVsazd0QlU1MDQyZ1JFaTY5SEd0VGQzNmFVMlhLMnFOamNqTmpXb2VFN1BOTWxWaDFDQlBNYmV5Tk9mWGxuNHN1OFpSQUxROVM2NS1OTF9JWU0xU2E5alRrWF9ld1VEbW1NUEJsczRfVEJMQnJwQkdNN1c4WUE3RmlRZXJtR254OTVvN0hGLUc3WW9zemk4dW16T0ozX1IzZmRWM3pfODZhLVRIVnZ2a1FDMU5veVFNZ0N5NU3SAZwCQVVfeXFMUEZ6dEpHWUhnUGVrZEw3aDZWcEM1N2I3czNmRmNNejBCQ2hvbHdEaHE5UEFoZk9nVFBNeVJaZFl2NTdsRWstOFVmYkJsVzJPaGFab1Rkd3ZSbGY1eEFpUm51WWl4bldrdFdkcGVMVFZGbVVwMkVjUDdsLW9MNXlBMVBRNlE0M2hzUUZzYmgxdGdIcEdfT05YS2tXZGIzaU9VdzRsaDdXNDhNQW5MR3JiQjNvNXZoanRwNWxPdE5JbkYwX1Fuakp1cEhfQTQ3RVVIXzNUZTFMUExSdTk2Vnd3QXFmaGNDTXpzMkgzQUZHWVpTZTlJczZMNTN2R1ozWDllUVhCRXRLY3ROMkdQVVV0bUk0ZWsyc2NTcTlBdFQ?oc=5",
+      "t": "Indigo Paints shares rally 14% as board greenlights share buyback plan of up to \u20b9200 crore; key details - Upstox",
+      "l": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNnZFZjVTWElQR0VmQ3d5a2xqVmtVZVVvcDhhSjBoZWNUSTlJNDdEa1NVekdUVk9MM0R5ZEg0QjZtOHhvUk8zeFZaTUNOOEN1RDRYekhpcENfOEpEWnY3dzgzZml1Ykw5U1FCOFpqRHFoODA3WlJZSlUyS2JubERqMjI1bUhxQnZVZ3hWOTZ5VmxKU0Zmb3ljVnpjT00wRFByZmpidUdkWEpJZVZWV2wwVG4zUHpiRzR2bnB6aXdfb29pb3FQTl9kQ3Z0SXNpc2lnSnBrQ1FEVUY5ZkpydlZkZnc0MlZHcGQ4STdRN25JSQ?oc=5",
+      "s": 2
+     },
+     {
+      "t": "Indigo Paints shares rally 14% after board approves Rs 200 crore share buyback at Rs 1,400 apiece; offers... - Moneycontrol.com",
+      "l": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdXNIUmRiTnozaENVNmpVZWJCNU1Lbl9ONDlRRmhQeDZmOUM2d0NMbVNMa3hBWXRvbndzYTdSQ3JDdEtrSlN2NTlObmFHSmswQlA5N3VTUkEwbS0tMnFUb1l5XzFNSGJzN21walEtclhCSU1LN1FjV1RvU3gydE5VR2J1X29GOUNmUXJtckhPVWpKRDFrNmVjSVRMcU95UHFOOGlUX3NlMF9hWmFKNFlFdXlTanB1MHhSLTBoNkhxVi1Kc0ZsSFVjTGZZdzVDYWhsTlJsY2Z1SktCSUZXZ2dxNHR4X1RvdldvUnNxTlQ1dzFRZTQyVi1ndmt3YXZPd1puT21xaDJWTEE0b3PSAZACQVVfeXFMUGpDVzdoRTFBQ045NzdkYzZPMk5mUjJCajByQkxlM2VwTG8zaFpDWmJnZFd0SjFhbUlhT2FMZ3c0UmdmV3MzYW9WdEVKZ3VLSzRSMktDVkJ2dHlLWE1VZEI3cl8xSVMtd3pJTHJTbW54VGtXUVQxMjBSeXBSTDJzQWNhOU85YkxYbTdQV2lyYlBYQ2pnNi1feVVqbWRTWThkTVk2c0JDVHBFZFkzOVV0eW9kX2VvQThRSWNscktRekl1Z2c5QXRoZHcxS18wYkFHTElhaHBlUVhPSHVQb2EwSlpHeDRFMWVIb05OTUxxNVFRRXUwSzNHV1FRWm4zeXN6VDFsdHhRWlc3TFFPd0xFN0M?oc=5",
       "s": 2
      }
     ]
@@ -56,42 +83,69 @@
   "negative": [
    {
     "symbol": "HDFCBANK",
-    "score": -4.3,
+    "score": -2.9,
     "signal": "NEG NEWS, price holding",
-    "price": 862.0,
-    "chg": 0.45,
-    "volx": 0.56,
+    "price": 862.1,
+    "chg": 0.01,
+    "volx": 0.7,
     "above20": true,
     "news": [
      {
-      "t": "Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/news/retail-favourites-reliance-industries-hdfc-bank-among-top-10-stocks-with-highest-retail-holdings-by-value-in-q2/slideshow/136440584.cms",
+      "t": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-today-live-updates-04-dec-2026/liveblog/136440412.cms",
       "s": -3
      },
      {
-      "t": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Australia",
-      "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80THE4Tnh0UmxseTFGd0VrenBtcFp6VVNNWHE3aEUtd0x0dDluMUstTUI2MUx5Q1hiek9HWGs2QXhRRUZ0bS1xM1FGZVNMY19jZmZyX09LSjZ6SmM?oc=5",
-      "s": -3
-     },
-     {
-      "t": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart - Upstox",
-      "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1haXVDV2V3Wm5yQXBKZFJjZjkyQ0syd3BZWnRJZmo5UEdhckVTeTViZWtfVnkyRF9LVGRwSXZwMEo4Q1lUSDZfUzFlQmM1bEJhaFZEMXhSRHQ3S0h0THNBdXBB?oc=5",
+      "t": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+      "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdkJlRjNJZE9HNjlMcXd2U25qbnUtMFhSRXRscVA3UW9nRElrZ0oxTWdEaENMS1J1YWNsU2xUTG9uMV9GZkhaeU0zcmtoV1B1RjA1bExTNE1sNDA?oc=5",
       "s": -3
      }
     ]
    },
    {
-    "symbol": "RELIANCE",
-    "score": -2.8,
-    "signal": "AVOID/SELL",
-    "price": 1335.7,
-    "chg": -0.99,
-    "volx": 1.46,
+    "symbol": "INDUSINDBK",
+    "score": -1.4,
+    "signal": "NEUTRAL",
+    "price": 919.35,
+    "chg": -0.72,
+    "volx": 0.79,
     "above20": false,
     "news": [
      {
-      "t": "Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/news/retail-favourites-reliance-industries-hdfc-bank-among-top-10-stocks-with-highest-retail-holdings-by-value-in-q2/slideshow/136440584.cms",
+      "t": "IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/indusind-bank-share-price-live-updates-04-dec-2026/liveblog/136440328.cms",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "ICICIBANK",
+    "score": -1.4,
+    "signal": "NEUTRAL",
+    "price": 1663.0,
+    "chg": 1.22,
+    "volx": 0.61,
+    "above20": true,
+    "news": [
+     {
+      "t": "ICICI Bank Share Price Highlights: ICICI Bank Stock Price History",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/icici-bank-share-price-today-live-updates-04-dec-2026/liveblog/136440345.cms",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "AXISBANK",
+    "score": -1.4,
+    "signal": "NEUTRAL",
+    "price": 1443.0,
+    "chg": 2.52,
+    "volx": 1.6,
+    "above20": true,
+    "news": [
+     {
+      "t": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-share-price-live-updates-04-dec-2026/liveblog/136440439.cms",
       "s": -3
      }
     ]
