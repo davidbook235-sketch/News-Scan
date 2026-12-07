@@ -1,34 +1,12 @@
 {
- "updated": "04 Dec 2026 19:33 IST",
+ "updated": "07 Dec 2026 20:29 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
  "scanned": 249,
  "swing": [
   {
-   "symbol": "UNIONBANK",
-   "setup": "Pullback",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 208.97,
-   "stop": 202.8,
-   "risk": 6.17,
-   "t1": 218.22,
-   "t2": 227.47,
-   "rsi": 57.9,
-   "volx": 2.44,
-   "rs": 6.2,
-   "date": "2026-12-04",
-   "news": ""
-  },
-  {
-   "symbol": "FLUOROCHEM",
+   "symbol": "LTTS",
    "setup": "Breakout",
    "score": 5,
    "checks": {
@@ -38,15 +16,147 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 5180.3,
-   "stop": 4847.41,
-   "risk": 332.89,
-   "t1": 5679.64,
-   "t2": 6178.97,
-   "rsi": 66.8,
-   "volx": 3.33,
-   "rs": 2.5,
-   "date": "2026-12-04",
+   "entry": 4503.9,
+   "stop": 4278.69,
+   "risk": 225.21,
+   "t1": 4841.72,
+   "t2": 5179.54,
+   "rsi": 68.5,
+   "volx": 2.21,
+   "rs": 20.7,
+   "date": "2026-12-07",
+   "news": ""
+  },
+  {
+   "symbol": "DRREDDY",
+   "setup": "Breakout",
+   "score": 5,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 1437.0,
+   "stop": 1377.14,
+   "risk": 59.86,
+   "t1": 1526.79,
+   "t2": 1616.58,
+   "rsi": 66.6,
+   "volx": 3.06,
+   "rs": 15.9,
+   "date": "2026-12-07",
+   "news": ""
+  },
+  {
+   "symbol": "TECHM",
+   "setup": "Breakout",
+   "score": 5,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 963.05,
+   "stop": 905.26,
+   "risk": 57.79,
+   "t1": 1049.74,
+   "t2": 1136.42,
+   "rsi": 64.7,
+   "volx": 2.54,
+   "rs": 11.3,
+   "date": "2026-12-07",
+   "news": ""
+  },
+  {
+   "symbol": "HCLTECH",
+   "setup": "Breakout",
+   "score": 5,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 1512.0,
+   "stop": 1421.26,
+   "risk": 90.74,
+   "t1": 1648.11,
+   "t2": 1784.21,
+   "rsi": 65.9,
+   "volx": 2.02,
+   "rs": 6.2,
+   "date": "2026-12-07",
+   "news": ""
+  },
+  {
+   "symbol": "GAIL",
+   "setup": "Breakout",
+   "score": 5,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 196.41,
+   "stop": 187.74,
+   "risk": 8.67,
+   "t1": 209.42,
+   "t2": 222.43,
+   "rsi": 68.6,
+   "volx": 1.79,
+   "rs": 5.1,
+   "date": "2026-12-07",
+   "news": ""
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 2055.0,
+   "stop": 2004.73,
+   "risk": 50.27,
+   "t1": 2130.4,
+   "t2": 2205.8,
+   "rsi": 49.8,
+   "volx": 0.57,
+   "rs": 1.9,
+   "date": "2026-12-07",
+   "news": ""
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": false,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 5415.0,
+   "stop": 5253.28,
+   "risk": 161.72,
+   "t1": 5657.58,
+   "t2": 5900.17,
+   "rsi": 49.4,
+   "volx": 1.53,
+   "rs": -6.2,
+   "date": "2026-12-07",
    "news": ""
   }
  ],
@@ -54,27 +164,54 @@
  "news": {
   "positive": [
    {
-    "symbol": "INDIGO",
-    "score": 4.1,
+    "symbol": "BOSCHLTD",
+    "score": 3.0,
     "signal": "BUY WATCH",
-    "price": 5563.5,
-    "chg": 1.17,
-    "volx": 0.86,
+    "price": 56300.0,
+    "chg": 4.27,
+    "volx": 2.4,
     "above20": true,
     "news": [
      {
-      "t": "Indigo Paints Share Price Ends Over 7% Higher After Board Approves \u20b9200 Crore Buyback at \u20b91,400 per Share - Kotak Neo",
-      "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX0VKUF9QNFVpZWhJcXdqTk9YWjI0T2tkTEpfUDN6VUN5M0lRTnJMMjN0SktEdC1lNHZxV0RrRzZ4eGRLVFI2RUdLZm9ZdHdwd1QxV0VmTjhqeHFRTTdWbHlYSjFGRW10NlNQWWFsLWFoWVVXbEQ1Uy1OM01Jd2JqWVNKSm5pYVNLVm5pY0x5YmtKTWl1RE9aOE1IbllYcjRyUlcwWnJjX3JhXzZjZUNkQ2xNaDJIQjJPYi1QNTlfdnVrYmxzRVZJbTVxaTlPRUt6TFRxSGtXOGs?oc=5",
+      "t": "Bosch Jumps 5% to Record High Ahead of Bonus and Split - Equitypandit",
+      "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVNST0RONko3b2R0U1RnX05mbnVHQmxiZ0c4SE8tYVFkb1dkSkdQbUh6SHp3ZzluUFZuV3BOaTJoMGl6QWdSUF9SaEE4NmcxU2gyMFdUUnhFZjQ1bzhwcHYtZU1zSXMxUlFfMU5kZXlYSk1tWk1XQ1JmX3FnRUNaZnNLYS16V2xFZHc0?oc=5",
+      "s": 5
+     }
+    ]
+   },
+   {
+    "symbol": "TCS",
+    "score": 2.0,
+    "signal": "NEUTRAL",
+    "price": 2664.6,
+    "chg": 4.66,
+    "volx": 1.75,
+    "above20": true,
+    "news": [
+     {
+      "t": "Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
       "s": 2
      },
      {
-      "t": "Indigo Paints shares rally 14% as board greenlights share buyback plan of up to \u20b9200 crore; key details - Upstox",
-      "l": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNnZFZjVTWElQR0VmQ3d5a2xqVmtVZVVvcDhhSjBoZWNUSTlJNDdEa1NVekdUVk9MM0R5ZEg0QjZtOHhvUk8zeFZaTUNOOEN1RDRYekhpcENfOEpEWnY3dzgzZml1Ykw5U1FCOFpqRHFoODA3WlJZSlUyS2JubERqMjI1bUhxQnZVZ3hWOTZ5VmxKU0Zmb3ljVnpjT00wRFByZmpidUdkWEpJZVZWV2wwVG4zUHpiRzR2bnB6aXdfb29pb3FQTl9kQ3Z0SXNpc2lnSnBrQ1FEVUY5ZkpydlZkZnc0MlZHcGQ4STdRN25JSQ?oc=5",
+      "t": "TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
+      "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHM4bGFIcFFCby13eGd0R2YyZW9GRmdrWm9uUDM0V2Fac1VPeDVCWHdQblMtc1lJSGRsRUtnazdnenA5Y0hZM1VJZlhOZjNQbDY0eUpmRnR4el9kbjlPLUQzekFmcU4wZ09qX2VvZWplMm9PN21XQ2NEX1pmTzBOVXZqYWY4NXpGeG1sbFdHYUE3UHUxOWNMM29xSjFwODVoaU1XbGVTVQ?oc=5",
       "s": 2
-     },
+     }
+    ]
+   },
+   {
+    "symbol": "MEESHO",
+    "score": 1.1,
+    "signal": "NEUTRAL",
+    "price": 268.65,
+    "chg": -0.02,
+    "volx": 0.43,
+    "above20": true,
+    "news": [
      {
-      "t": "Indigo Paints shares rally 14% after board approves Rs 200 crore share buyback at Rs 1,400 apiece; offers... - Moneycontrol.com",
-      "l": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdXNIUmRiTnozaENVNmpVZWJCNU1Lbl9ONDlRRmhQeDZmOUM2d0NMbVNMa3hBWXRvbndzYTdSQ3JDdEtrSlN2NTlObmFHSmswQlA5N3VTUkEwbS0tMnFUb1l5XzFNSGJzN21walEtclhCSU1LN1FjV1RvU3gydE5VR2J1X29GOUNmUXJtckhPVWpKRDFrNmVjSVRMcU95UHFOOGlUX3NlMF9hWmFKNFlFdXlTanB1MHhSLTBoNkhxVi1Kc0ZsSFVjTGZZdzVDYWhsTlJsY2Z1SktCSUZXZ2dxNHR4X1RvdldvUnNxTlQ1dzFRZTQyVi1ndmt3YXZPd1puT21xaDJWTEE0b3PSAZACQVVfeXFMUGpDVzdoRTFBQ045NzdkYzZPMk5mUjJCajByQkxlM2VwTG8zaFpDWmJnZFd0SjFhbUlhT2FMZ3c0UmdmV3MzYW9WdEVKZ3VLSzRSMktDVkJ2dHlLWE1VZEI3cl8xSVMtd3pJTHJTbW54VGtXUVQxMjBSeXBSTDJzQWNhOU85YkxYbTdQV2lyYlBYQ2pnNi1feVVqbWRTWThkTVk2c0JDVHBFZFkzOVV0eW9kX2VvQThRSWNscktRekl1Z2c5QXRoZHcxS18wYkFHTElhaHBlUVhPSHVQb2EwSlpHeDRFMWVIb05OTUxxNVFRRXUwSzNHV1FRWm4zeXN6VDFsdHhRWlc3TFFPd0xFN0M?oc=5",
+      "t": "Meesho Share Price Hits Fresh Record High Before Paring Gains, Rises Nearly 150% From IPO Issue Price - Kotak Neo",
+      "l": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVpMaUNNdWRoSklJOE85dllMaXF3YmlkTXJ2XzlvTTRFT3pWRUJVek5TbV9NMXpTRTZTODBpNWpPUFZGZzV3d1BneTFlRTh5QU1VVkxET1BERjgxTUx2NEtlVFRPVF9QTlV2NFlVUHpLd1BqaG9RTzk4TW1zUXA1VUlWV1ljdlVrOU82ZDE0eXNKb0N4RXE5eW9rUVRxaGZqekhOZER3cmsybmY4Uk5FQ2JoMFZXOUpCQXhJd09lQjhubXJtVUYxRmQ0dVZYQUVjamNkLTExT0xhVk5wMEE?oc=5",
       "s": 2
      }
     ]
@@ -83,69 +220,53 @@
   "negative": [
    {
     "symbol": "HDFCBANK",
-    "score": -2.9,
+    "score": -3.2,
     "signal": "NEG NEWS, price holding",
-    "price": 862.1,
-    "chg": 0.01,
-    "volx": 0.7,
+    "price": 869.0,
+    "chg": 0.8,
+    "volx": 0.41,
     "above20": true,
     "news": [
      {
-      "t": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-today-live-updates-04-dec-2026/liveblog/136440412.cms",
+      "t": "HDFC Bank flat even as RBI MPC lifts banking index - BusinessLine",
+      "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOelQxWElKWWhKTDZFblFGcXRFUldxMFpxbUVEbklrYnZUUGxiS21OTG1iU1g0ZHM1WmNTbmlxeHR3aXJCQmg0RVZhUHp6SkpMTlFRRWprNW50MFdoXzkyT1JSYXJVMnpKUmdpU1JSOVpCd29HcW5KdHVocGtpQUdlLWJFNFJQOXg2X0Radk51U1U1NEc2aTRRdVEzUjdFQTZvLXItdlhQLXZKS3JWNFBCdVdXRGpwTmoyS2xsdDVvQUtyakEtUUhmeE5tTdIB0gFBVV95cUxNeVhvUVJZZmRSeVZDQnB4SVVIODBiYV9jRHFuZGdvVUNsek5MSTZudldqN0tqa3ppQndyelltTjNSVm4xSE80elcyUzlvSUw5NWlmb1pxNFRCRExjWWhORzR4bVpaRVRKQndkWDN6Qk1tS1owTUVNU3NLTFNENWZXcHJkaXNGbkd3TUd1QndzM3NLanZYOHFYX2xfdi1vV1JLSkY2akNVeEdTLWt1SnRQaDEtTHAyaEhJNWFFV25mbDlLY1pjMk4yeXIyTWJQeEszN3c?oc=5",
       "s": -3
      },
      {
-      "t": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-      "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdkJlRjNJZE9HNjlMcXd2U25qbnUtMFhSRXRscVA3UW9nRElrZ0oxTWdEaENMS1J1YWNsU2xUTG9uMV9GZkhaeU0zcmtoV1B1RjA1bExTNE1sNDA?oc=5",
+      "t": "Vascon Engineers wins Rs 159 crore HDFC Bank LOI - Multibagg AI",
+      "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1BJWGlKeWlNWWFnNjljWmtVQVpHZ0luMzNSX3BmOU1HU0d3SHlScTJkMHNOLWFWWXFFTVNaYTJySTYyUjkxZ0VRLXhiMEVHUFh0eEtUeDNfNzlzbGk0Q2dQclV2Z3NCSVlQZzdDcTRtTVNLQndscmJNQnNkcnR3LURzTGVJTUtyWEFxTFJBSS16UEdYbTY4OUZkY1dpV1lER1lySDhfd3lqSm56cGs3bEtablJfZHRmYlhBM3Zn?oc=5",
       "s": -3
      }
     ]
    },
    {
-    "symbol": "INDUSINDBK",
-    "score": -1.4,
+    "symbol": "AUBANK",
+    "score": -2.9,
+    "signal": "NEG NEWS, price holding",
+    "price": 971.8,
+    "chg": 0.91,
+    "volx": 0.96,
+    "above20": true,
+    "news": [
+     {
+      "t": "AU Small Finance Bank launches up to \u20b96,000 crore QIP; floor price set at \u20b9950 - BusinessLine",
+      "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON2xrT01fXzhVZk9jWEh2dzdrei02Nk83WnRjTlpMUlhUcmRZNFZXOGlFOTZyeWpWbXJLTW1RQUZZSllwdjRMaFBxdkcwdjhGV3lBSnE5ZWxLai1jYWlMVFZqaGJYSEFYODUyelNqRXMtbXViazhqNGlvOWNnR1l2LW9PbzRxci1Zc0oxZ0t2N3o1UFMtRExTYXAxUEJQOXh1T1FlYTJwX29tdVQ5OXBoRTE4X2szR0ZQUXBDRDB3dExqTmlUS0h5Zk12MnZmUmZ5TFFIR0ZB0gHcAUFVX3lxTE81cHFyVHZYMlBQZmVJSnBQUko2Z0Vxb2FEb01md29MMndJVlBaUHdTZDlCakszU3pLakxPX3FyZDF1WmRpaXJWcHpxeldwN0EtbXBLQlBtVmRoZXEzbTZOaEt4cG1SU0Z6ZGxyMlk0OW16cU9KNFlnbDhGbmQwOXFVVTg0WGtBcnpBYzBETThDX1JMc09BcjJJR29EM3JManN6eGh1eHFPTmVYT3F6U3J3WUdYNHNkdTdqZDFTRmxTVHF6QU9HTkJwajRYU0VrdHJJRVRSQ0FrN1I0dWM?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "TMCV",
+    "score": -1.2,
     "signal": "NEUTRAL",
-    "price": 919.35,
-    "chg": -0.72,
-    "volx": 0.79,
+    "price": 424.8,
+    "chg": -2.02,
+    "volx": 0.8,
     "above20": false,
     "news": [
      {
-      "t": "IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/indusind-bank-share-price-live-updates-04-dec-2026/liveblog/136440328.cms",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "ICICIBANK",
-    "score": -1.4,
-    "signal": "NEUTRAL",
-    "price": 1663.0,
-    "chg": 1.22,
-    "volx": 0.61,
-    "above20": true,
-    "news": [
-     {
-      "t": "ICICI Bank Share Price Highlights: ICICI Bank Stock Price History",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/icici-bank-share-price-today-live-updates-04-dec-2026/liveblog/136440345.cms",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "AXISBANK",
-    "score": -1.4,
-    "signal": "NEUTRAL",
-    "price": 1443.0,
-    "chg": 2.52,
-    "volx": 1.6,
-    "above20": true,
-    "news": [
-     {
-      "t": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-share-price-live-updates-04-dec-2026/liveblog/136440439.cms",
+      "t": "Tata Motors among 5 stocks showing White Marubozu pattern",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-among-5-stocks-showing-white-marubozu-pattern/slideshow/136514400.cms",
       "s": -3
      }
     ]
