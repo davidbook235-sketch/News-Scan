@@ -1,144 +1,12 @@
 {
- "updated": "07 Dec 2026 20:29 IST",
+ "updated": "08 Dec 2026 20:52 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
  "scanned": 249,
  "swing": [
   {
-   "symbol": "LTTS",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 4503.9,
-   "stop": 4278.69,
-   "risk": 225.21,
-   "t1": 4841.72,
-   "t2": 5179.54,
-   "rsi": 68.5,
-   "volx": 2.21,
-   "rs": 20.7,
-   "date": "2026-12-07",
-   "news": ""
-  },
-  {
-   "symbol": "DRREDDY",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1437.0,
-   "stop": 1377.14,
-   "risk": 59.86,
-   "t1": 1526.79,
-   "t2": 1616.58,
-   "rsi": 66.6,
-   "volx": 3.06,
-   "rs": 15.9,
-   "date": "2026-12-07",
-   "news": ""
-  },
-  {
-   "symbol": "TECHM",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 963.05,
-   "stop": 905.26,
-   "risk": 57.79,
-   "t1": 1049.74,
-   "t2": 1136.42,
-   "rsi": 64.7,
-   "volx": 2.54,
-   "rs": 11.3,
-   "date": "2026-12-07",
-   "news": ""
-  },
-  {
-   "symbol": "HCLTECH",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1512.0,
-   "stop": 1421.26,
-   "risk": 90.74,
-   "t1": 1648.11,
-   "t2": 1784.21,
-   "rsi": 65.9,
-   "volx": 2.02,
-   "rs": 6.2,
-   "date": "2026-12-07",
-   "news": ""
-  },
-  {
-   "symbol": "GAIL",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 196.41,
-   "stop": 187.74,
-   "risk": 8.67,
-   "t1": 209.42,
-   "t2": 222.43,
-   "rsi": 68.6,
-   "volx": 1.79,
-   "rs": 5.1,
-   "date": "2026-12-07",
-   "news": ""
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 2055.0,
-   "stop": 2004.73,
-   "risk": 50.27,
-   "t1": 2130.4,
-   "t2": 2205.8,
-   "rsi": 49.8,
-   "volx": 0.57,
-   "rs": 1.9,
-   "date": "2026-12-07",
-   "news": ""
-  },
-  {
-   "symbol": "HEROMOTOCO",
+   "symbol": "GVT&D",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -148,15 +16,37 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 5415.0,
-   "stop": 5253.28,
-   "risk": 161.72,
-   "t1": 5657.58,
-   "t2": 5900.17,
-   "rsi": 49.4,
-   "volx": 1.53,
-   "rs": -6.2,
-   "date": "2026-12-07",
+   "entry": 4275.0,
+   "stop": 4090.25,
+   "risk": 184.75,
+   "t1": 4552.13,
+   "t2": 4829.26,
+   "rsi": 51.5,
+   "volx": 1.6,
+   "rs": -10.6,
+   "date": "2026-12-08",
+   "news": ""
+  },
+  {
+   "symbol": "CHOLAFIN",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": false,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 1759.5,
+   "stop": 1690.05,
+   "risk": 69.45,
+   "t1": 1863.67,
+   "t2": 1967.84,
+   "rsi": 49.3,
+   "volx": 2.13,
+   "rs": -13.5,
+   "date": "2026-12-08",
    "news": ""
   }
  ],
@@ -164,54 +54,17 @@
  "news": {
   "positive": [
    {
-    "symbol": "BOSCHLTD",
-    "score": 3.0,
-    "signal": "BUY WATCH",
-    "price": 56300.0,
-    "chg": 4.27,
-    "volx": 2.4,
-    "above20": true,
-    "news": [
-     {
-      "t": "Bosch Jumps 5% to Record High Ahead of Bonus and Split - Equitypandit",
-      "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVNST0RONko3b2R0U1RnX05mbnVHQmxiZ0c4SE8tYVFkb1dkSkdQbUh6SHp3ZzluUFZuV3BOaTJoMGl6QWdSUF9SaEE4NmcxU2gyMFdUUnhFZjQ1bzhwcHYtZU1zSXMxUlFfMU5kZXlYSk1tWk1XQ1JmX3FnRUNaZnNLYS16V2xFZHc0?oc=5",
-      "s": 5
-     }
-    ]
-   },
-   {
-    "symbol": "TCS",
-    "score": 2.0,
+    "symbol": "BSE",
+    "score": 1.3,
     "signal": "NEUTRAL",
-    "price": 2664.6,
-    "chg": 4.66,
-    "volx": 1.75,
+    "price": 4048.0,
+    "chg": -0.76,
+    "volx": 0.53,
     "above20": true,
     "news": [
      {
-      "t": "Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
-      "s": 2
-     },
-     {
-      "t": "TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
-      "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHM4bGFIcFFCby13eGd0R2YyZW9GRmdrWm9uUDM0V2Fac1VPeDVCWHdQblMtc1lJSGRsRUtnazdnenA5Y0hZM1VJZlhOZjNQbDY0eUpmRnR4el9kbjlPLUQzekFmcU4wZ09qX2VvZWplMm9PN21XQ2NEX1pmTzBOVXZqYWY4NXpGeG1sbFdHYUE3UHUxOWNMM29xSjFwODVoaU1XbGVTVQ?oc=5",
-      "s": 2
-     }
-    ]
-   },
-   {
-    "symbol": "MEESHO",
-    "score": 1.1,
-    "signal": "NEUTRAL",
-    "price": 268.65,
-    "chg": -0.02,
-    "volx": 0.43,
-    "above20": true,
-    "news": [
-     {
-      "t": "Meesho Share Price Hits Fresh Record High Before Paring Gains, Rises Nearly 150% From IPO Issue Price - Kotak Neo",
-      "l": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVpMaUNNdWRoSklJOE85dllMaXF3YmlkTXJ2XzlvTTRFT3pWRUJVek5TbV9NMXpTRTZTODBpNWpPUFZGZzV3d1BneTFlRTh5QU1VVkxET1BERjgxTUx2NEtlVFRPVF9QTlV2NFlVUHpLd1BqaG9RTzk4TW1zUXA1VUlWV1ljdlVrOU82ZDE0eXNKb0N4RXE5eW9rUVRxaGZqekhOZER3cmsybmY4Uk5FQ2JoMFZXOUpCQXhJd09lQjhubXJtVUYxRmQ0dVZYQUVjamNkLTExT0xhVk5wMEE?oc=5",
+      "t": "Shalimar Paints Gets BSE, NSE Approval for Share Swap - Machine Maker",
+      "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUjRmTmI2WmRuMTd0NHNvcHBncVpVSzVrdjBKMVdnZHBSTm0zSTVUZ2diZE9lYzFCRUdDcTVDREhoRmcyT0d0NWlYNlpkQmN5NkNSd0toc3BtbEFvc2swLVhWbk9CU2liMlVFUEJpa0VQVzBrQjBBR2U4T2g1aS13c01qUFh6U1hqOC10ZkNURQ?oc=5",
       "s": 2
      }
     ]
@@ -219,54 +72,38 @@
   ],
   "negative": [
    {
-    "symbol": "HDFCBANK",
-    "score": -3.2,
-    "signal": "NEG NEWS, price holding",
-    "price": 869.0,
-    "chg": 0.8,
-    "volx": 0.41,
-    "above20": true,
-    "news": [
-     {
-      "t": "HDFC Bank flat even as RBI MPC lifts banking index - BusinessLine",
-      "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOelQxWElKWWhKTDZFblFGcXRFUldxMFpxbUVEbklrYnZUUGxiS21OTG1iU1g0ZHM1WmNTbmlxeHR3aXJCQmg0RVZhUHp6SkpMTlFRRWprNW50MFdoXzkyT1JSYXJVMnpKUmdpU1JSOVpCd29HcW5KdHVocGtpQUdlLWJFNFJQOXg2X0Radk51U1U1NEc2aTRRdVEzUjdFQTZvLXItdlhQLXZKS3JWNFBCdVdXRGpwTmoyS2xsdDVvQUtyakEtUUhmeE5tTdIB0gFBVV95cUxNeVhvUVJZZmRSeVZDQnB4SVVIODBiYV9jRHFuZGdvVUNsek5MSTZudldqN0tqa3ppQndyelltTjNSVm4xSE80elcyUzlvSUw5NWlmb1pxNFRCRExjWWhORzR4bVpaRVRKQndkWDN6Qk1tS1owTUVNU3NLTFNENWZXcHJkaXNGbkd3TUd1QndzM3NLanZYOHFYX2xfdi1vV1JLSkY2akNVeEdTLWt1SnRQaDEtTHAyaEhJNWFFV25mbDlLY1pjMk4yeXIyTWJQeEszN3c?oc=5",
-      "s": -3
-     },
-     {
-      "t": "Vascon Engineers wins Rs 159 crore HDFC Bank LOI - Multibagg AI",
-      "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1BJWGlKeWlNWWFnNjljWmtVQVpHZ0luMzNSX3BmOU1HU0d3SHlScTJkMHNOLWFWWXFFTVNaYTJySTYyUjkxZ0VRLXhiMEVHUFh0eEtUeDNfNzlzbGk0Q2dQclV2Z3NCSVlQZzdDcTRtTVNLQndscmJNQnNkcnR3LURzTGVJTUtyWEFxTFJBSS16UEdYbTY4OUZkY1dpV1lER1lySDhfd3lqSm56cGs3bEtablJfZHRmYlhBM3Zn?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "AUBANK",
-    "score": -2.9,
-    "signal": "NEG NEWS, price holding",
-    "price": 971.8,
-    "chg": 0.91,
-    "volx": 0.96,
-    "above20": true,
-    "news": [
-     {
-      "t": "AU Small Finance Bank launches up to \u20b96,000 crore QIP; floor price set at \u20b9950 - BusinessLine",
-      "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON2xrT01fXzhVZk9jWEh2dzdrei02Nk83WnRjTlpMUlhUcmRZNFZXOGlFOTZyeWpWbXJLTW1RQUZZSllwdjRMaFBxdkcwdjhGV3lBSnE5ZWxLai1jYWlMVFZqaGJYSEFYODUyelNqRXMtbXViazhqNGlvOWNnR1l2LW9PbzRxci1Zc0oxZ0t2N3o1UFMtRExTYXAxUEJQOXh1T1FlYTJwX29tdVQ5OXBoRTE4X2szR0ZQUXBDRDB3dExqTmlUS0h5Zk12MnZmUmZ5TFFIR0ZB0gHcAUFVX3lxTE81cHFyVHZYMlBQZmVJSnBQUko2Z0Vxb2FEb01md29MMndJVlBaUHdTZDlCakszU3pLakxPX3FyZDF1WmRpaXJWcHpxeldwN0EtbXBLQlBtVmRoZXEzbTZOaEt4cG1SU0Z6ZGxyMlk0OW16cU9KNFlnbDhGbmQwOXFVVTg0WGtBcnpBYzBETThDX1JMc09BcjJJR29EM3JManN6eGh1eHFPTmVYT3F6U3J3WUdYNHNkdTdqZDFTRmxTVHF6QU9HTkJwajRYU0VrdHJJRVRSQ0FrN1I0dWM?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "TMCV",
-    "score": -1.2,
-    "signal": "NEUTRAL",
-    "price": 424.8,
-    "chg": -2.02,
-    "volx": 0.8,
+    "symbol": "ADANIPOWER",
+    "score": -3.0,
+    "signal": "AVOID/SELL",
+    "price": 186.94,
+    "chg": -5.47,
+    "volx": 71.75,
     "above20": false,
     "news": [
      {
-      "t": "Tata Motors among 5 stocks showing White Marubozu pattern",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-among-5-stocks-showing-white-marubozu-pattern/slideshow/136514400.cms",
+      "t": "Adani Power plunges 9% amid block deals; clocks \u20b917,600 crore turnover - Business Standard",
+      "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOWEzMEpJUlR6aF9Nb3hfdVFsbnVvZnBqbjc2SFYzbG1iQlh4ZWdVOEQ3dWVPM3pIaUJ6VGsxSms4YWwxcHl0RWl4SjNkTk9ZYzRYTkU0YVhiTTI2NDZnRUY4YVF5NkxLMmhXZmF2Z1pTbFZBNWpwaV9EWlFRdFowdlNHb3B5dmxBOU8xTFhDZk1TNlZqNlgyNGlmb1dtdUV6bnpHSzRtRG16Mlc3aVVHa2UwOGtZOEw5M1FNQ0FidVFRRWZfdjhheHlvai1KcUnSAdQBQVVfeXFMTjRzR2RVSHlqS0pVX2FvSmNUdjFZYjhYOWZ6blYzNjFid1loR1o1OW5KTDk4dE9acUJSX3FNS1AxamRmNWtkdkpNN0NfQW8wektsYzNldE9wZEJQb0lzTkR1eF9semRhRTI0ZTF3N3ZNQmJtbDFTQ25rMUZCUkR6SmJWUUxPT0VzOXk5VDBBZW9LeU9Fd2t0YnJGTTIzRzBuLUVJbEszOWVHYmtJaWM0YjJjTGdXTGdxaGpZNllJM2I2bU5hTUFEYXE3MTZrT2Q0Yms0V0Q?oc=5",
+      "s": -3
+     },
+     {
+      "t": "Adani Power shares crash around 9%, likely \u20b913,650 crore block deal in focus; stock up 24% YTD - Upstox",
+      "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN2tMSTRRd3JobHd0Z0NKUTVTU0ZPdkcwUDQyMWFBN0JhMjlrbFd1ZFhQZGlWc0d6eUs0bjBmMEtoU05IWUsza0RpSXZsYXRHdTZiVVRfMmpMbW9Ncm9PRl9qQVZ3T1ZsZC1IVjNFUldmLUJ1ZjVzTEFULXpYNDAtcFFPU0ZNd25jWjdLV1Q5WlJRdTZDS09GSXh3cEhJeUlKTTJKS0x0OVFSY0EwdFJ4alppeThXanh3cVNQdTRuOWVPQm5fYXl2S3NHZk9LTTZfZ24wNWhHVklxTk9LdkpwUlpR?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "ICICIBANK",
+    "score": -1.3,
+    "signal": "NEUTRAL",
+    "price": 1666.5,
+    "chg": 0.87,
+    "volx": 0.99,
+    "above20": true,
+    "news": [
+     {
+      "t": "Bank stocks shine: ICICI Bank hits new peak; BoI, Maha Bank at 52-wk highs - Business Standard",
+      "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0w4WmY1Qm5aZ1U2dnpVb2pMZmtvcGtUZXQ2U05YcmFFdmF4OGJCUTZnZmZsUDNKWU9CbFM4RkpzNGZGTDBPM0VTM1VkTXNMdHpGQzlZU3FIb0FyN1RWdks3R25INmljYURwT1JubmFDckZteVhvRlduZWdfQkY4ck9Yck9pUTM2SlN3UHlxQnVNQk9hQnJnREZTM25rbFNuRmF2OVU1OERPRFY2c0NBVVVoQnFtUS0xMzB4MllmTW9vYTBWVUlsdndTN1ZDSzYwalcxN9IB2gFBVV95cUxPMnNfa25pUHlNdlQ0OW9TR25Kd2tsSGo4bGZMZGdSOFYzai1SNG9MZUQxY2NZUl9XaGNoSHVFZk80WS1QTk9lVHBuOE1JbnE5SW0yYmxaVFRGTnlzR0tncWdlclFrS1F3bmNoeGRDOWdkVFczX3lyT2RHQmM2ZHdneFphZ3haUmt0Vm1vc3QweG50UkpaRU9iTEpNVXJmM0E0enFJUDYwRTkyOXZQT0c0WXM3SUJFbTdQeXN3dHlnRFBNdUxrcEtIWllpLW0wSmZkODdvZW81aWxNQQ?oc=5",
       "s": -3
      }
     ]
