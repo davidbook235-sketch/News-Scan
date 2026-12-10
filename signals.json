@@ -1,9 +1,9 @@
 {
- "updated": "09 Dec 2026 23:17 IST",
+ "updated": "11 Dec 2026 00:58 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
- "scanned": 248,
+ "scanned": 249,
  "swing": [
   {
    "symbol": "MOTILALOFS",
@@ -22,7 +22,7 @@
    "t1": 1411.04,
    "t2": 1542.57,
    "rsi": 70.2,
-   "volx": 2.39,
+   "volx": 2.38,
    "rs": 14.7,
    "date": "2026-12-09",
    "news": ""
@@ -44,7 +44,7 @@
    "t1": 411.11,
    "t2": 440.81,
    "rsi": 65.7,
-   "volx": 2.18,
+   "volx": 2.14,
    "rs": 6.1,
    "date": "2026-12-09",
    "news": ""
@@ -99,140 +99,18 @@
   "positive": [],
   "negative": [
    {
-    "symbol": "HDFCBANK",
-    "score": -3.5,
-    "signal": "AVOID/SELL",
-    "price": 866.5,
-    "chg": -0.51,
-    "volx": 0.63,
-    "above20": true,
-    "news": [
-     {
-      "t": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes - Kotak Neo",
-      "l": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemZocGxCUkJLNFNJWlNlejNNQTViOTNtSkkxMU9zXzFFaW1zOUZSWG5zRl9sQUFReC1KR2w2d01iTG0zTmVyUmZGaDR1VmxnWEZKRndhS3YxN0NxT3hESWo2Y05wVlhlbG1CTGktb3Fob1F2TmRGTGxVWVI0SktrNXRvaTZPUzEzUlN4c3IzWWxrN1dYbVl2LUdhRkk4X2Q2T1pjUlhtdW02aDNVdGJ6VE9vNDFaUGpqVldkTGptV3JhQXJqRV9QaDBUWFNBVDZzcnY3R0p0WHdMaFhmcVE?oc=5",
-      "s": -5
-     },
-     {
-      "t": "Best Stocks for Beginners in India 2027: HDFC Bank, TCS, HUL and More - Univest",
-      "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sVlBteHY2SUVnTDdvbGttYWR1SWdrS0FyOFFkdmZ3VU9VY1Y4SkRvaENGNE5QM3BvZlRsbjJwSlNMTmVWOW9sRE9zMFVQWVFmQl9XekpLeldHYkxpR09IR0U1QXdGbWRVOEUtUVRR?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "BANKINDIA",
-    "score": -1.9,
-    "signal": "NEUTRAL",
-    "price": 181.57,
-    "chg": 3.12,
-    "volx": 1.12,
-    "above20": true,
-    "news": [
-     {
-      "t": "Supreme Engineering clears Bank of India dues after settlement - Multibagg AI",
-      "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWpwMXZhS0Z0V01Td1A2N3RVckc3aGFEMXowd3RBVE1pem0zeU81NWtibzE0RU1wVGpkbVBzSlc0dE1xREE5X3FDdmEwZnRnanlsaVRmSVFOV3hkWTVyNWZ4UUNnR2R1cHdEeWltaXcwQ2tyTTdGTUNyc3pwTDFrUUJZa3lpYVhuU3hxOVo5djI2dmZqNmFKOFlud3R4TEdjcnAxeF9nMkJRMmt0NUdIZ3QxaEZSbTJH?oc=5",
-      "s": -3
-     },
-     {
-      "t": "Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-10-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136593019.cms",
-      "s": -2
-     }
-    ]
-   },
-   {
-    "symbol": "BANKBARODA",
-    "score": -1.8,
-    "signal": "NEUTRAL",
-    "price": 294.5,
-    "chg": 0.7,
-    "volx": 0.7,
-    "above20": true,
-    "news": [
-     {
-      "t": "Best Stocks Under 300 in India 2027: ONGC, Power Grid, Bank of Baroda - Univest",
-      "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81TTFUWU1OUU9XVmRqblY5QlhIVUVkLTZKamNhdmF1d29qcnBDb2dQTDBwemxpWDZyc0VkRjVXcnJBYVJPdmRZQjlqenZyZWcwNi1j?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "TRENT",
-    "score": -1.8,
-    "signal": "NEUTRAL",
-    "price": 3295.0,
-    "chg": -0.21,
-    "volx": 0.55,
-    "above20": true,
-    "news": [
-     {
-      "t": "Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More - Univest",
-      "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VbE40dDBLWWlMengwbENrSEp5NkNSay1QWC1ZcGY5dHQ4OGhJMjJWamRxSS1zYzRUT2gyZjYyYmtNNVhFZGxOdFVyRU9VQVAxR3d5MHY2dmctTFRrNmNONWUxWENsQQ?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "ICICIBANK",
-    "score": -1.8,
-    "signal": "NEUTRAL",
-    "price": 1665.3,
-    "chg": -0.07,
-    "volx": 0.86,
-    "above20": true,
-    "news": [
-     {
-      "t": "Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More - Univest",
-      "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VbE40dDBLWWlMengwbENrSEp5NkNSay1QWC1ZcGY5dHQ4OGhJMjJWamRxSS1zYzRUT2gyZjYyYmtNNVhFZGxOdFVyRU9VQVAxR3d5MHY2dmctTFRrNmNONWUxWENsQQ?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "TCS",
-    "score": -1.8,
-    "signal": "NEUTRAL",
-    "price": 2693.0,
-    "chg": 0.97,
-    "volx": 1.49,
-    "above20": true,
-    "news": [
-     {
-      "t": "Best Stocks for Beginners in India 2027: HDFC Bank, TCS, HUL and More - Univest",
-      "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sVlBteHY2SUVnTDdvbGttYWR1SWdrS0FyOFFkdmZ3VU9VY1Y4SkRvaENGNE5QM3BvZlRsbjJwSlNMTmVWOW9sRE9zMFVQWVFmQl9XekpLeldHYkxpR09IR0U1QXdGbWRVOEUtUVRR?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "HINDUNILVR",
-    "score": -1.8,
-    "signal": "NEUTRAL",
-    "price": 2233.6,
-    "chg": -0.87,
-    "volx": 1.28,
-    "above20": true,
-    "news": [
-     {
-      "t": "Best Stocks for Beginners in India 2027: HDFC Bank, TCS, HUL and More - Univest",
-      "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sVlBteHY2SUVnTDdvbGttYWR1SWdrS0FyOFFkdmZ3VU9VY1Y4SkRvaENGNE5QM3BvZlRsbjJwSlNMTmVWOW9sRE9zMFVQWVFmQl9XekpLeldHYkxpR09IR0U1QXdGbWRVOEUtUVRR?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
     "symbol": "INDUSINDBK",
-    "score": -1.2,
-    "signal": "NEUTRAL",
+    "score": -2.4,
+    "signal": "NEG NEWS, price holding",
     "price": 978.0,
     "chg": 4.32,
     "volx": 0.94,
     "above20": true,
     "news": [
      {
-      "t": "IndusInd Bank Shares Soar 4% as Banking Stocks Attract Buying - Equitypandit",
-      "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS215STlDYVJFUl9WWkJPbnNIc2ZrZVQ3Y0gzMTRPZUlXV3YzX2VKNnBESzhvbkVXY2xROXdiV0pUNHRqZWlkS3lzT3l2MTNVVVhya3ZxUEgxX3RZMVBESHo3aHV5V3hmZzNTU0taUUJTVjc4TGZpVElGNFZpVlFYS3VsdGZFZ2xjSE5LV3lsRWxDSDRP?oc=5",
-      "s": -3
+      "t": "IndusInd Bank probe: SAT rejects Khurana's plea for wider document access",
+      "l": "https://www.business-standard.com/markets/news/indusind-bank-probe-sat-rejects-khurana-s-plea-for-wider-document-access-126121000820_1.html",
+      "s": -5
      }
     ]
    }
