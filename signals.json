@@ -1,13 +1,13 @@
 {
- "updated": "11 Dec 2026 00:58 IST",
+ "updated": "12 Dec 2026 02:11 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
  "scanned": 249,
  "swing": [
   {
-   "symbol": "MOTILALOFS",
-   "setup": "Breakout",
+   "symbol": "BAJAJHLDNG",
+   "setup": "Pullback",
    "score": 5,
    "checks": {
     "Trend": true,
@@ -16,41 +16,19 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 1279.5,
-   "stop": 1191.81,
-   "risk": 87.69,
-   "t1": 1411.04,
-   "t2": 1542.57,
-   "rsi": 70.2,
-   "volx": 2.38,
-   "rs": 14.7,
-   "date": "2026-12-09",
+   "entry": 11833.0,
+   "stop": 11282.14,
+   "risk": 550.86,
+   "t1": 12659.3,
+   "t2": 13485.59,
+   "rsi": 54.6,
+   "volx": 1.56,
+   "rs": 0.5,
+   "date": "2026-12-10",
    "news": ""
   },
   {
-   "symbol": "NYKAA",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 381.4,
-   "stop": 361.6,
-   "risk": 19.8,
-   "t1": 411.11,
-   "t2": 440.81,
-   "rsi": 65.7,
-   "volx": 2.14,
-   "rs": 6.1,
-   "date": "2026-12-09",
-   "news": ""
-  },
-  {
-   "symbol": "ADANIPORTS",
+   "symbol": "PHOENIXLTD",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -60,37 +38,15 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 1909.0,
-   "stop": 1866.17,
-   "risk": 42.83,
-   "t1": 1973.24,
-   "t2": 2037.48,
-   "rsi": 55.2,
-   "volx": 0.57,
-   "rs": 3.2,
-   "date": "2026-12-09",
-   "news": ""
-  },
-  {
-   "symbol": "JSWINFRA",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 348.6,
-   "stop": 332.99,
-   "risk": 15.61,
-   "t1": 372.02,
-   "t2": 395.43,
-   "rsi": 52.6,
-   "volx": 1.67,
-   "rs": -4.0,
-   "date": "2026-12-09",
+   "entry": 2260.0,
+   "stop": 2160.28,
+   "risk": 99.72,
+   "t1": 2409.58,
+   "t2": 2559.17,
+   "rsi": 57.2,
+   "volx": 0.65,
+   "rs": 10.6,
+   "date": "2026-12-10",
    "news": ""
   }
  ],
@@ -99,18 +55,118 @@
   "positive": [],
   "negative": [
    {
-    "symbol": "INDUSINDBK",
-    "score": -2.4,
-    "signal": "NEG NEWS, price holding",
-    "price": 978.0,
-    "chg": 4.32,
-    "volx": 0.94,
+    "symbol": "BSE",
+    "score": -4.5,
+    "signal": "AVOID/SELL",
+    "price": 4039.0,
+    "chg": -1.83,
+    "volx": 0.89,
     "above20": true,
     "news": [
      {
-      "t": "IndusInd Bank probe: SAT rejects Khurana's plea for wider document access",
-      "l": "https://www.business-standard.com/markets/news/indusind-bank-probe-sat-rejects-khurana-s-plea-for-wider-document-access-126121000820_1.html",
-      "s": -5
+      "t": "MAHABANK Share Price Today - Bank of Maharashtra on NSE/BSE - scanx.trade",
+      "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yYVl6STljQklBa3Q5NW1xalUwS0VDMEJ1ek4wOVRtT2RDeXVyUkswTzdGS2t3VHZoZnNnUXpEaklZc1Jzcm1ya3BmTklUMWVVZXYycHJCY0NRVFQ4eFhiYg?oc=5",
+      "s": -3
+     },
+     {
+      "t": "SpiceJet warns of shutdown, says BSE trading ban puts Rs 2,000-crore investment at risk - The Financial Express",
+      "l": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMlA2NjZiV0ZmZy0zU3hLVTQ4MHFwbzBTZVRBTUJPMUtRcXpSNWUwc3c1b3N2eHZiaXBkS2tnUjNqUjZwYzVXM1lDYmtjZ1hlTHhJOVN5N1A5S0pYUlVINmxRVGtnaXV5WEc5Z0lyRHpwR3VpdTNQTkhjWXA3YWZPUG8xTnRFdmpXLWZVcDJlUVdfMGNMMmdBd3pDOUNpT2I2cmpENUNHZHFoTHNOZkJMczFhNi1mUkVQS0I3Q2xxMTBkQTZUMGdGU1R5ekZqTXBBU0htTHA3dm1CMWtHXzJWVVU5aklERTRLdEHSAfABQVVfeXFMTWN5dndoX29mTUFKalBTYmtMR25YQVBsaUhjMGRITTZ2LV9kS05sNzRGcl96bDZVQl9TblRIc0NVc1FlZ0lWUE1uOHBkcmVtX2g2cWI0MWZUUXBpQVNfVV9TanFCSFdzWjFhZ2lmQVJJaThySXNTNVBHMFFMdU9RUU5OTERwanl1c2drOVhQTTZubWdFcERpVWdVY0lCZ0xIMmdTWHBtSURBRjdVa0wzNG9RLTNxWnRkbndDblRmX0VwMF9VOVNhZ1hYLW1YU0dwYUFLTGRlNlpSRVJsRlFOcEdoak81ZW1SU3lmNXBXMHZJ?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "HDFCBANK",
+    "score": -2.5,
+    "signal": "AVOID/SELL",
+    "price": 854.0,
+    "chg": -1.44,
+    "volx": 0.64,
+    "above20": true,
+    "news": [
+     {
+      "t": "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-laggards-of-2026-infosys-hdfc-bank-and-8-others-that-weighed-on-the-index-see-the-full-list/slideshow/136649745.cms",
+      "s": -3
+     },
+     {
+      "t": "Bank Nifty Rises Over 1% Above 64,500 as Axis Bank, HDFC Bank and Kotak Mahindra Bank Lead Gains on 11 December - Kotak Neo",
+      "l": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYzBRWk1aWl9FX0p1eG51N1JaeGlvYU9odmdFeVhqRlUzNGpGcEpQWkhxc2NNSGdrc0IyZDVqSkNlSHNWc1JEUkNBU2VGUWN1QngyWW5BUEZHbUFwR3JZVUZ2RjEwQ29ncHlUdUtGdHJFOHduaXZpQ2phblozTVZjdWp6OGktMjhVTHVzTjVMSjBITjBaNTFQQ2tid3dEQ2JZOVZTTXVvTHl2aTdWOHppdkxnSE85TWN0N08xNWg4Z1MtZVBPYW95QVlKUkxsbFFhNEJBUFM2UUgzZ2VvUGpKZGI0Yk83ZVRjenBR?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "MAHABANK",
+    "score": -1.9,
+    "signal": "NEUTRAL",
+    "price": 105.44,
+    "chg": -0.25,
+    "volx": 0.91,
+    "above20": true,
+    "news": [
+     {
+      "t": "MAHABANK Share Price Today - Bank of Maharashtra on NSE/BSE - scanx.trade",
+      "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yYVl6STljQklBa3Q5NW1xalUwS0VDMEJ1ek4wOVRtT2RDeXVyUkswTzdGS2t3VHZoZnNnUXpEaklZc1Jzcm1ya3BmTklUMWVVZXYycHJCY0NRVFQ4eFhiYg?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "KOTAKBANK",
+    "score": -1.4,
+    "signal": "NEUTRAL",
+    "price": 510.0,
+    "chg": -1.68,
+    "volx": 0.78,
+    "above20": true,
+    "news": [
+     {
+      "t": "Bank Nifty Rises Over 1% Above 64,500 as Axis Bank, HDFC Bank and Kotak Mahindra Bank Lead Gains on 11 December - Kotak Neo",
+      "l": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYzBRWk1aWl9FX0p1eG51N1JaeGlvYU9odmdFeVhqRlUzNGpGcEpQWkhxc2NNSGdrc0IyZDVqSkNlSHNWc1JEUkNBU2VGUWN1QngyWW5BUEZHbUFwR3JZVUZ2RjEwQ29ncHlUdUtGdHJFOHduaXZpQ2phblozTVZjdWp6OGktMjhVTHVzTjVMSjBITjBaNTFQQ2tid3dEQ2JZOVZTTXVvTHl2aTdWOHppdkxnSE85TWN0N08xNWg4Z1MtZVBPYW95QVlKUkxsbFFhNEJBUFM2UUgzZ2VvUGpKZGI0Yk83ZVRjenBR?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "AXISBANK",
+    "score": -1.4,
+    "signal": "NEUTRAL",
+    "price": 1424.0,
+    "chg": 0.4,
+    "volx": 0.4,
+    "above20": true,
+    "news": [
+     {
+      "t": "Bank Nifty Rises Over 1% Above 64,500 as Axis Bank, HDFC Bank and Kotak Mahindra Bank Lead Gains on 11 December - Kotak Neo",
+      "l": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYzBRWk1aWl9FX0p1eG51N1JaeGlvYU9odmdFeVhqRlUzNGpGcEpQWkhxc2NNSGdrc0IyZDVqSkNlSHNWc1JEUkNBU2VGUWN1QngyWW5BUEZHbUFwR3JZVUZ2RjEwQ29ncHlUdUtGdHJFOHduaXZpQ2phblozTVZjdWp6OGktMjhVTHVzTjVMSjBITjBaNTFQQ2tid3dEQ2JZOVZTTXVvTHl2aTdWOHppdkxnSE85TWN0N08xNWg4Z1MtZVBPYW95QVlKUkxsbFFhNEJBUFM2UUgzZ2VvUGpKZGI0Yk83ZVRjenBR?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "EICHERMOT",
+    "score": -1.2,
+    "signal": "NEUTRAL",
+    "price": 8252.0,
+    "chg": 0.28,
+    "volx": 0.33,
+    "above20": true,
+    "news": [
+     {
+      "t": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms",
+      "s": -3
+     },
+     {
+      "t": "Auto stocks outperform; Eicher Motors hits new high; TaMo PV, M&M gain 2% - Business Standard",
+      "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXNRT0VRaGZ0UXFVZjlJc1VNT0p2VWJBNTV4TU15b2ZhQXowcXAxYjI3STc5S0JnMG9ULTdYTVdCQUk5eXVYQ2JPWW5RSUFnV1M4MzhkUlR3aHV5T2FqYWNBWktTQjREdll6Vl9GbmU2X0lzQWloZ0RxN3JuWXZobkltMi1FQXVMaVlPY1dXdEJWUjlacGlTaXdhUXAxLTVsXzVPQ056WnFkWThQMHB2OVVuYy10eXRZX0kxbnZ2azZXdEVUazRFVExJNWoxUUFKLXNvVtIB2gFBVV95cUxNTF9IRE5rZ1J3UFNPanY2VVREd0t6WmFCSllvcm9fNnY1MzNiLXpLQVRCN3RhYUdBV0J2a3JfeklDaWZwMFRqV2pvQzE5OE5SQnFjcFVpcktETS1JOXc1N2tYLXdLVWhXME9qNThQc3czZVlmNkltRktLbjlLeDB2RmpqUFZiemNRcUFLeGZQYndNRFcwc3VFR3E1NnNYWU5Mb3VvSkZqeW53bFhvNHRxQVRrMzh4a3M5MkN1alpya3I0S0FObXVmMUd1clNpQndHZnR1RldfU3VSQQ?oc=5",
+      "s": 2
+     },
+     {
+      "t": "Auto stocks outperform; Eicher Motors hits new high; TaMo PV, M&M gain 2%",
+      "l": "https://www.business-standard.com/markets/news/auto-stocks-outperform-eicher-motors-hits-new-tata-motors-pv-m-m-gain-2-126121100281_1.html",
+      "s": -1
      }
     ]
    }
