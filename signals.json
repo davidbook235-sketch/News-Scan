@@ -1,13 +1,13 @@
 {
- "updated": "15 Dec 2026 02:10 IST",
+ "updated": "16 Dec 2026 05:41 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
- "scanned": 249,
+ "scanned": 248,
  "swing": [
   {
-   "symbol": "INDIGO",
-   "setup": "Breakout",
+   "symbol": "DRREDDY",
+   "setup": "Pullback",
    "score": 5,
    "checks": {
     "Trend": true,
@@ -16,59 +16,81 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 5820.0,
-   "stop": 5552.45,
-   "risk": 267.55,
-   "t1": 6221.33,
-   "t2": 6622.66,
-   "rsi": 67.5,
-   "volx": 1.62,
-   "rs": 6.7,
-   "date": "2026-12-11",
+   "entry": 1372.6,
+   "stop": 1341.21,
+   "risk": 31.39,
+   "t1": 1419.69,
+   "t2": 1466.78,
+   "rsi": 48.9,
+   "volx": 1.4,
+   "rs": 9.2,
+   "date": "2026-12-14",
    "news": ""
   },
   {
-   "symbol": "BLUESTARCO",
-   "setup": "Pullback",
+   "symbol": "BOSCHLTD",
+   "setup": "Breakout",
    "score": 4,
    "checks": {
     "Trend": true,
     "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
+    "Volume": true,
+    "Momentum": false,
     "Setup": true
    },
-   "entry": 1755.0,
-   "stop": 1701.58,
-   "risk": 53.42,
-   "t1": 1835.13,
-   "t2": 1915.27,
-   "rsi": 57.6,
-   "volx": 0.2,
-   "rs": 10.5,
-   "date": "2026-12-11",
+   "entry": 57700.0,
+   "stop": 55769.55,
+   "risk": 1930.45,
+   "t1": 60595.68,
+   "t2": 63491.36,
+   "rsi": 79.3,
+   "volx": 1.65,
+   "rs": 6.8,
+   "date": "2026-12-14",
    "news": ""
   },
   {
-   "symbol": "BHARTIARTL",
+   "symbol": "TATACOMM",
+   "setup": "Breakout",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": false,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 1884.3,
+   "stop": 1776.52,
+   "risk": 107.78,
+   "t1": 2045.98,
+   "t2": 2207.65,
+   "rsi": 68.3,
+   "volx": 11.84,
+   "rs": -4.4,
+   "date": "2026-12-14",
+   "news": ""
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
    "setup": "Pullback",
    "score": 4,
    "checks": {
     "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
+    "RelStrength": false,
+    "Volume": true,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 2024.0,
-   "stop": 1971.52,
-   "risk": 52.48,
-   "t1": 2102.72,
-   "t2": 2181.43,
-   "rsi": 46.2,
-   "volx": 0.63,
-   "rs": 0.1,
-   "date": "2026-12-11",
+   "entry": 10633.0,
+   "stop": 10087.42,
+   "risk": 545.58,
+   "t1": 11451.37,
+   "t2": 12269.75,
+   "rsi": 54.5,
+   "volx": 1.41,
+   "rs": -20.5,
+   "date": "2026-12-14",
    "news": ""
   }
  ],
@@ -76,43 +98,49 @@
  "news": {
   "positive": [
    {
-    "symbol": "PATANJALI",
-    "score": 1.3,
+    "symbol": "TECHM",
+    "score": 1.6,
     "signal": "NEUTRAL",
-    "price": 333.5,
-    "chg": -15.2,
-    "volx": 6.83,
-    "above20": false,
-    "news": [
-     {
-      "t": "Patanjali Foods soars 8% on share buyback plan; board to meet on Dec 16",
-      "l": "https://www.business-standard.com/markets/news/patanjali-foods-soars-8-on-share-buyback-plan-board-to-meet-on-dec-16-126121400475_1.html",
-      "s": 2
-     },
-     {
-      "t": "Patanjali Foods Shares in Focus as Board to Consider \u20b91,344 Crore Share Buyback on 16 December - Kotak Neo",
-      "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZkNMVmRDUUJ5VERDS1gyVDVyMGV5R3BrblFveGN1eDE1aTlLY2ptT1VvSDhUN3dweXR0b3VPMUduc3JUZ0NrWWE2aGdKTGg0SzZVVzFZY0lSUHZ6Tkx2Mm5BYzFzVWo2b3loa0FIR3hDSTNEUzM5T3M4bEJVLUJ3aW04M3VtampxeFdyYk1DdGlLbC1fSk13aGxMdUF3M1otQjJDM2VVekxwc1pmTW5ITUpsc2pVUXBiY3JEZjZWZUtUaGVfVDJFRFNR?oc=5",
-      "s": 2
-     }
-    ]
-   },
-   {
-    "symbol": "BSE",
-    "score": 1.3,
-    "signal": "NEUTRAL",
-    "price": 4085.0,
-    "chg": 1.14,
-    "volx": 0.96,
+    "price": 949.0,
+    "chg": -0.68,
+    "volx": 0.56,
     "above20": true,
     "news": [
      {
-      "t": "Hubtown gets NSE, BSE approval for QIP share listing - scanx.trade",
-      "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeEpWZ3BNU0VlcHEtdXVfaHgzaHdEVzFtQ0hSRGhYU2phdUpsZnpOdFNaSFJqUlpoNlIzS25nc09XMURzZ2VJNlZ1NzhDeXlKM1JwS09qaDdLRm9hUkVPNjZ4QmdFa1hVNUFBaS0tRUhxajNGX0VXN2d2VFVWNC1IRlhSSVdFNGlGR2J4ZXRmOHd5NTE1QkJybDlGYmtLUjR3Qlpud2hsWF8?oc=5",
+      "t": "Nifty 50 stocks: Tech Mahindra, Eicher, Apollo Hospitals hit record highs",
+      "l": "https://www.business-standard.com/markets/news/nifty-50-stocks-tech-mahindra-eicher-apollo-hospitals-hit-record-highs-on-tuesday-126121500551_1.html",
+      "s": 4
+     },
+     {
+      "t": "Nifty 50 stocks: Tech Mahindra, Eicher, Apollo Hospitals hit record highs - Business Standard",
+      "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNREd6RXRIRmwzYWZTaFptQXM2eEVVclg5TUdlS0NXTnVpZXZqdGxQTzZjcTlVQUZNdDNqLUJUVlZ6ejVhYkxiMUwxS21KaUdnV084cVQ2eUZQekRCUHdtYnFmaWlLcGJKaTBQMzJDaE5rRVk1MjJla0xpaWRJUVZ6WUNtY280M216ZXZmMnlsTGVqaFVZMC05Y1p5c0JOOGRaT1BLdTU5a3F1YzdaNFJlNDNPWUxPNTlTcGQtXzNNTzBIdlU2aElOM2JkY1pxRXhyZG9DeUxjUjdmR1JxTmVyNC1n0gHnAUFVX3lxTE5rczZNR0pZQ1pqMjdJUnBTQ3hXOW9XOUhfRjJvNTh0cmNqek1QNW90bXBTZVpzX0dYdHhTel9DVEdTdGJZZTFJQ1pnRnFKSXg4aDg5X1NlUHFJMV9oSHNra05EbG9fWV9fSmR3SXI4VDJoTUNtTldGbWtITXRDUEQyVzR1T0tZcFlOWEZ3RXNoQ1Q1Q18yc1JLRDFLbU9paHFSWWJzSTE3YmxMYUxWdHVnT2FCaTAtc3RBYTd1VThMLXJRd2NZZmN1VnMzemJ3c1I5djVmVWgzSVFmaF9jUjZYdkUxLU0wOA?oc=5",
       "s": 2
      }
     ]
    }
   ],
-  "negative": []
+  "negative": [
+   {
+    "symbol": "HDFCBANK",
+    "score": -2.2,
+    "signal": "NEG NEWS, price holding",
+    "price": 875.0,
+    "chg": 0.85,
+    "volx": 0.42,
+    "above20": true,
+    "news": [
+     {
+      "t": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
+      "s": -3
+     },
+     {
+      "t": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XTzhGSUFMZ1NyVWthWVk2cEZ3RHZQc0VuT3BxQTBWM3B2V2hIQTBBOENtV0loTTBwXy0tczFvQXEwZlRLTlVhS2hmSkdJb3hFX3JlSlJBTU1weTg?oc=5",
+      "s": -3
+     }
+    ]
+   }
+  ]
  }
 }
