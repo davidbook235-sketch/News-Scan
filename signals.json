@@ -1,34 +1,12 @@
 {
- "updated": "16 Dec 2026 20:45 IST",
+ "updated": "17 Dec 2026 16:23 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
  "scanned": 249,
  "swing": [
   {
-   "symbol": "GLENMARK",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 3125.2,
-   "stop": 2936.74,
-   "risk": 188.46,
-   "t1": 3407.89,
-   "t2": 3690.58,
-   "rsi": 72.0,
-   "volx": 2.3,
-   "rs": 19.5,
-   "date": "2026-12-16",
-   "news": ""
-  },
-  {
-   "symbol": "MEESHO",
+   "symbol": "PNB",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -38,216 +16,258 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 261.9,
-   "stop": 251.7,
-   "risk": 10.2,
-   "t1": 277.2,
-   "t2": 292.5,
-   "rsi": 55.6,
-   "volx": 0.32,
-   "rs": 11.0,
-   "date": "2026-12-16",
+   "entry": 143.86,
+   "stop": 139.67,
+   "risk": 4.19,
+   "t1": 150.15,
+   "t2": 156.43,
+   "rsi": 49.7,
+   "volx": 0.5,
+   "rs": 14.4,
+   "date": "2026-12-17",
    "news": ""
   },
   {
-   "symbol": "SUNPHARMA",
-   "setup": "Breakout",
+   "symbol": "PETRONET",
+   "setup": "Pullback",
    "score": 4,
    "checks": {
     "Trend": true,
     "RelStrength": true,
-    "Volume": true,
-    "Momentum": false,
-    "Setup": true
-   },
-   "entry": 2084.3,
-   "stop": 1992.75,
-   "risk": 91.55,
-   "t1": 2221.63,
-   "t2": 2358.96,
-   "rsi": 73.8,
-   "volx": 2.15,
-   "rs": 3.6,
-   "date": "2026-12-16",
-   "news": ""
-  },
-  {
-   "symbol": "LT",
-   "setup": "Breakout",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
+    "Volume": false,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 4290.0,
-   "stop": 4142.08,
-   "risk": 147.92,
-   "t1": 4511.89,
-   "t2": 4733.77,
-   "rsi": 67.4,
-   "volx": 2.35,
-   "rs": -0.6,
-   "date": "2026-12-16",
+   "entry": 335.5,
+   "stop": 324.3,
+   "risk": 11.2,
+   "t1": 352.3,
+   "t2": 369.1,
+   "rsi": 54.6,
+   "volx": 0.61,
+   "rs": 9.8,
+   "date": "2026-12-17",
+   "news": ""
+  },
+  {
+   "symbol": "BANKINDIA",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 164.82,
+   "stop": 158.82,
+   "risk": 6.0,
+   "t1": 173.83,
+   "t2": 182.83,
+   "rsi": 51.7,
+   "volx": 0.65,
+   "rs": 8.8,
+   "date": "2026-12-17",
+   "news": ""
+  },
+  {
+   "symbol": "TRENT",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 3221.0,
+   "stop": 3087.07,
+   "risk": 133.93,
+   "t1": 3421.9,
+   "t2": 3622.8,
+   "rsi": 51.0,
+   "volx": 1.13,
+   "rs": 7.0,
+   "date": "2026-12-17",
+   "news": ""
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 12050.0,
+   "stop": 11791.55,
+   "risk": 258.45,
+   "t1": 12437.68,
+   "t2": 12825.36,
+   "rsi": 47.4,
+   "volx": 0.61,
+   "rs": 1.7,
+   "date": "2026-12-17",
+   "news": ""
+  },
+  {
+   "symbol": "HDFCAMC",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 2701.0,
+   "stop": 2610.4,
+   "risk": 90.6,
+   "t1": 2836.9,
+   "t2": 2972.8,
+   "rsi": 57.5,
+   "volx": 0.73,
+   "rs": 1.1,
+   "date": "2026-12-17",
+   "news": ""
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 2038.0,
+   "stop": 1972.16,
+   "risk": 65.84,
+   "t1": 2136.75,
+   "t2": 2235.51,
+   "rsi": 49.3,
+   "volx": 0.68,
+   "rs": 0.3,
+   "date": "2026-12-17",
    "news": ""
   }
  ],
  "exits": [],
  "news": {
-  "positive": [],
+  "positive": [
+   {
+    "symbol": "PATANJALI",
+    "score": 2.4,
+    "signal": "TRAP? (price falling)",
+    "price": 313.0,
+    "chg": -5.15,
+    "volx": 8.38,
+    "above20": false,
+    "news": [
+     {
+      "t": "Patanjali Foods Share Price Falls over 3% Despite \u20b9965 Crore Buyback Approval; Check Details - Kotak Neo",
+      "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUURETGlCZ1ljN0hoN0xBQzNHTVd2ZnQxeTQ1NkxnTGwwRW03VENkZjVXNVQ0ZHBiREZmVng4QjJOUUdvLXVDYlZ2bDk0bGJHLUl3Y0RrcDdGUTlLVlJMYnBQdkdDZ21SRzZ5bmliRXRWZ2FGOGRUWk5nMnc1UV9meWtDWE1UU3ZIa0JVZXRWR0RPcS04Sk5qSWE1NGYtYVBHUE1fcGlVSGpEM2ppd2RFSGxkYWFMRlNCQjNOOGJMU1hRWGhsWlE?oc=5",
+      "s": 4
+     }
+    ]
+   },
+   {
+    "symbol": "ZYDUSLIFE",
+    "score": 1.7,
+    "signal": "NEUTRAL",
+    "price": 1333.5,
+    "chg": 6.41,
+    "volx": 4.63,
+    "above20": true,
+    "news": [
+     {
+      "t": "Zydus Lifesciences surges 8% on huge volumes; here's why",
+      "l": "https://www.business-standard.com/markets/news/zydus-lifesciences-surges-8-on-huge-volumes-here-s-why-126121700577_1.html",
+      "s": 2
+     }
+    ]
+   },
+   {
+    "symbol": "SIEMENS",
+    "score": 1.2,
+    "signal": "NEUTRAL",
+    "price": 3807.0,
+    "chg": 1.12,
+    "volx": 13.26,
+    "above20": true,
+    "news": [
+     {
+      "t": "Siemens jumps 6%, CG Power and Hitachi Energy gain over 3% as electrical equipment stocks rally - Business Upturn",
+      "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbG5kRkppTFRaQmIyd0lxdVBNS05MaGpxakpSbTVsNFBUQ0ktdE54QkpaT3M3VjkyS0lrNlRzOWlIT1NaX3NucVpXR2RqRVVSS1EwRjVZOUxXMklCN2RWdC02N2VPUUlubnVJZ1lXY0MwUlhMX2JvUldrb1lVS1phc1VQWHFCWmdpS0xiSnJ3VG9hWFNNYWFzb1FpaGp0TVhLa19hOGt5dXFkOFhST3VGbEVVWFZ1cGhxMFh0MGZDVG54ZG5BcE5xb3Y1RUJBbF9f?oc=5",
+      "s": 2
+     }
+    ]
+   }
+  ],
   "negative": [
    {
-    "symbol": "MAHABANK",
-    "score": -7.1,
-    "signal": "AVOID/SELL",
-    "price": 94.85,
-    "chg": -9.03,
-    "volx": 7.51,
-    "above20": false,
-    "news": [
-     {
-      "t": "Bank of Maharashtra shares crash 11% after state's drought relief package; biggest fall in two-and-a-half years - Moneycontrol.com",
-      "l": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQM21haDFNT0xsend4NG5VR3lPeTlJdm41YVpCbnJ1bDljMlBTOGRna3VIWElzam01U1JZTGo0bHFLS004Z0FWaW5NTDVSN1pkNFFFWGNWOFAxMDZTNnV1UXhqZzZucHdPYlFHcENPRTNuM2pUc0F6ZjQzTHQyNkhQNHFWWnRRdDRneVhqalNUTVY5QjNYWmhyMW1QZTVLYzhmMXhjSmlJZk9GaTBPeS1xdVJlWjRRbkhuVENKSlEzM1hkSnFvY1BQNEdrR2NjTkdXSXdXenR1YlMzS25LRlRGY3QxOUdjUWNSUFdON1JJNXczdDI3OTJIbWc3OUcwS3Jha1Jn?oc=5",
-      "s": -6
-     },
-     {
-      "t": "Bank of Maharashtra shares plunge 10% as state announces farmer relief package",
-      "l": "https://www.business-standard.com/markets/news/bom-shares-plunge-10-as-state-announces-farmer-relief-package-126121600220_1.html",
-      "s": -3
-     },
-     {
-      "t": "Bank of Maharashtra shares plunge 11.5%, suffer biggest single-day fall in two-and-a-half years; PSU banks fall - TradingView",
-      "l": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ1lLM05KNXV3WldrZE53NXhyOVVuektXNGI4djBWUk9jX3dLR3kzaXBWZ3RFajZRTEx6ckhEbjhDWnBYUWM4OGpicUtWS2lVUUFheE1kN1dzakI2MlpjdngzRGFKaGc3eklILVhpTkd2ZGp6dy1GNlp0NEFfaHhjbzRpNVpvbVhWQmpMeVhlSGVHLUxTOEhBX21DTHF1NDNDVVV2SElidjQ1UWcwMXoxN3VLUGtJQVFjYUZXRVlQdi1fMVUtVmxKM1o4NFpBdXJCRkpxemlsTngtbkhiV2ZySDF5UnR0YlY5SklBM2pNZGVxUGVBbWdOR3ZiY0RsVkli?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "CANBK",
-    "score": -3.1,
-    "signal": "AVOID/SELL",
-    "price": 126.01,
-    "chg": -2.87,
-    "volx": 0.97,
-    "above20": false,
-    "news": [
-     {
-      "t": "Canara Bank Share Price - Live NSE: CANBK Stock Price & Chart - Upstox",
-      "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRFh4d2VXcmV1N083elQyNWo0Zllrd1FYZFZ5M0R5bVJXc2dscTJ1MUxZLWJxXzBnUmRaZEc2TTV2YS1HME9Sby02cXBKcHFURWNkV1BiQjFNWE56TTZN?oc=5",
-      "s": -3
-     },
-     {
-      "t": "Indian Bank vs Canara Bank Share: Returns, P/E, ROE and Q2 Profit - Univest",
-      "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mcVhiVTFGQjRNdi1wY1pNc3JvYlNkOWRvQ1VuYkVvY1k1TXdMTHR0TndON3JtTDZHOGp4Tnoya3JDSHd0TjlVNHVxX3pzbXFVVF9wNkpBYjhOa3M1ak9PU2d4T25qdDBMZWtIRFREeVRzbHpWenZn?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "INDIANB",
-    "score": -1.7,
-    "signal": "NEUTRAL",
-    "price": 896.2,
-    "chg": -2.43,
-    "volx": 1.31,
-    "above20": false,
-    "news": [
-     {
-      "t": "Indian Bank vs Canara Bank Share: Returns, P/E, ROE and Q2 Profit - Univest",
-      "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mcVhiVTFGQjRNdi1wY1pNc3JvYlNkOWRvQ1VuYkVvY1k1TXdMTHR0TndON3JtTDZHOGp4Tnoya3JDSHd0TjlVNHVxX3pzbXFVVF9wNkpBYjhOa3M1ak9PU2d4T25qdDBMZWtIRFREeVRzbHpWenZn?oc=5",
-      "s": -3
-     },
-     {
-      "t": "Indian Bank Q2FY27 Results: Standalone net profit rises to \u20b93,462.2 crore - scanx.trade",
-      "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlpKSC15NzVxR0x5R3dkdkRIVFdJcVBpalJMM2VCYmNNLWVKajhwUFU2SnQ3eTh2SjZqdzB2Z296bVFSOVpLU0hJSUdQcWVkTmxacTVEMzViNC1wMTdWVlBKNnQzRVYyWTdRd0xCaGwzbUZfc0lXZWJuYzBrdVFiSTc5NlkyRzZwQkNGRXVMNklLRU5uTmF2ZG9leEhER0JrMm9tYmZTRkNhbUxSWlN2Uzc4SUVMeDdhc3B2Wk1FQVZYUzg?oc=5",
-      "s": -1
-     }
-    ]
-   },
-   {
-    "symbol": "INDUSINDBK",
-    "score": -1.7,
-    "signal": "NEUTRAL",
-    "price": 981.85,
-    "chg": 1.88,
-    "volx": 0.95,
-    "above20": true,
-    "news": [
-     {
-      "t": "IndusInd Bank shares rise over 2% as brokerages see up to 30% upside on profitability improvement - TradingView",
-      "l": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWjU2NjN5TFFaS09MblpYZjlNUkoxOE8zV0VqdGZSZHh4NTVkLTJJMWNva0VmR04yYUJzLXp2ajdSU0NvcEtGYVpFazhrZm83QlJmNnFsRUZfZUw4NTBROTZ3OGpjdHZLdm1nQ2xkMFRtdnVxX3RxV2lYNWJnbUVIYlQ5NTMwSW5ERFJuSU41RDdjcUdyMmtkRkFTZmdMVmwzVEMyWGhISGtpRWV6dWFhYUp4QjJ1NWZxallrcVQyUnVGb1NnWG9rMjZiZGhfUmdrREVIblNLdVRJU0V3Tjg3b2hMemMtdlZpejItVV9JVQ?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
     "symbol": "HDFCBANK",
-    "score": -1.7,
-    "signal": "NEUTRAL",
-    "price": 879.0,
-    "chg": 0.55,
-    "volx": 0.56,
+    "score": -5.2,
+    "signal": "AVOID/SELL",
+    "price": 877.5,
+    "chg": -0.17,
+    "volx": 0.9,
     "above20": true,
     "news": [
      {
-      "t": "HDFC Bank, Maruti among 10 stocks with fresh \u2018buy\u2019 calls offering up to 36% upside",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
+      "t": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near \u20b9874 - TradingView",
+      "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTzJIZjhNbENBOW9xZXJqSklCZGtmeDQzdUEyWHNnTjVQVUZhWTM2M3dKUVo1RkNWR3hWZThReEZTekVRUGExU19vdEZObEt0QjVKdXl1UzFqQUpDODZlYUY1blJ4cEgwLVc5aFB3TlJvalNEYWNtRHJTdk5kbUhDQXBvc1Jpa1BqdlhqMEEtU3NSMUhzdEdobmFVb1phNU54Z0l2M0p1SGc2Y3VwT0ZPOVZ3OEpSc3BvSjVYeVBwcE9Yb1U?oc=5",
       "s": -3
      },
      {
-      "t": "HDFC Bank share price target raised by Bernstein, retains lender as top pick among bank stocks - The Economic Times",
-      "l": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOazdkY3JtdzJBRE9MUjRZa25FbERoakFpZWQwUTlzajNmb3BOTDlQT25WX0Q5VUhPang2Sk10R2F6NEc2MXM0ekV4c1Q0aV9ZMWxyaHV0ZVhOS0FsYk8tSlo5Q1FuUTNVcXczSVhOUW9FYkhiTDN2dEZmaVVfU3p2R0VFcVhiLTV5UXpYeEZhOWpnYkRTcmpVd0lXZ0steXV0LXlBV0FTTEJyM3Z1M0tkUmtodWtjb3FBVEhoZUxGaUpRMU9rZUhhcDZ4Und1MFRyaG1tTEtTaXlHSGJYYTROT2c3Zk1MV1ZnaklOLUVST0pLRDJ5elV6R2ItajlHTzBK0gGAAkFVX3lxTE5rN2Rjcm13MkFET0xSNFlrbkVsRGhqQWllZDBROXNqM2ZvcE5MOVBPblZfRDlVSE9qeDZKTXRHYXo0RzYxczR6RXhzVDRpX1kxbHJodXRlWE5LQWxiTy1KWjlDUW5RM1VxdzNJWE5Rb0ViSGJMM3Z0RmZpVV9TenZHRUVxWGItNXlRelh4RmE5amdiRFNyalV3SVdnSy15dXQteUFXQVNMQnIzdnUzS2RSa2h1a2NvcUFUSGhlTEZpSlExT2tlSGFwNnhSd3UwVHJobW1MS1NpeUdIYlhhNE5PZzdmTUxXVmdqSU4tRVJPSktEMnl6VXpHYi1qOUdPMEo?oc=5",
+      "t": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near \u20b9874 - BusinessLine",
+      "l": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRWloQ2luelJJamF3WjMyTmdRekxEbkl4T3V6djZHRzhWQ3lRMEFNczMwLUxBb0VSVFU3aWNPYVlYb1d4R1QzNzJTM1RMQ1o1V3h2anBUZmZmNDZkVlRMZS1Ob1lJWEkyNFBfd0VpSUNyTU5jRFF0OXZITUxpLUY0ZGNNQ1NsdTRuWG9RWlhaQ1NNdmtYOENQajNuZkNoaUljQkpRTDNFTE0yTFJZZmNEc0h6bVVvWEVkWWdGTk5IYnF6QkJLX0JuQnZDMGhUbmtwRzVuVWJZc9IB3gFBVV95cUxQTlRwZk45NkRibDVlbk1zV1NscldBbGpTbkpKTTNVXy1jQjRBV1hFRklOSkI5VzVOdHMtMlZ3WEhuaEJ6b1BTTXU2eGZtcXZwbkRtTXl3VS1jUjk3aTM2RVlKRkl3RUZQeUp2NjVBdWV3NE1jYlgzNHdjMGxVcm9KREhUa2JhMlhaSy11eDdDdzVJNFVOTkcyOFo2bGhwTDd2Ymtxa1UyelUwR1RzMHlDcmFESnNlaTR0RWNTVDZ0eGdpRFBiMnc2aWNTUGNVYzlIc280MF9pbDJsZHpqTGc?oc=5",
+      "s": -3
+     },
+     {
+      "t": "From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms",
       "s": -1
      }
     ]
    },
    {
-    "symbol": "MARUTI",
-    "score": -1.3,
+    "symbol": "SBIN",
+    "score": -2.0,
     "signal": "NEUTRAL",
-    "price": 13600.0,
-    "chg": -0.39,
-    "volx": 0.54,
-    "above20": true,
-    "news": [
-     {
-      "t": "HDFC Bank, Maruti among 10 stocks with fresh \u2018buy\u2019 calls offering up to 36% upside",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "RELIANCE",
-    "score": -1.2,
-    "signal": "NEUTRAL",
-    "price": 1240.0,
-    "chg": -2.44,
-    "volx": 0.68,
+    "price": 1082.8,
+    "chg": 0.82,
+    "volx": 0.6,
     "above20": false,
     "news": [
      {
-      "t": "\u200bJefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
+      "t": "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
+      "l": "https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html",
       "s": -3
      }
     ]
    },
    {
-    "symbol": "LAURUSLABS",
-    "score": -1.0,
+    "symbol": "CUMMINSIND",
+    "score": -1.7,
     "signal": "NEUTRAL",
-    "price": 2662.0,
-    "chg": -5.82,
-    "volx": 1.31,
+    "price": 4275.0,
+    "chg": -0.58,
+    "volx": 0.57,
     "above20": true,
     "news": [
      {
-      "t": "Ather Energy, Laurus Labs, L&T top stock ideas by Motilal Oswal; here's why",
-      "l": "https://www.business-standard.com/markets/news/ather-energy-laurus-labs-l-t-top-stock-ideas-by-motilal-oswal-here-s-why-126121600104_1.html",
-      "s": -3
+      "t": "Cummins India receives \u20b918.88 Cr GST demand and \u20b91.89 Cr penalty - scanx.trade",
+      "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc0tWUGJ6U1c1VHUxYlhIWGdGdGpJYnBKd1pTcVR1OGN6WXhka0VJQlUxaWJEd0tNSV9pY2liSDlSa0FqOTlmVkU0MlVaLXplZTNjTE9MTElSM3JVQWhMaEtKbWd0bXhLdTBWdF8tOHNBNjkwSmMxQUcxeDV5aWQyb1RGQWVjMkgtdmFXelhMRE5mTTNPWDFjSlVqLWJzUkdmN1BjYXJtQWV2am51dmZuN0E1V01uUQ?oc=5",
+      "s": -2
      }
     ]
    }
