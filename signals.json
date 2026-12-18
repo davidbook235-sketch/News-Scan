@@ -1,162 +1,250 @@
 {
- "updated": "17 Dec 2026 16:23 IST",
+ "updated": "18 Dec 2026 15:57 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
  "scanned": 249,
  "swing": [
   {
-   "symbol": "PNB",
-   "setup": "Pullback",
-   "score": 4,
+   "symbol": "GROWW",
+   "setup": "Breakout",
+   "score": 5,
    "checks": {
     "Trend": true,
     "RelStrength": true,
-    "Volume": false,
+    "Volume": true,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 143.86,
-   "stop": 139.67,
-   "risk": 4.19,
-   "t1": 150.15,
-   "t2": 156.43,
-   "rsi": 49.7,
-   "volx": 0.5,
-   "rs": 14.4,
-   "date": "2026-12-17",
+   "entry": 246.12,
+   "stop": 231.18,
+   "risk": 14.94,
+   "t1": 268.53,
+   "t2": 290.93,
+   "rsi": 71.8,
+   "volx": 2.03,
+   "rs": 18.9,
+   "date": "2026-12-18",
    "news": ""
   },
   {
-   "symbol": "PETRONET",
-   "setup": "Pullback",
-   "score": 4,
+   "symbol": "NYKAA",
+   "setup": "Breakout",
+   "score": 5,
    "checks": {
     "Trend": true,
     "RelStrength": true,
-    "Volume": false,
+    "Volume": true,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 335.5,
-   "stop": 324.3,
-   "risk": 11.2,
-   "t1": 352.3,
-   "t2": 369.1,
-   "rsi": 54.6,
-   "volx": 0.61,
-   "rs": 9.8,
-   "date": "2026-12-17",
+   "entry": 385.0,
+   "stop": 365.56,
+   "risk": 19.44,
+   "t1": 414.16,
+   "t2": 443.33,
+   "rsi": 63.2,
+   "volx": 1.52,
+   "rs": 7.4,
+   "date": "2026-12-18",
    "news": ""
   },
   {
-   "symbol": "BANKINDIA",
+   "symbol": "TCS",
    "setup": "Pullback",
-   "score": 4,
+   "score": 5,
    "checks": {
     "Trend": true,
     "RelStrength": true,
-    "Volume": false,
+    "Volume": true,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 164.82,
-   "stop": 158.82,
-   "risk": 6.0,
-   "t1": 173.83,
-   "t2": 182.83,
-   "rsi": 51.7,
-   "volx": 0.65,
-   "rs": 8.8,
-   "date": "2026-12-17",
+   "entry": 2540.0,
+   "stop": 2453.34,
+   "risk": 86.66,
+   "t1": 2669.99,
+   "t2": 2799.98,
+   "rsi": 49.8,
+   "volx": 1.4,
+   "rs": 5.8,
+   "date": "2026-12-18",
    "news": ""
   },
   {
-   "symbol": "TRENT",
-   "setup": "Pullback",
-   "score": 4,
+   "symbol": "MEDANTA",
+   "setup": "Breakout",
+   "score": 5,
    "checks": {
     "Trend": true,
     "RelStrength": true,
-    "Volume": false,
+    "Volume": true,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 3221.0,
-   "stop": 3087.07,
-   "risk": 133.93,
-   "t1": 3421.9,
-   "t2": 3622.8,
-   "rsi": 51.0,
-   "volx": 1.13,
-   "rs": 7.0,
-   "date": "2026-12-17",
+   "entry": 1596.2,
+   "stop": 1489.21,
+   "risk": 106.99,
+   "t1": 1756.69,
+   "t2": 1917.18,
+   "rsi": 68.7,
+   "volx": 3.38,
+   "rs": 2.8,
+   "date": "2026-12-18",
    "news": ""
   },
   {
    "symbol": "ULTRACEMCO",
    "setup": "Pullback",
-   "score": 4,
+   "score": 5,
    "checks": {
     "Trend": true,
     "RelStrength": true,
-    "Volume": false,
+    "Volume": true,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 12050.0,
-   "stop": 11791.55,
-   "risk": 258.45,
-   "t1": 12437.68,
-   "t2": 12825.36,
-   "rsi": 47.4,
-   "volx": 0.61,
-   "rs": 1.7,
-   "date": "2026-12-17",
-   "news": ""
-  },
-  {
-   "symbol": "HDFCAMC",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 2701.0,
-   "stop": 2610.4,
-   "risk": 90.6,
-   "t1": 2836.9,
-   "t2": 2972.8,
-   "rsi": 57.5,
-   "volx": 0.73,
-   "rs": 1.1,
-   "date": "2026-12-17",
-   "news": ""
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 2038.0,
-   "stop": 1972.16,
-   "risk": 65.84,
-   "t1": 2136.75,
-   "t2": 2235.51,
+   "entry": 12119.0,
+   "stop": 11849.14,
+   "risk": 269.86,
+   "t1": 12523.78,
+   "t2": 12928.57,
    "rsi": 49.3,
-   "volx": 0.68,
-   "rs": 0.3,
-   "date": "2026-12-17",
+   "volx": 1.57,
+   "rs": 2.4,
+   "date": "2026-12-18",
+   "news": ""
+  },
+  {
+   "symbol": "CIPLA",
+   "setup": "Breakout",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": true,
+    "Momentum": false,
+    "Setup": true
+   },
+   "entry": 1589.5,
+   "stop": 1523.28,
+   "risk": 66.22,
+   "t1": 1688.83,
+   "t2": 1788.16,
+   "rsi": 78.4,
+   "volx": 4.69,
+   "rs": 6.2,
+   "date": "2026-12-18",
+   "news": ""
+  },
+  {
+   "symbol": "SBIN",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 1112.0,
+   "stop": 1065.64,
+   "risk": 46.36,
+   "t1": 1181.55,
+   "t2": 1251.09,
+   "rsi": 52.7,
+   "volx": 1.1,
+   "rs": 1.3,
+   "date": "2026-12-18",
+   "news": ""
+  },
+  {
+   "symbol": "GAIL",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 189.53,
+   "stop": 183.67,
+   "risk": 5.86,
+   "t1": 198.32,
+   "t2": 207.1,
+   "rsi": 49.7,
+   "volx": 0.9,
+   "rs": 0.2,
+   "date": "2026-12-18",
+   "news": ""
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": false,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 1088.0,
+   "stop": 1037.89,
+   "risk": 50.11,
+   "t1": 1163.17,
+   "t2": 1238.34,
+   "rsi": 53.0,
+   "volx": 1.85,
+   "rs": -2.7,
+   "date": "2026-12-18",
+   "news": ""
+  },
+  {
+   "symbol": "ABBOTINDIA",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": false,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 27120.0,
+   "stop": 26227.04,
+   "risk": 892.96,
+   "t1": 28459.45,
+   "t2": 29798.89,
+   "rsi": 51.0,
+   "volx": 2.16,
+   "rs": -7.0,
+   "date": "2026-12-18",
+   "news": ""
+  },
+  {
+   "symbol": "CHOLAFIN",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": false,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 1760.6,
+   "stop": 1710.92,
+   "risk": 49.68,
+   "t1": 1835.12,
+   "t2": 1909.63,
+   "rsi": 49.5,
+   "volx": 1.31,
+   "rs": -11.1,
+   "date": "2026-12-18",
    "news": ""
   }
  ],
@@ -164,49 +252,17 @@
  "news": {
   "positive": [
    {
-    "symbol": "PATANJALI",
-    "score": 2.4,
-    "signal": "TRAP? (price falling)",
-    "price": 313.0,
-    "chg": -5.15,
-    "volx": 8.38,
-    "above20": false,
-    "news": [
-     {
-      "t": "Patanjali Foods Share Price Falls over 3% Despite \u20b9965 Crore Buyback Approval; Check Details - Kotak Neo",
-      "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUURETGlCZ1ljN0hoN0xBQzNHTVd2ZnQxeTQ1NkxnTGwwRW03VENkZjVXNVQ0ZHBiREZmVng4QjJOUUdvLXVDYlZ2bDk0bGJHLUl3Y0RrcDdGUTlLVlJMYnBQdkdDZ21SRzZ5bmliRXRWZ2FGOGRUWk5nMnc1UV9meWtDWE1UU3ZIa0JVZXRWR0RPcS04Sk5qSWE1NGYtYVBHUE1fcGlVSGpEM2ppd2RFSGxkYWFMRlNCQjNOOGJMU1hRWGhsWlE?oc=5",
-      "s": 4
-     }
-    ]
-   },
-   {
-    "symbol": "ZYDUSLIFE",
-    "score": 1.7,
+    "symbol": "HINDUNILVR",
+    "score": 1.6,
     "signal": "NEUTRAL",
-    "price": 1333.5,
-    "chg": 6.41,
-    "volx": 4.63,
+    "price": 2177.6,
+    "chg": 0.49,
+    "volx": 0.55,
     "above20": true,
     "news": [
      {
-      "t": "Zydus Lifesciences surges 8% on huge volumes; here's why",
-      "l": "https://www.business-standard.com/markets/news/zydus-lifesciences-surges-8-on-huge-volumes-here-s-why-126121700577_1.html",
-      "s": 2
-     }
-    ]
-   },
-   {
-    "symbol": "SIEMENS",
-    "score": 1.2,
-    "signal": "NEUTRAL",
-    "price": 3807.0,
-    "chg": 1.12,
-    "volx": 13.26,
-    "above20": true,
-    "news": [
-     {
-      "t": "Siemens jumps 6%, CG Power and Hitachi Energy gain over 3% as electrical equipment stocks rally - Business Upturn",
-      "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbG5kRkppTFRaQmIyd0lxdVBNS05MaGpxakpSbTVsNFBUQ0ktdE54QkpaT3M3VjkyS0lrNlRzOWlIT1NaX3NucVpXR2RqRVVSS1EwRjVZOUxXMklCN2RWdC02N2VPUUlubnVJZ1lXY0MwUlhMX2JvUldrb1lVS1phc1VQWHFCWmdpS0xiSnJ3VG9hWFNNYWFzb1FpaGp0TVhLa19hOGt5dXFkOFhST3VGbEVVWFZ1cGhxMFh0MGZDVG54ZG5BcE5xb3Y1RUJBbF9f?oc=5",
+      "t": "Sun Pharma surges 5%, hits new high; market cap crosses \u20b95 trn, beats HUL",
+      "l": "https://www.business-standard.com/markets/news/sun-pharma-surges-5-hits-new-high-market-cap-crosses-5-trn-beats-hul-126121800389_1.html",
       "s": 2
      }
     ]
@@ -214,60 +270,92 @@
   ],
   "negative": [
    {
-    "symbol": "HDFCBANK",
-    "score": -5.2,
-    "signal": "AVOID/SELL",
-    "price": 877.5,
-    "chg": -0.17,
-    "volx": 0.9,
+    "symbol": "BSE",
+    "score": -4.9,
+    "signal": "NEG NEWS, price holding",
+    "price": 4317.1,
+    "chg": 9.21,
+    "volx": 4.75,
     "above20": true,
     "news": [
      {
-      "t": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near \u20b9874 - TradingView",
-      "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTzJIZjhNbENBOW9xZXJqSklCZGtmeDQzdUEyWHNnTjVQVUZhWTM2M3dKUVo1RkNWR3hWZThReEZTekVRUGExU19vdEZObEt0QjVKdXl1UzFqQUpDODZlYUY1blJ4cEgwLVc5aFB3TlJvalNEYWNtRHJTdk5kbUhDQXBvc1Jpa1BqdlhqMEEtU3NSMUhzdEdobmFVb1phNU54Z0l2M0p1SGc2Y3VwT0ZPOVZ3OEpSc3BvSjVYeVBwcE9Yb1U?oc=5",
+      "t": "Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high",
+      "l": "https://www.business-standard.com/markets/news/options-repricing-boost-bse-shares-zoom-6-mofsl-ups-target-price-nse-hits-new-high-126121800163_1.html",
       "s": -3
      },
      {
-      "t": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near \u20b9874 - BusinessLine",
-      "l": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRWloQ2luelJJamF3WjMyTmdRekxEbkl4T3V6djZHRzhWQ3lRMEFNczMwLUxBb0VSVFU3aWNPYVlYb1d4R1QzNzJTM1RMQ1o1V3h2anBUZmZmNDZkVlRMZS1Ob1lJWEkyNFBfd0VpSUNyTU5jRFF0OXZITUxpLUY0ZGNNQ1NsdTRuWG9RWlhaQ1NNdmtYOENQajNuZkNoaUljQkpRTDNFTE0yTFJZZmNEc0h6bVVvWEVkWWdGTk5IYnF6QkJLX0JuQnZDMGhUbmtwRzVuVWJZc9IB3gFBVV95cUxQTlRwZk45NkRibDVlbk1zV1NscldBbGpTbkpKTTNVXy1jQjRBV1hFRklOSkI5VzVOdHMtMlZ3WEhuaEJ6b1BTTXU2eGZtcXZwbkRtTXl3VS1jUjk3aTM2RVlKRkl3RUZQeUp2NjVBdWV3NE1jYlgzNHdjMGxVcm9KREhUa2JhMlhaSy11eDdDdzVJNFVOTkcyOFo2bGhwTDd2Ymtxa1UyelUwR1RzMHlDcmFESnNlaTR0RWNTVDZ0eGdpRFBiMnc2aWNTUGNVYzlIc280MF9pbDJsZHpqTGc?oc=5",
+      "t": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
+      "l": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
       "s": -3
      },
      {
-      "t": "From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms",
-      "s": -1
+      "t": "BSE raises options transaction fees to match NSE, cuts cash segment charges",
+      "l": "https://www.business-standard.com/markets/news/bse-raises-options-transaction-fees-to-match-nse-cuts-cash-segment-charges-126121701188_1.html",
+      "s": -3
      }
     ]
    },
    {
-    "symbol": "SBIN",
-    "score": -2.0,
-    "signal": "NEUTRAL",
-    "price": 1082.8,
-    "chg": 0.82,
-    "volx": 0.6,
+    "symbol": "WAAREEENER",
+    "score": -2.8,
+    "signal": "AVOID/SELL",
+    "price": 2119.0,
+    "chg": -8.28,
+    "volx": 13.3,
     "above20": false,
     "news": [
      {
-      "t": "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
-      "l": "https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html",
+      "t": "Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why",
+      "l": "https://www.business-standard.com/markets/news/premier-waaree-energies-emmvee-photovoltaic-tank-up-to-12-here-s-why-126121800554_1.html",
       "s": -3
      }
     ]
    },
    {
-    "symbol": "CUMMINSIND",
-    "score": -1.7,
+    "symbol": "TMCV",
+    "score": -1.5,
     "signal": "NEUTRAL",
-    "price": 4275.0,
-    "chg": -0.58,
-    "volx": 0.57,
+    "price": 425.95,
+    "chg": 1.5,
+    "volx": 0.96,
     "above20": true,
     "news": [
      {
-      "t": "Cummins India receives \u20b918.88 Cr GST demand and \u20b91.89 Cr penalty - scanx.trade",
-      "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc0tWUGJ6U1c1VHUxYlhIWGdGdGpJYnBKd1pTcVR1OGN6WXhka0VJQlUxaWJEd0tNSV9pY2liSDlSa0FqOTlmVkU0MlVaLXplZTNjTE9MTElSM3JVQWhMaEtKbWd0bXhLdTBWdF8tOHNBNjkwSmMxQUcxeDV5aWQyb1RGQWVjMkgtdmFXelhMRE5mTTNPWDFjSlVqLWJzUkdmN1BjYXJtQWV2am51dmZuN0E1V01uUQ?oc=5",
-      "s": -2
+      "t": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
+      "l": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "ADANIENT",
+    "score": -1.5,
+    "signal": "NEUTRAL",
+    "price": 2385.8,
+    "chg": -0.66,
+    "volx": 1.19,
+    "above20": false,
+    "news": [
+     {
+      "t": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
+      "l": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "INDUSINDBK",
+    "score": -1.4,
+    "signal": "NEUTRAL",
+    "price": 1015.45,
+    "chg": 3.02,
+    "volx": 2.47,
+    "above20": true,
+    "news": [
+     {
+      "t": "Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar - NDTV Profit",
+      "l": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPR2JYSnZaN1hqVFhOS20xYjRiZ3hBcThOWG5PbmxfNDdvQW5RLTJOckVSSk5rRGw3LUswYThZeWkzUnI0ZXBBRXU1eXBaS3UtakwwRW1YbFllLS15dUF0NFFWS2tCcXVrWmNiR0xOYU9FTUk4V1U1MU5XRkxkaEU2LXR0Mm4zSnVjS2tTVXlFVVh2NDA2RlhUUHB2Z3JhYWstWDFyaEZZS3JLU293NzEwaVpOTjVabjFtTEdMNEVzNXk5a3BWTDhKZmxJN29LT3hXNlU2ODBtZnljNkllQlRNOGxGSDhKYU9uSmFEamphRW9KNURmcDE1UXdudnNRNTJRdHdXbjl1b2hvcjhkMEhnVnNlQ2I3YXBMT3BuVGNTONIBpwJBVV95cUxNaXc3RU9pTmxuM0VtdTJNbVphOU5acTZ1aHVHcmdWTk1salhuQ3BwYnF5RzR6aUJqeVFudlFOY0pTTGY3MElfN0l4M2ptUTU1V1h2RnphWUVFeEVZNTFyVUFONkp0M1BBRWdDeU5Ec3hUN1RwWkZQcmhxNmtlT09YLTl2UkNtVW53VGVOYUltSW5ISFNlRmtfZEVmVC1ZVFB6SFcxUC1iLXh1MXMzZXNxZC1JcU1zNjJhVVBOTzZSVkRaX2lLbXBXT1FScUk1THdodmJTa2IzUnl0el90QlpYdkVJeXFVV2YxTXBNSjlDMTlxYThULWJuMnJkWVJXU3A1c0FZR2ZIMVRSYVBoVU5wcEtDcUpNU0hfbnd5M1hQdVhsQjA1WGJZ?oc=5",
+      "s": -3
      }
     ]
    }
