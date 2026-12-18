@@ -1,10 +1,32 @@
 {
- "updated": "18 Dec 2026 15:57 IST",
+ "updated": "18 Dec 2026 21:58 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
- "scanned": 249,
+ "scanned": 248,
  "swing": [
+  {
+   "symbol": "BSE",
+   "setup": "Breakout",
+   "score": 5,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": true,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 4317.1,
+   "stop": 4047.18,
+   "risk": 269.92,
+   "t1": 4721.99,
+   "t2": 5126.87,
+   "rsi": 67.2,
+   "volx": 4.75,
+   "rs": 22.4,
+   "date": "2026-12-18",
+   "news": ""
+  },
   {
    "symbol": "GROWW",
    "setup": "Breakout",
@@ -250,55 +272,12 @@
  ],
  "exits": [],
  "news": {
-  "positive": [
-   {
-    "symbol": "HINDUNILVR",
-    "score": 1.6,
-    "signal": "NEUTRAL",
-    "price": 2177.6,
-    "chg": 0.49,
-    "volx": 0.55,
-    "above20": true,
-    "news": [
-     {
-      "t": "Sun Pharma surges 5%, hits new high; market cap crosses \u20b95 trn, beats HUL",
-      "l": "https://www.business-standard.com/markets/news/sun-pharma-surges-5-hits-new-high-market-cap-crosses-5-trn-beats-hul-126121800389_1.html",
-      "s": 2
-     }
-    ]
-   }
-  ],
+  "positive": [],
   "negative": [
    {
-    "symbol": "BSE",
-    "score": -4.9,
-    "signal": "NEG NEWS, price holding",
-    "price": 4317.1,
-    "chg": 9.21,
-    "volx": 4.75,
-    "above20": true,
-    "news": [
-     {
-      "t": "Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high",
-      "l": "https://www.business-standard.com/markets/news/options-repricing-boost-bse-shares-zoom-6-mofsl-ups-target-price-nse-hits-new-high-126121800163_1.html",
-      "s": -3
-     },
-     {
-      "t": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
-      "l": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
-      "s": -3
-     },
-     {
-      "t": "BSE raises options transaction fees to match NSE, cuts cash segment charges",
-      "l": "https://www.business-standard.com/markets/news/bse-raises-options-transaction-fees-to-match-nse-cuts-cash-segment-charges-126121701188_1.html",
-      "s": -3
-     }
-    ]
-   },
-   {
     "symbol": "WAAREEENER",
-    "score": -2.8,
-    "signal": "AVOID/SELL",
+    "score": -1.7,
+    "signal": "NEUTRAL",
     "price": 2119.0,
     "chg": -8.28,
     "volx": 13.3,
@@ -307,54 +286,6 @@
      {
       "t": "Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why",
       "l": "https://www.business-standard.com/markets/news/premier-waaree-energies-emmvee-photovoltaic-tank-up-to-12-here-s-why-126121800554_1.html",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "TMCV",
-    "score": -1.5,
-    "signal": "NEUTRAL",
-    "price": 425.95,
-    "chg": 1.5,
-    "volx": 0.96,
-    "above20": true,
-    "news": [
-     {
-      "t": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
-      "l": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "ADANIENT",
-    "score": -1.5,
-    "signal": "NEUTRAL",
-    "price": 2385.8,
-    "chg": -0.66,
-    "volx": 1.19,
-    "above20": false,
-    "news": [
-     {
-      "t": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
-      "l": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "INDUSINDBK",
-    "score": -1.4,
-    "signal": "NEUTRAL",
-    "price": 1015.45,
-    "chg": 3.02,
-    "volx": 2.47,
-    "above20": true,
-    "news": [
-     {
-      "t": "Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar - NDTV Profit",
-      "l": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPR2JYSnZaN1hqVFhOS20xYjRiZ3hBcThOWG5PbmxfNDdvQW5RLTJOckVSSk5rRGw3LUswYThZeWkzUnI0ZXBBRXU1eXBaS3UtakwwRW1YbFllLS15dUF0NFFWS2tCcXVrWmNiR0xOYU9FTUk4V1U1MU5XRkxkaEU2LXR0Mm4zSnVjS2tTVXlFVVh2NDA2RlhUUHB2Z3JhYWstWDFyaEZZS3JLU293NzEwaVpOTjVabjFtTEdMNEVzNXk5a3BWTDhKZmxJN29LT3hXNlU2ODBtZnljNkllQlRNOGxGSDhKYU9uSmFEamphRW9KNURmcDE1UXdudnNRNTJRdHdXbjl1b2hvcjhkMEhnVnNlQ2I3YXBMT3BuVGNTONIBpwJBVV95cUxNaXc3RU9pTmxuM0VtdTJNbVphOU5acTZ1aHVHcmdWTk1salhuQ3BwYnF5RzR6aUJqeVFudlFOY0pTTGY3MElfN0l4M2ptUTU1V1h2RnphWUVFeEVZNTFyVUFONkp0M1BBRWdDeU5Ec3hUN1RwWkZQcmhxNmtlT09YLTl2UkNtVW53VGVOYUltSW5ISFNlRmtfZEVmVC1ZVFB6SFcxUC1iLXh1MXMzZXNxZC1JcU1zNjJhVVBOTzZSVkRaX2lLbXBXT1FScUk1THdodmJTa2IzUnl0el90QlpYdkVJeXFVV2YxTXBNSjlDMTlxYThULWJuMnJkWVJXU3A1c0FZR2ZIMVRSYVBoVU5wcEtDcUpNU0hfbnd5M1hQdVhsQjA1WGJZ?oc=5",
       "s": -3
      }
     ]
