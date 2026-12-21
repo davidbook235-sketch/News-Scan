@@ -1,78 +1,12 @@
 {
- "updated": "18 Dec 2026 21:58 IST",
+ "updated": "21 Dec 2026 17:11 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
- "scanned": 248,
+ "scanned": 249,
  "swing": [
   {
-   "symbol": "BSE",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 4317.1,
-   "stop": 4047.18,
-   "risk": 269.92,
-   "t1": 4721.99,
-   "t2": 5126.87,
-   "rsi": 67.2,
-   "volx": 4.75,
-   "rs": 22.4,
-   "date": "2026-12-18",
-   "news": ""
-  },
-  {
-   "symbol": "GROWW",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 246.12,
-   "stop": 231.18,
-   "risk": 14.94,
-   "t1": 268.53,
-   "t2": 290.93,
-   "rsi": 71.8,
-   "volx": 2.03,
-   "rs": 18.9,
-   "date": "2026-12-18",
-   "news": ""
-  },
-  {
-   "symbol": "NYKAA",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 385.0,
-   "stop": 365.56,
-   "risk": 19.44,
-   "t1": 414.16,
-   "t2": 443.33,
-   "rsi": 63.2,
-   "volx": 1.52,
-   "rs": 7.4,
-   "date": "2026-12-18",
-   "news": ""
-  },
-  {
-   "symbol": "TCS",
+   "symbol": "PHOENIXLTD",
    "setup": "Pullback",
    "score": 5,
    "checks": {
@@ -82,63 +16,19 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 2540.0,
-   "stop": 2453.34,
-   "risk": 86.66,
-   "t1": 2669.99,
-   "t2": 2799.98,
-   "rsi": 49.8,
-   "volx": 1.4,
-   "rs": 5.8,
-   "date": "2026-12-18",
+   "entry": 2237.0,
+   "stop": 2149.68,
+   "risk": 87.32,
+   "t1": 2367.98,
+   "t2": 2498.96,
+   "rsi": 51.0,
+   "volx": 1.35,
+   "rs": 9.6,
+   "date": "2026-12-21",
    "news": ""
   },
   {
-   "symbol": "MEDANTA",
-   "setup": "Breakout",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1596.2,
-   "stop": 1489.21,
-   "risk": 106.99,
-   "t1": 1756.69,
-   "t2": 1917.18,
-   "rsi": 68.7,
-   "volx": 3.38,
-   "rs": 2.8,
-   "date": "2026-12-18",
-   "news": ""
-  },
-  {
-   "symbol": "ULTRACEMCO",
-   "setup": "Pullback",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 12119.0,
-   "stop": 11849.14,
-   "risk": 269.86,
-   "t1": 12523.78,
-   "t2": 12928.57,
-   "rsi": 49.3,
-   "volx": 1.57,
-   "rs": 2.4,
-   "date": "2026-12-18",
-   "news": ""
-  },
-  {
-   "symbol": "CIPLA",
+   "symbol": "HAL",
    "setup": "Breakout",
    "score": 4,
    "checks": {
@@ -148,19 +38,19 @@
     "Momentum": false,
     "Setup": true
    },
-   "entry": 1589.5,
-   "stop": 1523.28,
-   "risk": 66.22,
-   "t1": 1688.83,
-   "t2": 1788.16,
-   "rsi": 78.4,
-   "volx": 4.69,
-   "rs": 6.2,
-   "date": "2026-12-18",
+   "entry": 5762.5,
+   "stop": 5455.51,
+   "risk": 306.99,
+   "t1": 6222.99,
+   "t2": 6683.48,
+   "rsi": 75.9,
+   "volx": 3.87,
+   "rs": 10.5,
+   "date": "2026-12-21",
    "news": ""
   },
   {
-   "symbol": "SBIN",
+   "symbol": "HCLTECH",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -170,19 +60,19 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 1112.0,
-   "stop": 1065.64,
-   "risk": 46.36,
-   "t1": 1181.55,
-   "t2": 1251.09,
-   "rsi": 52.7,
-   "volx": 1.1,
-   "rs": 1.3,
-   "date": "2026-12-18",
+   "entry": 1451.7,
+   "stop": 1403.06,
+   "risk": 48.64,
+   "t1": 1524.66,
+   "t2": 1597.62,
+   "rsi": 50.2,
+   "volx": 0.53,
+   "rs": 6.5,
+   "date": "2026-12-21",
    "news": ""
   },
   {
-   "symbol": "GAIL",
+   "symbol": "TRENT",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -192,100 +82,254 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 189.53,
-   "stop": 183.67,
-   "risk": 5.86,
-   "t1": 198.32,
-   "t2": 207.1,
-   "rsi": 49.7,
-   "volx": 0.9,
-   "rs": 0.2,
-   "date": "2026-12-18",
+   "entry": 3235.0,
+   "stop": 3085.75,
+   "risk": 149.25,
+   "t1": 3458.88,
+   "t2": 3682.75,
+   "rsi": 52.2,
+   "volx": 0.99,
+   "rs": 6.1,
+   "date": "2026-12-21",
    "news": ""
   },
   {
-   "symbol": "BAJFINANCE",
+   "symbol": "LODHA",
    "setup": "Pullback",
    "score": 4,
    "checks": {
     "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
+    "RelStrength": true,
+    "Volume": false,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 1088.0,
-   "stop": 1037.89,
-   "risk": 50.11,
-   "t1": 1163.17,
-   "t2": 1238.34,
-   "rsi": 53.0,
-   "volx": 1.85,
-   "rs": -2.7,
-   "date": "2026-12-18",
+   "entry": 1250.0,
+   "stop": 1205.35,
+   "risk": 44.65,
+   "t1": 1316.97,
+   "t2": 1383.95,
+   "rsi": 57.8,
+   "volx": 0.85,
+   "rs": 3.5,
+   "date": "2026-12-21",
    "news": ""
   },
   {
-   "symbol": "ABBOTINDIA",
+   "symbol": "BHARTIARTL",
    "setup": "Pullback",
    "score": 4,
    "checks": {
     "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
+    "RelStrength": true,
+    "Volume": false,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 27120.0,
-   "stop": 26227.04,
-   "risk": 892.96,
-   "t1": 28459.45,
-   "t2": 29798.89,
-   "rsi": 51.0,
-   "volx": 2.16,
-   "rs": -7.0,
-   "date": "2026-12-18",
-   "news": ""
-  },
-  {
-   "symbol": "CHOLAFIN",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1760.6,
-   "stop": 1710.92,
-   "risk": 49.68,
-   "t1": 1835.12,
-   "t2": 1909.63,
-   "rsi": 49.5,
-   "volx": 1.31,
-   "rs": -11.1,
-   "date": "2026-12-18",
+   "entry": 2016.9,
+   "stop": 1974.3,
+   "risk": 42.6,
+   "t1": 2080.8,
+   "t2": 2144.7,
+   "rsi": 46.2,
+   "volx": 0.89,
+   "rs": 0.0,
+   "date": "2026-12-21",
    "news": ""
   }
  ],
  "exits": [],
  "news": {
-  "positive": [],
-  "negative": [
+  "positive": [
    {
-    "symbol": "WAAREEENER",
-    "score": -1.7,
+    "symbol": "PATANJALI",
+    "score": 1.4,
     "signal": "NEUTRAL",
-    "price": 2119.0,
-    "chg": -8.28,
-    "volx": 13.3,
+    "price": 306.0,
+    "chg": -1.73,
+    "volx": 2.58,
     "above20": false,
     "news": [
      {
-      "t": "Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why",
-      "l": "https://www.business-standard.com/markets/news/premier-waaree-energies-emmvee-photovoltaic-tank-up-to-12-here-s-why-126121800554_1.html",
+      "t": "Patanjali Foods shares fall 5% as company revisits \u20b9965 crore buyback terms",
+      "l": "https://www.business-standard.com/markets/news/patanjali-foods-shares-fall-5-as-company-revisits-965-crore-buyback-terms-126122100360_1.html",
+      "s": 2
+     }
+    ]
+   },
+   {
+    "symbol": "LUPIN",
+    "score": 1.4,
+    "signal": "NEUTRAL",
+    "price": 2168.7,
+    "chg": -5.09,
+    "volx": 1.3,
+    "above20": true,
+    "news": [
+     {
+      "t": "Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin",
+      "l": "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html",
+      "s": 3
+     }
+    ]
+   },
+   {
+    "symbol": "ABB",
+    "score": 1.3,
+    "signal": "NEUTRAL",
+    "price": 7535.0,
+    "chg": 0.37,
+    "volx": 0.81,
+    "above20": true,
+    "news": [
+     {
+      "t": "ABB India bags \u20b9271 crore advance traction technologies supply order for Indian Railways; shares gain 1% - Upstox",
+      "l": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQXFoRmlRaGlzaFFRM2VDOVZTTlN6b1daMUtNQVhETE0zQ2V0UWtrQ0dka2FQUVByQktLZTY0SVkxUVhPWHpJRHZ2cjROSFhGT3RzQ2UwbmR1T1B0MlhQUjY4ZUZVbnZpOFZDWmJlRGtZNUVXTl9VN0tpTmp1RXNvMG1YN0wyekZIclVPNG9saTNvaDhTRExhYkdPZ0JmeEdXNTFXVWp3NGo2b1JQamRvLVlCblFfVmtBSDlkQ1lLMllEZlFyWk1ROV9OLWZFUWRFSGxCNDBBWHhRMWdRWmhiVUFDaU5veWpyU2djaHlUdGVPdw?oc=5",
+      "s": 2
+     }
+    ]
+   },
+   {
+    "symbol": "IRCTC",
+    "score": 1.0,
+    "signal": "NEUTRAL",
+    "price": 433.0,
+    "chg": -1.11,
+    "volx": 0.81,
+    "above20": false,
+    "news": [
+     {
+      "t": "IRCTC\u2019s Q3 net profit rises 15.5 pc to Rs 395 crore - DD News",
+      "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2ZfU3YyWjRGTEJ3QkU2N0huZ0ZLS1dwUVJpLTNOTHc2ZGpsRHBMeFRpVk53a2VhWHYzLTlxd3BtaUMzOXdzODVHM1Jld1hiQ1oxekQ1emRZWXBxdFo5aUluTWZMYTlvbjZPZHNpaEJVak1pNHgwQkJRVmM4bDloWFpB?oc=5",
+      "s": 2
+     }
+    ]
+   }
+  ],
+  "negative": [
+   {
+    "symbol": "HDFCBANK",
+    "score": -9.0,
+    "signal": "AVOID/SELL",
+    "price": 868.45,
+    "chg": -0.91,
+    "volx": 0.55,
+    "above20": true,
+    "news": [
+     {
+      "t": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
+      "s": -3
+     },
+     {
+      "t": "Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
+      "s": -3
+     },
+     {
+      "t": "HDFC Bank shares slip after flat opening - TradingView",
+      "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa3BKMFh2bDZpS0k3d3U3ZEhCN0dlOXZ3YkdWRXVDMkZQRGZUVjRENTZvZUZnWU02aTdlSkpQTlEzNU5nbWVzOFI0VTNGUVRqX0p2VlAyWjJsb2MtZ0VyN1EwbGg2Z29jUFVWNk5NcGhkTWRGaXhJSTIzU09taGZVSmo1WTZ5ZWFWT25uSktlV2ZBVkdrR1BBcV9PcFA0UQ?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "MAHABANK",
+    "score": -6.7,
+    "signal": "AVOID/SELL",
+    "price": 87.84,
+    "chg": -6.55,
+    "volx": 1.76,
+    "above20": false,
+    "news": [
+     {
+      "t": "Bank of Maharashtra tanks 6% on \u20b992-cr cyber fraud; sees no material impact",
+      "l": "https://www.business-standard.com/markets/news/bank-of-maharashtra-share-tanks-6-on-92-cr-cyber-fraud-sees-no-material-impact-126122100386_1.html",
+      "s": -7
+     },
+     {
+      "t": "Stocks in news: NSE, IndiGo, Bank of Maharashtra and Zen Tech - The Economic Times",
+      "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVJmTkJmdTY0YTZLNkU4czlWMTNCM09MMmotQlcyWVhxVHZwQkhiQVRwMFNfc2JORU1PLWp4QUFQU3UxakwzdzRhUzJMNC13bWdrMXZSQ3F6SjhpRnZwaXk4cHNMS1BBYzU5Q0VDVjJaVlo3eFRBRU1KdnQxYUk4eFBvUVZ6RHVFd0VYU0pJdUF2RWpFMFJLWlp2UDFnT25vYU9Rak56cWFVNUFFXzVuWjhGbFNURzEwbDVFSUJJSktMSjFSUjVuaXN0Yl_SAdIBQVVfeXFMTWN2WWEzWEk3MVFvc0tOT3p4SFhHX0ZvbkdRTkRqTDBHYXZRT3NpTE5EcjdEUF9iQTk5RF9SeDVjMVFYQm8zRnlTa3Y3V1JPeXhjNjBpOGJGSlJhLVMwdHphclpuMGR3YUdCblhERmJkbENJZVNBSVF6dmdzS2JKVVkwM2tLTlRVMlJaaVhSaGJRQ0QxcHRNMnkwWHV1VFhRaG5NZGViaVBKZ1o3X05jWnFDczdudmxKa1pfVFJYaDRYVmJ1Y3h3NDFjWjlzV0lNR0Jn?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "INDIANB",
+    "score": -2.6,
+    "signal": "AVOID/SELL",
+    "price": 873.95,
+    "chg": -5.76,
+    "volx": 1.14,
+    "above20": false,
+    "news": [
+     {
+      "t": "Nifty PSU Bank index tanks 4%; BOI, PNB, UBI, Indian Bank slip up to 6%",
+      "l": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tanks-4-boi-pnb-ubi-indian-bank-slip-up-to-6-126122100557_1.html",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "VEDL",
+    "score": -1.7,
+    "signal": "NEUTRAL",
+    "price": 225.25,
+    "chg": -2.38,
+    "volx": 0.66,
+    "above20": false,
+    "news": [
+     {
+      "t": "Vedanta Oil and Gas shares tank 8% to 52-week low; stock tumbles 15% in a month - Upstox",
+      "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaHhMdGJBSlRkOXdudHJjdlVOcnlLdm1kd1pYNHF4Y216THJCMUlmRThSWHpvU0lWUER3R1dnZGk4Y3lQU2NmaG94SXpMT043aTRQeHVwaHVVQ0diNHdjVnZPTjhMbkJUVmYxN0VpUGtXT2tRTDRRSFdrR0dQNVhKcC1GTm9qMmdwTXBtTWNkY2tPc0pzdE52T1BHSUx1WVR2alFYcWR0YlBWV2o2M1dUeEZiQ2VYX0ZtVHBpX2JNbU5LZ3FrcmxyTGY0T0FtWGpI?oc=5",
+      "s": -2
+     }
+    ]
+   },
+   {
+    "symbol": "NH",
+    "score": -1.7,
+    "signal": "NEUTRAL",
+    "price": 1977.5,
+    "chg": -6.54,
+    "volx": 13.64,
+    "above20": false,
+    "news": [
+     {
+      "t": "Hospital stock Narayana Hrudayalaya plunges 13%; what's behind the fall?",
+      "l": "https://www.business-standard.com/markets/news/hospital-stock-narayana-hrudayalaya-plunges-13-what-s-behind-the-fall-126122100171_1.html",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "YESBANK",
+    "score": -1.6,
+    "signal": "NEUTRAL",
+    "price": 18.47,
+    "chg": -0.59,
+    "volx": 1.28,
+    "above20": true,
+    "news": [
+     {
+      "t": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "INDIGO",
+    "score": -1.4,
+    "signal": "NEUTRAL",
+    "price": 5545.0,
+    "chg": -0.66,
+    "volx": 1.03,
+    "above20": false,
+    "news": [
+     {
+      "t": "Stocks in news: NSE, IndiGo, Bank of Maharashtra and Zen Tech - The Economic Times",
+      "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVJmTkJmdTY0YTZLNkU4czlWMTNCM09MMmotQlcyWVhxVHZwQkhiQVRwMFNfc2JORU1PLWp4QUFQU3UxakwzdzRhUzJMNC13bWdrMXZSQ3F6SjhpRnZwaXk4cHNMS1BBYzU5Q0VDVjJaVlo3eFRBRU1KdnQxYUk4eFBvUVZ6RHVFd0VYU0pJdUF2RWpFMFJLWlp2UDFnT25vYU9Rak56cWFVNUFFXzVuWjhGbFNURzEwbDVFSUJJSktMSjFSUjVuaXN0Yl_SAdIBQVVfeXFMTWN2WWEzWEk3MVFvc0tOT3p4SFhHX0ZvbkdRTkRqTDBHYXZRT3NpTE5EcjdEUF9iQTk5RF9SeDVjMVFYQm8zRnlTa3Y3V1JPeXhjNjBpOGJGSlJhLVMwdHphclpuMGR3YUdCblhERmJkbENJZVNBSVF6dmdzS2JKVVkwM2tLTlRVMlJaaVhSaGJRQ0QxcHRNMnkwWHV1VFhRaG5NZGViaVBKZ1o3X05jWnFDczdudmxKa1pfVFJYaDRYVmJ1Y3h3NDFjWjlzV0lNR0Jn?oc=5",
       "s": -3
      }
     ]
