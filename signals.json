@@ -1,34 +1,12 @@
 {
- "updated": "23 Dec 2026 16:51 IST",
+ "updated": "24 Dec 2026 16:50 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
  "scanned": 248,
  "swing": [
   {
-   "symbol": "PHOENIXLTD",
-   "setup": "Pullback",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 2300.0,
-   "stop": 2149.59,
-   "risk": 150.41,
-   "t1": 2525.62,
-   "t2": 2751.24,
-   "rsi": 57.1,
-   "volx": 2.18,
-   "rs": 9.9,
-   "date": "2026-12-23",
-   "news": ""
-  },
-  {
-   "symbol": "ITCHOTELS",
+   "symbol": "TRENT",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -38,125 +16,15 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 197.52,
-   "stop": 191.82,
-   "risk": 5.7,
-   "t1": 206.06,
-   "t2": 214.61,
-   "rsi": 57.1,
-   "volx": 0.14,
-   "rs": 17.4,
-   "date": "2026-12-23",
-   "news": ""
-  },
-  {
-   "symbol": "ICICIBANK",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1632.1,
-   "stop": 1600.74,
-   "risk": 31.36,
-   "t1": 1679.13,
-   "t2": 1726.17,
-   "rsi": 53.3,
-   "volx": 0.7,
-   "rs": 12.0,
-   "date": "2026-12-23",
-   "news": ""
-  },
-  {
-   "symbol": "PNB",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 142.62,
-   "stop": 136.97,
-   "risk": 5.65,
-   "t1": 151.1,
-   "t2": 159.58,
-   "rsi": 48.0,
-   "volx": 0.43,
-   "rs": 11.5,
-   "date": "2026-12-23",
-   "news": ""
-  },
-  {
-   "symbol": "BANKINDIA",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 164.8,
-   "stop": 157.22,
-   "risk": 7.58,
-   "t1": 176.17,
-   "t2": 187.55,
-   "rsi": 51.0,
-   "volx": 0.48,
-   "rs": 9.5,
-   "date": "2026-12-23",
-   "news": ""
-  },
-  {
-   "symbol": "PRESTIGE",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1677.4,
-   "stop": 1599.58,
-   "risk": 77.82,
-   "t1": 1794.13,
-   "t2": 1910.85,
-   "rsi": 47.0,
-   "volx": 0.76,
-   "rs": 4.5,
-   "date": "2026-12-23",
-   "news": ""
-  },
-  {
-   "symbol": "AXISBANK",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1401.1,
-   "stop": 1369.14,
-   "risk": 31.96,
-   "t1": 1449.04,
-   "t2": 1496.99,
-   "rsi": 50.9,
-   "volx": 0.81,
-   "rs": 2.8,
-   "date": "2026-12-23",
+   "entry": 3211.0,
+   "stop": 3123.31,
+   "risk": 87.69,
+   "t1": 3342.53,
+   "t2": 3474.06,
+   "rsi": 50.0,
+   "volx": 0.47,
+   "rs": 7.0,
+   "date": "2026-12-24",
    "news": ""
   },
   {
@@ -170,37 +38,15 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 1091.8,
-   "stop": 1056.9,
-   "risk": 34.9,
-   "t1": 1144.14,
-   "t2": 1196.49,
-   "rsi": 48.3,
-   "volx": 0.48,
-   "rs": 0.3,
-   "date": "2026-12-23",
-   "news": ""
-  },
-  {
-   "symbol": "GRASIM",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 3103.0,
-   "stop": 3026.23,
-   "risk": 76.77,
-   "t1": 3218.16,
-   "t2": 3333.32,
-   "rsi": 49.5,
-   "volx": 1.32,
-   "rs": -11.3,
-   "date": "2026-12-23",
+   "entry": 1092.0,
+   "stop": 1057.11,
+   "risk": 34.89,
+   "t1": 1144.34,
+   "t2": 1196.67,
+   "rsi": 48.4,
+   "volx": 0.61,
+   "rs": 2.3,
+   "date": "2026-12-24",
    "news": ""
   }
  ],
@@ -208,130 +54,146 @@
  "news": {
   "positive": [
    {
-    "symbol": "VEDL",
-    "score": 4.8,
-    "signal": "WATCH",
-    "price": 222.8,
-    "chg": -0.15,
-    "volx": 0.76,
-    "above20": false,
-    "news": [
-     {
-      "t": "Vedanta Aluminium Share Price Trades Flat After \u20b93,400 Crore Buyback Approval; Stock Down 34% Since Listing - Kotak Neo",
-      "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ1ZTMk5sVDNmMk1UQkJqS2JjQU9CeTR1czNMaGlOV28xY1RPc1lyVnJrSUFmaXNKZTBHdlhQWDBNOHI5SGpxUDlKc3djZVc2UVFvM1owMnlrRk1Zcmg4RC02cmxTbEQ3enVYRHJ2MDRiTUZTWDR0aGhWV05iVTV5MUxNSS1IUjFuLWFrSXNTbjNYUEN1UzZaR1loV09nS3BQeF9VS19pXzl3U3VEZzBRNGpjbTYyeXNoeGlYZU5WQUozQTA1czIzbHJiMFpIVGl6VGljZFc5cnBPRTk1QktLNXo5WQ?oc=5",
-      "s": 4
-     },
-     {
-      "t": "Vedanta Aluminium shares surge nearly 3% on \u20b93,400-crore buyback bonanza",
-      "l": "https://www.business-standard.com/markets/news/vedanta-aluminium-shares-surge-nearly-3-on-3-400-crore-buyback-bonanza-126122300288_1.html",
-      "s": 2
-     },
-     {
-      "t": "Vedanta Aluminium shares flat after buyback announcement; offer price at 23.6% premium \u2013 key details - Upstox",
-      "l": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdllfbGJKYkp4MmhEMzNBLV9qaWdWdFFwa0RScmFhMklaYWNOd3JHbHc2aEpJd0IyVVp0ZkNGUDdjLVNVZG5WVUtKQnZTQU9kZUpEbFhUUUIyMXhVMHY1UlpwMWpOd0ZxdHduVHphUm9GYWRKSEpKUVdVZE16TzdpcFJrV21pR3FaSF9ycktJTE80dUVMOHNCcmM2QmJMNHllMFNqeWM0eTBvNEI4eUJGRzBKOUNPdmVOaUVNT1ZXT3o1bDhlU2FWUm9sMDJINHBobVQyaGFMdTRoOW1UcTc5cVJfUG01eXpBS0Q4M19UV0NyQQ?oc=5",
-      "s": 2
-     }
-    ]
-   },
-   {
-    "symbol": "SUZLON",
-    "score": 1.6,
-    "signal": "NEUTRAL",
-    "price": 31.3,
-    "chg": 0.9,
-    "volx": 1.21,
-    "above20": false,
-    "news": [
-     {
-      "t": "Suzlon Energy shares rebound from 52-week low, but down 40% in 2026 | Should you buy the dip or wait for turnaround? - Livemint",
-      "l": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRzZTVTFycEYtWmdfd0VmOXZiSTBfSnRfRC0zUkpMdzA3THVWMlNwSnBHM0tXdno5My1YWFNpd3FrUmpIOWs5N2xUUW9xaVl4UFlOX1J2dmdaMVhydVVBXzhsVE5hQVN0X29obGwwdUFrYVJZTGNPal9YUjVKTW5RNWVJYlB5M1dfc3dJVEtoWDBWUWNRMmZPNHBDc1A3S2hSelp1VjZOUUVZVS1mbENWTllubG53WHo5d0lOMDFsTTJhTl8wbGE0MHItaHNMdWFVVjNPRnlCcFdGa010V2w1TkI5bHNBR2liNk9YSnFSNWZnZkJLcDVHTnB0SG8xRlVQTjltR0NRYkFzbmQwNEHSAZMCQVVfeXFMTXRBbmlZQm1mZUprNmxQRHdIaGxQdjRtMVc5a2ZxMXlqR2dsSWM2akNFRWpZcG9JTi01bWZsMUlQMEt3bU8wZ3Z1T2k2bVFJWmVfUlBMSXIyTXJUa1pNNzVoMHNLMkJkWUlha0xZRWcwSW83ZXdVMGc1RTd4OU9veURzaDhZc1RLU1ZOaEcwSVVtNE1fdGpWX1dxMGFSUUh4NnowV29GbFNkell2VE95MnZqMGwzaFpqb3JIVjFOZzJuTUlORTluV1lKeGxqY3d4S2EwZUF6cVZLeFVfWERvNUNqUVNkaWdhNGJtTXRDRTVEUG5YOFpadThuc2lGWm1rVy1vVTZIdGFXS3VxbVZYcjE2Z00?oc=5",
-      "s": 2
-     }
-    ]
-   },
-   {
     "symbol": "BOSCHLTD",
-    "score": 1.1,
+    "score": 1.9,
     "signal": "NEUTRAL",
-    "price": 3270.0,
-    "chg": 19.48,
-    "volx": 4.99,
+    "price": 2900.0,
+    "chg": -11.31,
+    "volx": 3.95,
     "above20": true,
     "news": [
      {
-      "t": "Bosch shares jump 5% after 1:5 stock split, 3:1 bonus issue adjustment",
-      "l": "https://www.business-standard.com/markets/news/bosch-shares-jump-5-after-1-5-stock-split-3-1-bonus-issue-adjustment-126122300137_1.html",
+      "t": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
+      "s": 3
+     },
+     {
+      "t": "Bosch share price slips 11% on huge volume after 34% rally in one month",
+      "l": "https://www.business-standard.com/markets/news/bosch-share-price-slips-11-on-huge-volume-after-34-rally-in-past-1-month-126122400477_1.html",
       "s": 1
      },
      {
-      "t": "Bosch Shares Today: How One \u20b954,735 Share Becomes 20 After Split and Bonus - NiftyTrader",
-      "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVjltR1M3b0hUeG9QNnVPTThXUUxEa3NuNENjSVdyUzVTdlZnamFwZWR6eHRsUXNtbHVkY1NQdnB0TWhKZ3BUZ1hhR0xxcWFpVzdqNjZwbHY5WUhMSzR6TUZrRldqbkVfR1lFQ1QyNHdxckFsRDNEOGloRnBvN29Tc2V3?oc=5",
+      "t": "Bosch shares tank 11%: What investors need to know about bonus share allotment - Upstox",
+      "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcDBuanRHR0FVUGtkYUg2QnZLYXZLWlAwRGRGYkpYMkdYWjVCZmJKR1U0QkZqRGUzZnR6NndLWV9LRmhaaFBMcGNaUENxdFhKdmRReFloQ1dzWTduWnUtMVo1ZWxYQ2FNamUteFNLVXhjdmNCUFM2Y1JtUHNxLS1RVGJBNVIzX0VKN2haRGVLbnY3dHZxSFZQZDBsM3d2dkt0MmluT2JPVFFYdEpwdS01RS14ZzFNMlRHQlZOZTZfUUpsLWFQZTNEQ0pUZUUzd3R3?oc=5",
       "s": 1
+     }
+    ]
+   },
+   {
+    "symbol": "ADANIENT",
+    "score": 1.4,
+    "signal": "NEUTRAL",
+    "price": 2286.8,
+    "chg": 1.19,
+    "volx": 0.5,
+    "above20": false,
+    "news": [
+     {
+      "t": "Adani Enterprises shares up 3%, Adani Energy jumps 5%; check how Adani Group stocks are faring on Dec 24 - Upstox",
+      "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQclROTDByV3FuRnVjRW53dHdDdTl3M0JXbzJ1TzdQbnB6WFpuMjRHTnBZbVMtVGlhVk9NVEtZMGp5eWxnb1lZRDBTb2hZOExncm1tYWlKOGxrWksxd3IyZXdMSV9sbmU5WUlWYUY0Wk9FbnpFR2prdTRKdHRhYzkyWTZtRzNBdk5SVDBrSWM0bERsWWNSQWlSNHhhdWw1d3FXZko0OExiY244Um1EaVZIenlvQ3lBVGRHaDdkczc1TktERXpoXzN4blJ2cEtwQ0pCOUxZNHk0U1hLcFZoNDhONF95VlRDUWV1VXdDc0pVZmQ?oc=5",
+      "s": 2
      }
     ]
    }
   ],
   "negative": [
    {
-    "symbol": "ICICIBANK",
-    "score": -1.9,
-    "signal": "NEUTRAL",
-    "price": 1632.1,
-    "chg": 0.75,
-    "volx": 0.7,
+    "symbol": "BANKINDIA",
+    "score": -2.6,
+    "signal": "AVOID/SELL",
+    "price": 162.2,
+    "chg": -1.58,
+    "volx": 0.49,
+    "above20": false,
+    "news": [
+     {
+      "t": "Bank of India BANKINDIA Trading Window Closure Q3 FY27 - Kalkine India",
+      "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQXzlMOUkzb0lTMVFsMDFnQ3c3Vk9aSXhzbEFPY2E1OTZxWktfY21JRDdRTWh3Mlo0enJxN2pWNGpBWF83MVVzUEpDcUROaS05eGQ0Q2ExTjh5eUNVaTJMVVAxdUl3VTR6cjRJR0IyMzRvVTQyWVdMM2RJVC1SY2VKTU1Id2QwcndkbE00ajZDWmwzcnhaRUwwX1I4aTBNWEtfVXpHcXFvQ2p3UjF6b3F4bFRJSDNuQnFvbW8wRFhGMDdmVTd5SmRUU2JkQQ?oc=5",
+      "s": -3
+     },
+     {
+      "t": "Union Bank of India Trading Window Closure Jan 2027 - Kalkine India",
+      "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQmpWbEtHMENFbjdwakhJY1JaaU9QN2FpbkZBTjdibjBNa0F1MGd1VnZZODZjeXpINVFlRC1aMm83Z3EzVXpPRlFER0pIaW94bWJlSG1GYmpjenJDSWV4TFVVbjRIYlN6TnJZbmlvQnM1a1NDR01zc0t1NzNFRVNyakxJSVZSRXItUGh0d1FhR3BaWHdSS3VBSHR3NHlzRUs3anBmUF82ZGxYaktsMy1lY0Q1SWVpRU9zOGQ0cTQ1YW5RLTVzQ1RZYjhUR0hZa1c3?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "INDUSINDBK",
+    "score": -2.6,
+    "signal": "NEG NEWS, price holding",
+    "price": 1015.2,
+    "chg": 2.2,
+    "volx": 1.59,
     "above20": true,
     "news": [
      {
-      "t": "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history - IndiaIPO",
-      "l": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRkdTSmxTbnpDbE9hU0xic3Y2M3BMS2NObUsyc1NJdVQ0cG5TcUZMTWtNazdLbEtndl95Q3B1NUN5UTM5RGtjWEVza1F5eXJDV3ZWQlNfQVd1Y29PbFRoWG1fQTUyYUFNZXJTRFJkLXEzbmR5WVJMMWFhQWFlT3dPOVl4d1A4Z3p2NXROeVE1Y1A1ODJFTU5Id01rTWZmMlhtY09DZWNhUVpuaW5QZkxLUEV5MERxQy1oaUFiR2p1VFBKMXlueVNOYlJoWHdmVFRvR3BJeXo5OXlaS3dmU0ZN?oc=5",
-      "s": -2
-     }
-    ]
-   },
-   {
-    "symbol": "UNIONBANK",
-    "score": -1.6,
-    "signal": "NEUTRAL",
-    "price": 196.76,
-    "chg": 1.58,
-    "volx": 0.41,
-    "above20": false,
-    "news": [
-     {
-      "t": "Zee Business. . STOCK OF THE DAY \n\nBuy SRF Futures:\nSL 2470 Tgt 2560, 2590, 2630\nStock fell 45 yesterday\n\nBuy City Union Bank Futures:\nSL 190 Tgt 197, 199, 201\nStock recovered sharply from low levels yesterday\n\nBuy Union Bank Of India Futures:\nSL 190 Tgt 196, 198, 200\nSlightly risky trading call\n\n#StockOfTheDay #SRF #CityUnionBank #UnionBankOfIndia #AnilSinghvi - Facebook",
-      "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOEQyaThHNHVCNVdKRnlwNFRPUUUxZEhyemRub2JubG1mSTNpRWRrZk9PU093WmRjVFFWMHVEQlpEblRfVkJOakZKY1R0OFBIRzZXZUdyLWZvUDlkdzBtRlhCeFFMOG5nMm1MU08xc1ZtenQxMlFTM0RhUndRVFo0LUlTYlRaVDRZVEdvUHJOQ1dmVUdLbzZGeWFQUzVTREtwMUU2dWJEckhEQ2NDU0JIRkh0UnlPZVlfc0syUlJKdlp1NDNmc3N0RFYwZXB2d2RfYWI0M0N5QW5WNFVROTRuMktR?oc=5",
+      "t": "IndusInd Bank stock gains 4% in weak market, hits four-month high",
+      "l": "https://www.business-standard.com/markets/news/indusind-bank-stock-gains-4-in-weak-market-hits-four-month-high-126122400558_1.html",
       "s": -3
      }
     ]
    },
    {
-    "symbol": "SRF",
-    "score": -1.6,
-    "signal": "NEUTRAL",
-    "price": 2488.9,
-    "chg": -1.43,
-    "volx": 2.61,
+    "symbol": "CANBK",
+    "score": -2.4,
+    "signal": "AVOID/SELL",
+    "price": 123.74,
+    "chg": -0.21,
+    "volx": 0.46,
     "above20": false,
     "news": [
      {
-      "t": "Zee Business. . STOCK OF THE DAY \n\nBuy SRF Futures:\nSL 2470 Tgt 2560, 2590, 2630\nStock fell 45 yesterday\n\nBuy City Union Bank Futures:\nSL 190 Tgt 197, 199, 201\nStock recovered sharply from low levels yesterday\n\nBuy Union Bank Of India Futures:\nSL 190 Tgt 196, 198, 200\nSlightly risky trading call\n\n#StockOfTheDay #SRF #CityUnionBank #UnionBankOfIndia #AnilSinghvi - Facebook",
-      "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOEQyaThHNHVCNVdKRnlwNFRPUUUxZEhyemRub2JubG1mSTNpRWRrZk9PU093WmRjVFFWMHVEQlpEblRfVkJOakZKY1R0OFBIRzZXZUdyLWZvUDlkdzBtRlhCeFFMOG5nMm1MU08xc1ZtenQxMlFTM0RhUndRVFo0LUlTYlRaVDRZVEdvUHJOQ1dmVUdLbzZGeWFQUzVTREtwMUU2dWJEckhEQ2NDU0JIRkh0UnlPZVlfc0syUlJKdlp1NDNmc3N0RFYwZXB2d2RfYWI0M0N5QW5WNFVROTRuMktR?oc=5",
+      "t": "Canara Bank Share Price - Live NSE: CANBK Stock Price & Chart - Upstox",
+      "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRFh4d2VXcmV1N083elQyNWo0Zllrd1FYZFZ5M0R5bVJXc2dscTJ1MUxZLWJxXzBnUmRaZEc2TTV2YS1HME9Sby02cXBKcHFURWNkV1BiQjFNWE56TTZN?oc=5",
       "s": -3
      }
     ]
    },
    {
-    "symbol": "BANKINDIA",
-    "score": -1.6,
-    "signal": "NEUTRAL",
-    "price": 164.8,
-    "chg": 1.23,
-    "volx": 0.48,
+    "symbol": "AXISBANK",
+    "score": -2.4,
+    "signal": "AVOID/SELL",
+    "price": 1393.3,
+    "chg": -0.56,
+    "volx": 0.72,
     "above20": false,
     "news": [
      {
-      "t": "Zee Business. . STOCK OF THE DAY \n\nBuy SRF Futures:\nSL 2470 Tgt 2560, 2590, 2630\nStock fell 45 yesterday\n\nBuy City Union Bank Futures:\nSL 190 Tgt 197, 199, 201\nStock recovered sharply from low levels yesterday\n\nBuy Union Bank Of India Futures:\nSL 190 Tgt 196, 198, 200\nSlightly risky trading call\n\n#StockOfTheDay #SRF #CityUnionBank #UnionBankOfIndia #AnilSinghvi - Facebook",
-      "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOEQyaThHNHVCNVdKRnlwNFRPUUUxZEhyemRub2JubG1mSTNpRWRrZk9PU093WmRjVFFWMHVEQlpEblRfVkJOakZKY1R0OFBIRzZXZUdyLWZvUDlkdzBtRlhCeFFMOG5nMm1MU08xc1ZtenQxMlFTM0RhUndRVFo0LUlTYlRaVDRZVEdvUHJOQ1dmVUdLbzZGeWFQUzVTREtwMUU2dWJEckhEQ2NDU0JIRkh0UnlPZVlfc0syUlJKdlp1NDNmc3N0RFYwZXB2d2RfYWI0M0N5QW5WNFVROTRuMktR?oc=5",
+      "t": "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart - Upstox",
+      "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sRHdudklyeHpNVkNfMmpDYkhZLVo3VXBVUjByU0JkekxYNUVNMFphV0R5Vi1vQUd1YVBRU3llVDRCLTcwSnRTMnktT2VvaTVHVWZkSXB6Ylh2cnRpU0J6Y2pJOUVPRDQ?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "HDFCBANK",
+    "score": -1.7,
+    "signal": "NEUTRAL",
+    "price": 859.8,
+    "chg": -0.6,
+    "volx": 0.58,
+    "above20": true,
+    "news": [
+     {
+      "t": "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "ADANIPORTS",
+    "score": -1.7,
+    "signal": "NEUTRAL",
+    "price": 1797.3,
+    "chg": -1.46,
+    "volx": 0.86,
+    "above20": false,
+    "news": [
+     {
+      "t": "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+      "l": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
       "s": -3
      }
     ]
