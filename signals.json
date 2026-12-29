@@ -1,56 +1,56 @@
 {
- "updated": "28 Dec 2026 18:26 IST",
+ "updated": "29 Dec 2026 17:46 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
- "scanned": 247,
+ "scanned": 249,
  "swing": [
   {
-   "symbol": "KOTAKBANK",
+   "symbol": "BOSCHLTD",
    "setup": "Pullback",
-   "score": 4,
+   "score": 5,
    "checks": {
     "Trend": true,
     "RelStrength": true,
-    "Volume": false,
+    "Volume": true,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 516.75,
-   "stop": 504.32,
-   "risk": 12.43,
-   "t1": 535.39,
-   "t2": 554.04,
-   "rsi": 56.6,
-   "volx": 0.52,
-   "rs": 16.8,
-   "date": "2026-12-28",
+   "entry": 2800.0,
+   "stop": 2669.39,
+   "risk": 130.61,
+   "t1": 2995.92,
+   "t2": 3191.84,
+   "rsi": 51.4,
+   "volx": 1.34,
+   "rs": 7.7,
+   "date": "2026-12-29",
    "news": ""
   },
   {
-   "symbol": "COFORGE",
-   "setup": "Pullback",
+   "symbol": "DIVISLAB",
+   "setup": "Breakout",
    "score": 4,
    "checks": {
     "Trend": true,
     "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
+    "Volume": true,
+    "Momentum": false,
     "Setup": true
    },
-   "entry": 2222.0,
-   "stop": 2149.7,
-   "risk": 72.3,
-   "t1": 2330.45,
-   "t2": 2438.89,
-   "rsi": 53.3,
-   "volx": 0.32,
-   "rs": 16.4,
-   "date": "2026-12-28",
+   "entry": 13253.0,
+   "stop": 12660.61,
+   "risk": 592.39,
+   "t1": 14141.58,
+   "t2": 15030.16,
+   "rsi": 73.6,
+   "volx": 1.52,
+   "rs": 28.4,
+   "date": "2026-12-29",
    "news": ""
   },
   {
-   "symbol": "PNB",
+   "symbol": "TRENT",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -60,15 +60,15 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 144.4,
-   "stop": 136.98,
-   "risk": 7.42,
-   "t1": 155.53,
-   "t2": 166.66,
-   "rsi": 51.0,
-   "volx": 0.67,
-   "rs": 13.8,
-   "date": "2026-12-28",
+   "entry": 3264.0,
+   "stop": 3149.83,
+   "risk": 114.17,
+   "t1": 3435.25,
+   "t2": 3606.51,
+   "rsi": 55.4,
+   "volx": 0.6,
+   "rs": 11.3,
+   "date": "2026-12-29",
    "news": ""
   },
   {
@@ -82,37 +82,15 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 196.74,
-   "stop": 191.27,
-   "risk": 5.47,
-   "t1": 204.94,
-   "t2": 213.14,
-   "rsi": 55.4,
-   "volx": 0.17,
-   "rs": 13.7,
-   "date": "2026-12-28",
-   "news": ""
-  },
-  {
-   "symbol": "TCS",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 2492.4,
-   "stop": 2424.34,
-   "risk": 68.06,
-   "t1": 2594.49,
-   "t2": 2696.59,
-   "rsi": 46.1,
-   "volx": 0.38,
-   "rs": 11.6,
-   "date": "2026-12-28",
+   "entry": 197.48,
+   "stop": 192.19,
+   "risk": 5.29,
+   "t1": 205.41,
+   "t2": 213.35,
+   "rsi": 56.5,
+   "volx": 0.12,
+   "rs": 10.8,
+   "date": "2026-12-29",
    "news": ""
   },
   {
@@ -126,19 +104,19 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 904.2,
-   "stop": 876.07,
-   "risk": 28.13,
-   "t1": 946.4,
-   "t2": 988.6,
-   "rsi": 45.6,
-   "volx": 0.74,
-   "rs": 8.8,
-   "date": "2026-12-28",
+   "entry": 905.3,
+   "stop": 878.13,
+   "risk": 27.17,
+   "t1": 946.06,
+   "t2": 986.82,
+   "rsi": 45.9,
+   "volx": 0.4,
+   "rs": 8.7,
+   "date": "2026-12-29",
    "news": ""
   },
   {
-   "symbol": "PERSISTENT",
+   "symbol": "M&M",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -148,19 +126,19 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 6108.0,
-   "stop": 5929.76,
-   "risk": 178.24,
-   "t1": 6375.37,
-   "t2": 6642.73,
-   "rsi": 45.8,
-   "volx": 0.53,
-   "rs": 8.3,
-   "date": "2026-12-28",
+   "entry": 3457.2,
+   "stop": 3383.21,
+   "risk": 73.99,
+   "t1": 3568.19,
+   "t2": 3679.17,
+   "rsi": 54.9,
+   "volx": 0.69,
+   "rs": 6.3,
+   "date": "2026-12-29",
    "news": ""
   },
   {
-   "symbol": "DLF",
+   "symbol": "MCX",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -170,37 +148,15 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 780.0,
-   "stop": 762.88,
-   "risk": 17.12,
-   "t1": 805.67,
-   "t2": 831.35,
-   "rsi": 49.0,
-   "volx": 0.65,
-   "rs": 7.3,
-   "date": "2026-12-28",
-   "news": ""
-  },
-  {
-   "symbol": "PRESTIGE",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1674.9,
-   "stop": 1600.19,
-   "risk": 74.71,
-   "t1": 1786.97,
-   "t2": 1899.03,
-   "rsi": 47.2,
-   "volx": 0.31,
-   "rs": 4.1,
-   "date": "2026-12-28",
+   "entry": 3869.0,
+   "stop": 3742.75,
+   "risk": 126.25,
+   "t1": 4058.37,
+   "t2": 4247.74,
+   "rsi": 47.9,
+   "volx": 0.75,
+   "rs": 3.3,
+   "date": "2026-12-29",
    "news": ""
   },
   {
@@ -214,19 +170,19 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 2149.0,
-   "stop": 2100.79,
-   "risk": 48.21,
-   "t1": 2221.31,
-   "t2": 2293.62,
-   "rsi": 52.4,
-   "volx": 0.57,
-   "rs": 3.0,
-   "date": "2026-12-28",
+   "entry": 2149.8,
+   "stop": 2101.06,
+   "risk": 48.74,
+   "t1": 2222.91,
+   "t2": 2296.02,
+   "rsi": 52.5,
+   "volx": 0.82,
+   "rs": 2.7,
+   "date": "2026-12-29",
    "news": ""
   },
   {
-   "symbol": "SBIN",
+   "symbol": "HDFCAMC",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -236,37 +192,37 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 1101.8,
-   "stop": 1057.18,
-   "risk": 44.62,
-   "t1": 1168.73,
-   "t2": 1235.65,
-   "rsi": 51.1,
-   "volx": 0.6,
-   "rs": 2.5,
-   "date": "2026-12-28",
+   "entry": 2671.0,
+   "stop": 2587.28,
+   "risk": 83.72,
+   "t1": 2796.57,
+   "t2": 2922.15,
+   "rsi": 52.6,
+   "volx": 0.73,
+   "rs": 2.6,
+   "date": "2026-12-29",
    "news": ""
   },
   {
-   "symbol": "GLAXO",
+   "symbol": "BAJFINANCE",
    "setup": "Pullback",
    "score": 4,
    "checks": {
     "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
+    "RelStrength": true,
+    "Volume": false,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 2811.6,
-   "stop": 2687.72,
-   "risk": 123.88,
-   "t1": 2997.42,
-   "t2": 3183.24,
-   "rsi": 52.5,
-   "volx": 1.31,
-   "rs": -10.6,
-   "date": "2026-12-28",
+   "entry": 1090.3,
+   "stop": 1043.82,
+   "risk": 46.48,
+   "t1": 1160.02,
+   "t2": 1229.74,
+   "rsi": 53.3,
+   "volx": 0.49,
+   "rs": 1.4,
+   "date": "2026-12-29",
    "news": ""
   }
  ],
@@ -274,17 +230,33 @@
  "news": {
   "positive": [
    {
-    "symbol": "SUZLON",
-    "score": 1.4,
+    "symbol": "LAURUSLABS",
+    "score": 1.2,
     "signal": "NEUTRAL",
-    "price": 32.2,
-    "chg": 3.87,
-    "volx": 2.99,
+    "price": 2871.7,
+    "chg": 1.12,
+    "volx": 0.56,
+    "above20": true,
+    "news": [
+     {
+      "t": "Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains - Kotak Neo",
+      "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMkNtdjE5LUduUGN1Q21PVzNPY0RoZFlmUTdRZTRzVFJxNUptQm1VOE5OQ3VITkNYUURxV0ZGdERBbWNHU0hKWFVZOFpXMlVOZkIzT2ZoS2tRZHAwRG14Z1BJZzRxSmVVVEp2cXBTbXZXWnZSTk8zcmtsbDZkN0FfQ1YzWXk3Q0FqNVRMemd4UkRwX2tLbW9WUVJlN0l5TUprSFlYZHR6MFBFYWRHUWxLX1BWYjRjT1dBUnprelBtM3hrM2hOMnBONTBodWV2LUxNSUJlYVEtSHZUNXU5aTFhTXBxWEp0Ylhv?oc=5",
+      "s": 2
+     }
+    ]
+   },
+   {
+    "symbol": "VEDL",
+    "score": 1.1,
+    "signal": "NEUTRAL",
+    "price": 223.0,
+    "chg": 0.27,
+    "volx": 0.95,
     "above20": false,
     "news": [
      {
-      "t": "Suzlon Energy share price jumps 7%; renewable energy stock down 40% in 2026: Should you buy or sell? Outlook for 2027 - Livemint",
-      "l": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSFlZd1Y2eFVXN0Myekx1YnRRTkZ5YnJWZmtDOGNzMkxXMUJERHJodFhsd0lWR29wdmw1b2swbTF1RWU1bzRkeXZtX1B2UWlJSGpaaC1nU2pYYjMtdmRvLWZwN2NudjNmaWZzRzVqMU8zenNiMkZ5VUtNSjIwN21mTG9ROUdvbHgtLUN3bzBBencwWmxMdC1NR2Y0M21XdUNTR2VINFVrR1kydnRXMHRWaFdIRm15R1hnaDJyUURJa3Bha3FDSldGRXgtb2ZmdE5MWUZBUlJmVkdvdTdBY1hYUW16eC1jYnhMT0dnOXFJMDFQN1ZtMW1QczBLYWdEM28tLUdZdUlGc1MxRHlhVVJJ0gGUAkFVX3lxTE9aM080b0pKZndXSkdDNHUzLW1ubzM4TnlOVzJzb3diZ1pWbzU3bFgySjEtajdROFdSeGdLOC1iMVdRRFJXOEJIS0xIenBNOVRORENTN24yT21McnNURFBPYzFSQTJIU3JTcEFzRExwOFdjdTh6Y1lpdEZIVFdRWUljY1NELW9XcVIzWV9Fbk5VOTBjRlVnRjdvV3Q2UkZsakFjRU1JdGlFYmRBZmZ5N200TTZyTUdmZWlxUDlTQTdtcmliS2NkV2I4cWZ5eHF0bGxlODhPZU1xMW84TDlyNUtXVGZ2c1F3WGdzUWxaZENyMktRaU9tRzhNVFRfRjR4OFdiUHZKOXRxWnVOZlJtbURwT3JOdg?oc=5",
+      "t": "Vedanta Aluminium shares fall 2% on buyback record date, CFO's exit - Business Standard",
+      "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNjNDOHZVSTdjQzR6dXJ5WFNrb0lvR0tIUlhyZUd1YjYzYVlDUW96RnRndGM5WncwQW5ocFlPU2Myb3VFUFpyLUlQOE44eE1vY2RUZVVKN3F1T3VfdTJKeWN2SDVVOHlRTjBWc3lRT01Fa2FDT3BUM1RNOEw1VXVuR0M4MFc5Qm5SaVJVOVIwQkpmYmF1Rk5NczNZLXNQR2RSemlQSV8zOFY2OC1JZ3FGSGNsbDBCamVRLVA4QldvYlh2TGZNbFB6dFFnQ0jSAdIBQVVfeXFMT2pSMEpTRGpoUkNEb0l4LWYwYkd5cVF1WlptQkl3NGd6ZWs5UnZRUGxFanFyaUVNTXFIVmhOenhWek8xMXh1T29MY05Hd1E2VE54cHhhaE1qbWdsR0FTSmFTbHgxQXNTTjkwMFJjS2dzZ0IxTFl4eGc1RWVaYm1tb3hqYWk4MlVDbmFPZzJOQ244Wmh5ZFdJTko4emY3c3AzMlkxMkhNTEcxSmpXNEpGUkJCTE51STZNM25QVUlmTl9XM3M3MDlSLWpySHI4VG5zd0Jn?oc=5",
       "s": 2
      }
     ]
@@ -292,96 +264,33 @@
   ],
   "negative": [
    {
+    "symbol": "INDIANB",
+    "score": -2.0,
+    "signal": "NEUTRAL",
+    "price": 847.9,
+    "chg": -2.32,
+    "volx": 1.61,
+    "above20": false,
+    "news": [
+     {
+      "t": "SOUTHBANK Share Price Today - South Indian Bank on NSE/BSE - scanx.trade",
+      "l": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53QnlMMC1MMGhiWnh6eTBVb29xYXZCWWRETHZDLW9XTjViZWFlTjZRTVZGRm1GenltMWdTVVZtUlMzOFhVQ05aSEVGMGNVd1ZGMHJWU0x3cllPRzQwZ1dPcjNHOA?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
     "symbol": "YESBANK",
-    "score": -6.0,
-    "signal": "NEG NEWS, price holding",
-    "price": 21.2,
-    "chg": 7.67,
-    "volx": 7.45,
+    "score": -1.2,
+    "signal": "NEUTRAL",
+    "price": 21.21,
+    "chg": 0.05,
+    "volx": 1.91,
     "above20": true,
     "news": [
      {
-      "t": "YES Bank spikes 5% as lender weighs fundraise amid SMBC stake hike buzz",
-      "l": "https://www.business-standard.com/markets/news/yes-bank-share-price-spikes-5-as-lender-weighs-fundraise-amid-smbc-stake-hike-buzz-126122800176_1.html",
-      "s": -3
-     },
-     {
-      "t": "Yes Bank Shares Jump 8% as Japan\u2019s SMFG Eyes More Stake - Equitypandit",
-      "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTFo5ODlHdmY4UzgtM2xTWWV1VUUzMGd3VXNfWTkxYmhqT0JkSV9NSzAzWDNQaVZ1a29tcFQ3eXZsMDRIMGxLUkxsVnBKV0xZUEY5S0ZkSlh2TXNXN2RrRFdFMjdfNVhZZnZ6M1c5ZHpRMzgyOEhZaVhReFhTRjdnTVhMM2UtMGk1dEpV?oc=5",
-      "s": -3
-     },
-     {
-      "t": "YES Bank shares advance 7.5%: Board to meet on Dec 30; is a change in ownership on the cards? - Upstox",
-      "l": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb1FobF9INjVJLWpLMWlZaHYwa1ZvSUNTSndkbi1pWDJGMWZLeEd4QTgyOFc5dE1aXzlPZ0R0T3dGc091UHBzTFBTd2E5X28zbzZlQjJOV183TWtOeFFiODRWODN5ZGp4MjJBMF85eVBCWHBCbG9KYm1NZ1U4SEd2RDlJemY5bVNxaTNZd0FNRHlMVk4wNTBRU3pOaDVjUXB6ejN3XzFKNVQ5SjZVZG16M0ZtYWF6V20wOFVWc1dwOU5fUjZTbWs0ajVOdWtlMVZoS3hxVnpsOWR6MzNxYlE?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "AXISBANK",
-    "score": -3.2,
-    "signal": "AVOID/SELL",
-    "price": 1394.0,
-    "chg": 0.05,
-    "volx": 0.53,
-    "above20": false,
-    "news": [
-     {
-      "t": "Axis Bank shares decline after lender reports cyber security incident",
-      "l": "https://www.business-standard.com/markets/news/axis-bank-shares-decline-after-lender-reports-cyber-security-incident-126122800232_1.html",
-      "s": -3
-     },
-     {
-      "t": "Axis Bank shares decline after lender reports cyber security incident - Business Standard",
-      "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbVFReXpJT2FIaUNoZlpwQ2hvbE1VN0t4N1gyd012MFFFZlpqdTlnVUZ1UHpLRHFjOGl1Qi1xVzczLWV3TkpKbVhFR05LMmI1QnFxZDJheDhsNTlRNVN4UTAxWjZSYnRKZkN3c0pvTFBnbUxyTEE4dUQ2bF9NcGRnUWM1bHFUY20xRU0xVklYejMtSEV0U2tvcUdQR2ZPQ180a09RRVEyZFhURFd0dllXM3B1Q2NzS0Z4Uno2X2E1RHZtbUtiUl85ekRDeE1BYXJFY1HSAdcBQVVfeXFMTWkwTVpZalBaUzI3TXVmRDlSY01JdV9aeEtnUzBLei12S2RpU2VBb2ZKZGR2alR4aC1MTllETi1FRlQyNUdMQjdmRTdMZVNjamdSdzZDYzNZcXFXZkpJSWwtLVVBeS1QWjJIcV9wTDF2OEJ2eTJhcW4xNFVHYm13MmJaeDRMTXRSaXBKTlVDd0pvc0RUc0xyc0JQV3hLMEh3S1BsMmFYYkFwcjVrR21acWt1aHNJOE1iUDFQWWFvZEFyVEoxOGJGc05idFMxNVgxZFNtSDZHTG8?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "BANKINDIA",
-    "score": -2.1,
-    "signal": "AVOID/SELL",
-    "price": 159.21,
-    "chg": -1.84,
-    "volx": 1.06,
-    "above20": false,
-    "news": [
-     {
-      "t": "Bank of India shares fall 5% after cyber incident after likely data breach",
-      "l": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "SBIN",
-    "score": -1.4,
-    "signal": "NEUTRAL",
-    "price": 1101.8,
-    "chg": 0.9,
-    "volx": 0.6,
-    "above20": false,
-    "news": [
-     {
-      "t": "Shriram Food Industry IPO: Why SBI Securities recommends avoiding the issue",
-      "l": "https://www.business-standard.com/markets/news/shriram-food-industry-ipo-why-sbi-securities-recommends-avoiding-the-issue-126122800139_1.html",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "HDFCBANK",
-    "score": -1.2,
-    "signal": "NEUTRAL",
-    "price": 857.55,
-    "chg": -0.26,
-    "volx": 0.62,
-    "above20": false,
-    "news": [
-     {
-      "t": "HDFC Bank down 13% YTD, set to snap 12-yr winning run; what does 2027 hold?",
-      "l": "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html",
+      "t": "Yes Bank to attend JM Financial India Xchange 2026 in Mumbai - scanx.trade",
+      "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTE1EdVJzcFJTS3lOclhCSDktemM3dkgzcnNIWkVVZ09JT2p6Rkk0QTBBeWV3YVNJNHVmZGFrTXE2YnNUT2Rva21HcHZhTWNiNTA2dXNnaVRMSzFzY092bGY5SU1kOFF3SXlqc0YzWE1HcFF6Sko5TnNyQkF4UFpwbTlaZ1hpdFZoUWJfdnF2UTRqc0c5TEZuSFBrZ25kWmtHbGhtMTk3Z0ZWSk5pd1JGdTVhTFdLZXl5?oc=5",
       "s": -3
      }
     ]
