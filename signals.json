@@ -1,144 +1,12 @@
 {
- "updated": "30 Dec 2026 17:14 IST",
+ "updated": "31 Dec 2026 17:37 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
  "scanned": 249,
  "swing": [
   {
-   "symbol": "PNB",
-   "setup": "Pullback",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 144.3,
-   "stop": 138.89,
-   "risk": 5.41,
-   "t1": 152.41,
-   "t2": 160.52,
-   "rsi": 50.9,
-   "volx": 1.45,
-   "rs": 15.4,
-   "date": "2026-12-30",
-   "news": ""
-  },
-  {
-   "symbol": "TECHM",
-   "setup": "Pullback",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 906.35,
-   "stop": 878.91,
-   "risk": 27.44,
-   "t1": 947.51,
-   "t2": 988.67,
-   "rsi": 46.2,
-   "volx": 1.73,
-   "rs": 9.7,
-   "date": "2026-12-30",
-   "news": ""
-  },
-  {
-   "symbol": "BOSCHLTD",
-   "setup": "Pullback",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 2805.0,
-   "stop": 2678.0,
-   "risk": 127.0,
-   "t1": 2995.5,
-   "t2": 3186.0,
-   "rsi": 51.6,
-   "volx": 1.48,
-   "rs": 7.9,
-   "date": "2026-12-30",
-   "news": ""
-  },
-  {
-   "symbol": "PERSISTENT",
-   "setup": "Pullback",
-   "score": 5,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 6139.0,
-   "stop": 5946.95,
-   "risk": 192.05,
-   "t1": 6427.07,
-   "t2": 6715.15,
-   "rsi": 47.3,
-   "volx": 2.64,
-   "rs": 5.9,
-   "date": "2026-12-30",
-   "news": ""
-  },
-  {
-   "symbol": "DIVISLAB",
-   "setup": "Breakout",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": false,
-    "Setup": true
-   },
-   "entry": 13290.0,
-   "stop": 12685.07,
-   "risk": 604.93,
-   "t1": 14197.4,
-   "t2": 15104.79,
-   "rsi": 74.1,
-   "volx": 4.26,
-   "rs": 29.8,
-   "date": "2026-12-30",
-   "news": ""
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "setup": "Breakout",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": true,
-    "Momentum": false,
-    "Setup": true
-   },
-   "entry": 2206.2,
-   "stop": 2119.86,
-   "risk": 86.34,
-   "t1": 2335.71,
-   "t2": 2465.22,
-   "rsi": 75.7,
-   "volx": 1.58,
-   "rs": 10.7,
-   "date": "2026-12-30",
-   "news": ""
-  },
-  {
-   "symbol": "UNIONBANK",
+   "symbol": "LAURUSLABS",
    "setup": "Pullback",
    "score": 4,
    "checks": {
@@ -148,249 +16,329 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 198.46,
-   "stop": 190.26,
-   "risk": 8.2,
-   "t1": 210.75,
-   "t2": 223.05,
-   "rsi": 47.0,
-   "volx": 1.18,
-   "rs": 1.8,
-   "date": "2026-12-30",
-   "news": ""
-  },
-  {
-   "symbol": "ULTRACEMCO",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 11995.0,
-   "stop": 11553.14,
-   "risk": 441.86,
-   "t1": 12657.79,
-   "t2": 13320.59,
-   "rsi": 49.2,
-   "volx": 1.6,
-   "rs": -0.8,
-   "date": "2026-12-30",
-   "news": ""
-  },
-  {
-   "symbol": "LODHA",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1220.1,
-   "stop": 1166.75,
-   "risk": 53.35,
-   "t1": 1300.12,
-   "t2": 1380.14,
+   "entry": 2687.0,
+   "stop": 2576.47,
+   "risk": 110.53,
+   "t1": 2852.79,
+   "t2": 3018.59,
    "rsi": 51.1,
-   "volx": 2.32,
-   "rs": -3.6,
-   "date": "2026-12-30",
+   "volx": 0.78,
+   "rs": 22.6,
+   "date": "2026-12-31",
    "news": ""
   },
   {
-   "symbol": "TVSMOTOR",
+   "symbol": "ICICIBANK",
    "setup": "Pullback",
    "score": 4,
    "checks": {
     "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
+    "RelStrength": true,
+    "Volume": false,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 4349.0,
-   "stop": 4189.46,
-   "risk": 159.54,
-   "t1": 4588.31,
-   "t2": 4827.62,
-   "rsi": 50.1,
-   "volx": 2.32,
-   "rs": -3.8,
-   "date": "2026-12-30",
+   "entry": 1623.8,
+   "stop": 1592.95,
+   "risk": 30.85,
+   "t1": 1670.07,
+   "t2": 1716.34,
+   "rsi": 50.7,
+   "volx": 1.06,
+   "rs": 13.6,
+   "date": "2026-12-31",
    "news": ""
   },
   {
-   "symbol": "PAYTM",
+   "symbol": "BANKINDIA",
    "setup": "Pullback",
    "score": 4,
    "checks": {
     "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
+    "RelStrength": true,
+    "Volume": false,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 1700.0,
-   "stop": 1589.85,
-   "risk": 110.15,
-   "t1": 1865.23,
-   "t2": 2030.45,
-   "rsi": 51.1,
-   "volx": 2.01,
-   "rs": -6.8,
-   "date": "2026-12-30",
+   "entry": 160.2,
+   "stop": 153.56,
+   "risk": 6.64,
+   "t1": 170.15,
+   "t2": 180.11,
+   "rsi": 47.4,
+   "volx": 0.19,
+   "rs": 12.1,
+   "date": "2026-12-31",
    "news": ""
   },
   {
-   "symbol": "ABBOTINDIA",
+   "symbol": "TCS",
    "setup": "Pullback",
    "score": 4,
    "checks": {
     "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
+    "RelStrength": true,
+    "Volume": false,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 27100.0,
-   "stop": 26382.74,
-   "risk": 717.26,
-   "t1": 28175.89,
-   "t2": 29251.78,
-   "rsi": 52.1,
-   "volx": 1.76,
-   "rs": -7.8,
-   "date": "2026-12-30",
+   "entry": 2518.9,
+   "stop": 2418.57,
+   "risk": 100.33,
+   "t1": 2669.4,
+   "t2": 2819.9,
+   "rsi": 50.0,
+   "volx": 0.65,
+   "rs": 11.2,
+   "date": "2026-12-31",
    "news": ""
   },
   {
-   "symbol": "GRASIM",
+   "symbol": "BOSCHLTD",
    "setup": "Pullback",
    "score": 4,
    "checks": {
     "Trend": true,
-    "RelStrength": false,
-    "Volume": true,
+    "RelStrength": true,
+    "Volume": false,
     "Momentum": true,
     "Setup": true
    },
-   "entry": 3176.0,
-   "stop": 3036.1,
-   "risk": 139.9,
-   "t1": 3385.85,
-   "t2": 3595.69,
-   "rsi": 56.8,
-   "volx": 2.52,
-   "rs": -8.8,
-   "date": "2026-12-30",
+   "entry": 2855.0,
+   "stop": 2720.2,
+   "risk": 134.8,
+   "t1": 3057.2,
+   "t2": 3259.4,
+   "rsi": 53.6,
+   "volx": 0.54,
+   "rs": 10.3,
+   "date": "2026-12-31",
+   "news": ""
+  },
+  {
+   "symbol": "TECHM",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 918.0,
+   "stop": 878.98,
+   "risk": 39.02,
+   "t1": 976.53,
+   "t2": 1035.05,
+   "rsi": 49.5,
+   "volx": 0.5,
+   "rs": 8.9,
+   "date": "2026-12-31",
+   "news": ""
+  },
+  {
+   "symbol": "MCX",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 3908.5,
+   "stop": 3755.3,
+   "risk": 153.2,
+   "t1": 4138.29,
+   "t2": 4368.09,
+   "rsi": 50.5,
+   "volx": 0.55,
+   "rs": 8.7,
+   "date": "2026-12-31",
+   "news": ""
+  },
+  {
+   "symbol": "PETRONET",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 336.95,
+   "stop": 328.73,
+   "risk": 8.22,
+   "t1": 349.28,
+   "t2": 361.6,
+   "rsi": 52.6,
+   "volx": 1.08,
+   "rs": 7.8,
+   "date": "2026-12-31",
+   "news": ""
+  },
+  {
+   "symbol": "HDFCBANK",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 847.9,
+   "stop": 827.57,
+   "risk": 20.33,
+   "t1": 878.4,
+   "t2": 908.9,
+   "rsi": 50.0,
+   "volx": 0.73,
+   "rs": 6.8,
+   "date": "2026-12-31",
+   "news": ""
+  },
+  {
+   "symbol": "AXISBANK",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 1401.7,
+   "stop": 1368.66,
+   "risk": 33.04,
+   "t1": 1451.25,
+   "t2": 1500.81,
+   "rsi": 51.5,
+   "volx": 0.56,
+   "rs": 4.7,
+   "date": "2026-12-31",
+   "news": ""
+  },
+  {
+   "symbol": "HCLTECH",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 1434.5,
+   "stop": 1376.31,
+   "risk": 58.19,
+   "t1": 1521.78,
+   "t2": 1609.06,
+   "rsi": 49.8,
+   "volx": 0.69,
+   "rs": 4.4,
+   "date": "2026-12-31",
+   "news": ""
+  },
+  {
+   "symbol": "MARICO",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 937.05,
+   "stop": 917.65,
+   "risk": 19.4,
+   "t1": 966.15,
+   "t2": 995.25,
+   "rsi": 51.0,
+   "volx": 0.77,
+   "rs": 4.1,
+   "date": "2026-12-31",
+   "news": ""
+  },
+  {
+   "symbol": "HAL",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 5433.0,
+   "stop": 5215.69,
+   "risk": 217.31,
+   "t1": 5758.97,
+   "t2": 6084.94,
+   "rsi": 51.5,
+   "volx": 0.99,
+   "rs": 3.6,
+   "date": "2026-12-31",
+   "news": ""
+  },
+  {
+   "symbol": "PRESTIGE",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 1670.0,
+   "stop": 1605.93,
+   "risk": 64.07,
+   "t1": 1766.11,
+   "t2": 1862.22,
+   "rsi": 47.7,
+   "volx": 0.6,
+   "rs": 2.4,
+   "date": "2026-12-31",
+   "news": ""
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 2122.0,
+   "stop": 2077.12,
+   "risk": 44.88,
+   "t1": 2189.32,
+   "t2": 2256.65,
+   "rsi": 48.3,
+   "volx": 0.41,
+   "rs": 1.9,
+   "date": "2026-12-31",
    "news": ""
   }
  ],
  "exits": [],
  "news": {
   "positive": [],
-  "negative": [
-   {
-    "symbol": "PATANJALI",
-    "score": -5.1,
-    "signal": "AVOID/SELL",
-    "price": 228.45,
-    "chg": -23.08,
-    "volx": 6.64,
-    "above20": false,
-    "news": [
-     {
-      "t": "Patanjali Foods shares crash 26% ahead of board meeting on Jan 4; here\u2019s what investors should do - Moneycontrol.com",
-      "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPajFXeVJLdFpGYV95Y3N2ZG5nYkh6YS1WZlpzVkhqVDFWNG5PRkkwaW55TlI3RzRBblNXOUZHNm93UkZzSTRUZkhmRGlLak5ocUdBaVRibkF6X3hQbHJUMklKQXBfU1FPc1dIMnY1dzE3V2JKdFRpR2RuLVpqTl9JbFUwVkxxQVMydTFncUw0ZjQ1RHNFcTN0RVZ2SWtiYXhOaFprQkNYb092emljS2VnbHo2bEVWT2FMU2psYnNMNjF5WG85NWdoRlBnbFJYdGJJb3pObldJczVmZWl5SGdzMi1IYzAydEwyM0phdUpPSWp1Mi1qT2lKcnBwVdIBgAJBVV95cUxOb3dDQlJaOHRxcWlvQS15b01tSVg1eTNsdG15SC15OXNXQXJHR2FkV0M4NHhGVkZLdUVJdEhpakROYzBKazVuTDRkNDl4Tmd4ZjBxdkxpSzVDQV90ZFNOTUhtWWo3Z0hWX0RqMnBNWDlXX0x3WmtiTlR3VE5iZE5mQmFobC1SeUlnV0hUT3lZeDREVHNsOWwzVlBxSHh4MjltaHFDcmNnWGNhd0FJUjRGWmg3bF8zczg3U0F4TWF0alZtRkpHZGJhS3lEY1I2c1hQNm9nZnZlM0wwN2J5NHh0Z3BBU1Nvak1YTW1VblV3UTlBeXF5dF9qZ29Oa3NEdU9r?oc=5",
-      "s": -3
-     },
-     {
-      "t": "Patanjali Foods shares crash 26% after nearly 6 crore shares worth Rs 1,480 crore change hands. Buy this d - The Economic Times",
-      "l": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZXB2YnZPeEtuSF9PM0tzWjl4Nk1fbElBbUw0WlJ1ZmlJMWpuUFZkQXhDYmhQSkpFaFlUVDRydGl2Y1FRSnpGdTBNalA2S1VhQjVRdXhtQm9hQm0ycWdRb2hiMnJzZTRPaThKU1BzNklfUm5iSjNhVlk1X3NGSlN5UDZJLWprRnFrbC0yQkxVX2RpZzNwd0VqX3hSNTBKSVlQNThZMUtaYzRrVnlablVSMnRLYmhaRHI5c012N05SbzUyZWZvTmpUSHBUY01ZVXM2cXotYS1iNWhSWVhoN0VjNjM0alBUZ2RraVhMZGR3VkxHNXhHakI0Wnd6bUhhLTFKck5tR2d5dWvSAY4CQVVfeXFMTXNwMWNmdXYxMWFyeWRpN3ZVc09iOE9aMEY4WVNZZXhfVjREYWQtQ0Y2Q2hFNEc3N1h1Vkdjd1NrcnQyaEdaMFNBYkprUnA2S3JXbDQzdmdHdy1adE9tejBLYlBtVS1qa3lualJqVGdBNnZBbDFhR3VhRk1vU1hUekhqczZ0Rk40TkQwWXNzVUY5OUZ2Q3l3NTJJWFJEcDF6QWsxXzFEVHFMa2M4LWt3NTJVS2NENTF0QWhrZ2VrVjJnbDdkVXNCZnJFWFdsYkJrUFdYZnQ1OVE4TTIxTE1ybkFJbWsyWXczeGxId2x0NHpneXZKYXgwSWxlRlNIODRWUTl4RGhyZmhRR1NzamZn?oc=5",
-      "s": -3
-     },
-     {
-      "t": "Patanjali Foods shares: What's behind mega 27% stock crash? At 52-week low ahead of board meeting for buyback - Livemint",
-      "l": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMmc0RHNIdjhwZ1Eyb1RrWnltQlNOeWVydWJzMVhWZHRrSEMtbXdXcWFzbzZrbTZLSjVmWXlVOUdhV2hSYk5HVDc0S1k0S0hEOG10bVBuUzh4VGZ0bWRKVmotbzdaLUZBcEVpV2ptMFBFV3l4VGpOQzY3cEo0TjBRZ0I5MnZxcGhhaVBjTFJ3RVN6a0xqYjlSa0kyWWVrcVdYVG52dEZRc2NtM2FuOUdkNjk5NldTTy0wdVpNb2ZVY2JxYzRDSkhjcURNMS0xMHo0SnpxcEp1NUNlMVNUMWhSVjV4Z1AzcGZvaU5KVGhhd2ZGUEVOOEc0UHpVMUQ2QjFkS0F1dFpB0gGLAkFVX3lxTE85ZGlDblZxaVJrWi1Sam93TkZHc1d2QjVqOU5LTzVBWVQwQ2toUlVtamczVEVMRDh3bHoxZlJ5LUpjZ3E1R1BQNE5zSTladVNMUUNHMjFXbU5yalBHYkZlNnZrRGVPY1J6OTNpaVRWZWNrRDA2cXJacm1XR1VrNlZVWWZRclozTFdDUHdCWGRfS0M4aWpRdmdaSXlsZlZQb2VFbnZTRms1RXc1Rm91UXc2RFNWYTFiOUJXdUJkQTR1bmtjSU5HMlJvR0s3WDMwOG1Pd1ZCajFkVWd3cC1ja0JudTRDSEVuajA1Ri1yR3plZFp1dDZScm90NVlsemIzR2NMX213b2dBa1FzVQ?oc=5",
-      "s": -1
-     }
-    ]
-   },
-   {
-    "symbol": "LAURUSLABS",
-    "score": -4.1,
-    "signal": "AVOID/SELL",
-    "price": 2631.3,
-    "chg": -8.37,
-    "volx": 3.56,
-    "above20": false,
-    "news": [
-     {
-      "t": "Laurus Labs Shares Crash 10% Amid NSE\u2019s ASM Action - Equitypandit",
-      "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNektCTGkzMnpZWDBhZ2k2MDZidVJzQ04xdHBaY2xVLTFRMEFkMWpBODdZZ21uQ0ZpTklvaVdQYVRrNUtIeXZkSVUycG14NFpBdER5SWhjc2dSRV84NUlHcmxIcWJ2SHRrRjhiRWNLNzBRN3doeE5Ydkh3S3hwdzNpTzZTN0w?oc=5",
-      "s": -3
-     },
-     {
-      "t": "Laurus Labs shares crash 9%: What's driving pharma stock lower today after multibagger return of 135% in 2026? - Livemint",
-      "l": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSXl2SmpYMWxCUGo4VGZILVdtYy1qZ3RKZkZvdnBSUmdxaktkZDE5R2VobXZEWUxrUXlVdlowSjlldmpDYWVaaXVQVHJCY3JDMVN0UEVnQ09UZ2pKa3JWc3hxSFlqdThycmtQYWJKdG44Rml6eVh5YV9PcFhxcjZqN192bnZkakVCNkpkLVhoNEZocjRocFh1dkJMUzgtdy10SmpHQmsxc2ZiUF9KTWtHVnFiX2J3MFM4eFVnUlQ5VnEzZWpfQmZleXdkY3lhQ0pNV29DYUxzczE0b1NKdkFZaWEyaENnenFBbFdHVUxfTVF4ZXdLbmgzcG5zRVpnaWZVOHZHa0JR0gGLAkFVX3lxTFA2Qm55WkZOVmRGRmxuTDZXc1hGWlF4SFlrN1lmZ1dwX3RvR3JyVnBCZkcwVzQ4b2FORHhldXp2Z0NZeU5kVHBrUEZQYndBdklESlhyeEpycG85cExoZV9PcHRuY2Q0QVFfYkd1YnpxZmxjaDNXY1VHUmVuU2tGUEtFU29xTWlCWFpuMlZvWkxFa2FSX3ByNlR0anJHU1ZEV29WUnZhVU85anMxNXZTYWhISno0SXpwdjlEaXFETGtqVk43Q3drTXhPSmJzck9MOHhMeHc5MUFYYkxaNVlocGZobFNrVXQwcGVvS0ZJZG1lSURGX2t6YmktMkxyb0lOakpsdUpnR21ieEcyYw?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "BANKINDIA",
-    "score": -2.5,
-    "signal": "AVOID/SELL",
-    "price": 157.47,
-    "chg": -1.56,
-    "volx": 0.52,
-    "above20": false,
-    "news": [
-     {
-      "t": "Reserve Bank of India reportedly orders banks to simulate more than 24 cyberattack scenarios - Crypto Briefing",
-      "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nMEYtU3pJVlZ3SUlUR2pyOHd0X2dyTjJZd25RYjY5Um9ndWlMV2RvdGRhZkRINW5RVlYyaGNhWUNQQ2QtSnEyN2FNeWxoakxjZDc4SXJJbWwwNFdQVEFiUC1mYWhtNUVZX0FtRTQteTA1OWZPMjdv?oc=5",
-      "s": -3
-     }
-    ]
-   },
-   {
-    "symbol": "ICICIBANK",
-    "score": -2.1,
-    "signal": "AVOID/SELL",
-    "price": 1612.0,
-    "chg": -1.83,
-    "volx": 0.83,
-    "above20": false,
-    "news": [
-     {
-      "t": "Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags",
-      "l": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
-      "s": -5
-     }
-    ]
-   },
-   {
-    "symbol": "BHARTIARTL",
-    "score": -1.4,
-    "signal": "NEUTRAL",
-    "price": 1957.0,
-    "chg": 0.15,
-    "volx": 0.72,
-    "above20": false,
-    "news": [
-     {
-      "t": "F&O ban list 30 December 2026: Stocks in ban and MWPL watchlist, Bharti Airtel at 936.79% - scanx.trade",
-      "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzJsU3JfRldYQ3JyaEUtSmlBYWtadE44amFnLUtCVk1FLU1aV0U3RGYyVnEzNkVmLTBuNGthblJiRGsyLWNWLWZyTUROUUdpNUhoanZDc21Jck1faVA5UGU1SWlscHNUb0RMWURBZ0pHMmMwUTFMTXRoNDI5WnFWU1BPYUtDMndrMWx6Ym9pQjJhdi01LXVWODRHbzh5a1V5UkZoMHAxUFJ5NmRLOXdBN19neHBhWGI1S3UyengydE5NNjd2ZkFjU2dNOA?oc=5",
-      "s": -3
-     }
-    ]
-   }
-  ]
+  "negative": []
  }
 }
