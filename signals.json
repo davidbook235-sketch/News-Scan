@@ -1,10 +1,32 @@
 {
- "updated": "31 Dec 2026 17:37 IST",
+ "updated": "01 Jan 2027 18:01 IST",
  "market_ok": true,
  "capital": 100000.0,
  "slots": 5,
  "scanned": 249,
  "swing": [
+  {
+   "symbol": "LTTS",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 4415.8,
+   "stop": 4259.72,
+   "risk": 156.08,
+   "t1": 4649.91,
+   "t2": 4884.03,
+   "rsi": 49.8,
+   "volx": 0.47,
+   "rs": 32.7,
+   "date": "2027-01-01",
+   "news": ""
+  },
   {
    "symbol": "LAURUSLABS",
    "setup": "Pullback",
@@ -16,15 +38,59 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 2687.0,
-   "stop": 2576.47,
-   "risk": 110.53,
-   "t1": 2852.79,
-   "t2": 3018.59,
-   "rsi": 51.1,
-   "volx": 0.78,
-   "rs": 22.6,
-   "date": "2026-12-31",
+   "entry": 2701.9,
+   "stop": 2576.31,
+   "risk": 125.59,
+   "t1": 2890.28,
+   "t2": 3078.67,
+   "rsi": 51.9,
+   "volx": 0.44,
+   "rs": 25.3,
+   "date": "2027-01-01",
+   "news": ""
+  },
+  {
+   "symbol": "MEESHO",
+   "setup": "Breakout",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": true,
+    "Momentum": false,
+    "Setup": true
+   },
+   "entry": 289.15,
+   "stop": 266.72,
+   "risk": 22.43,
+   "t1": 322.8,
+   "t2": 356.45,
+   "rsi": 72.4,
+   "volx": 2.7,
+   "rs": 18.3,
+   "date": "2027-01-01",
+   "news": "news+"
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 2880.0,
+   "stop": 2720.61,
+   "risk": 159.39,
+   "t1": 3119.08,
+   "t2": 3358.16,
+   "rsi": 54.6,
+   "volx": 0.44,
+   "rs": 14.8,
+   "date": "2027-01-01",
    "news": ""
   },
   {
@@ -38,15 +104,15 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 1623.8,
-   "stop": 1592.95,
-   "risk": 30.85,
-   "t1": 1670.07,
-   "t2": 1716.34,
-   "rsi": 50.7,
-   "volx": 1.06,
-   "rs": 13.6,
-   "date": "2026-12-31",
+   "entry": 1627.4,
+   "stop": 1597.24,
+   "risk": 30.16,
+   "t1": 1672.64,
+   "t2": 1717.88,
+   "rsi": 51.5,
+   "volx": 0.5,
+   "rs": 14.7,
+   "date": "2027-01-01",
    "news": ""
   },
   {
@@ -60,235 +126,37 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 160.2,
-   "stop": 153.56,
-   "risk": 6.64,
-   "t1": 170.15,
-   "t2": 180.11,
-   "rsi": 47.4,
-   "volx": 0.19,
+   "entry": 160.55,
+   "stop": 153.59,
+   "risk": 6.96,
+   "t1": 170.99,
+   "t2": 181.42,
+   "rsi": 47.8,
+   "volx": 0.23,
    "rs": 12.1,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "news": ""
   },
   {
-   "symbol": "TCS",
-   "setup": "Pullback",
+   "symbol": "EICHERMOT",
+   "setup": "Breakout",
    "score": 4,
    "checks": {
     "Trend": true,
     "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
+    "Volume": true,
+    "Momentum": false,
     "Setup": true
    },
-   "entry": 2518.9,
-   "stop": 2418.57,
-   "risk": 100.33,
-   "t1": 2669.4,
-   "t2": 2819.9,
-   "rsi": 50.0,
-   "volx": 0.65,
-   "rs": 11.2,
-   "date": "2026-12-31",
-   "news": ""
-  },
-  {
-   "symbol": "BOSCHLTD",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 2855.0,
-   "stop": 2720.2,
-   "risk": 134.8,
-   "t1": 3057.2,
-   "t2": 3259.4,
-   "rsi": 53.6,
-   "volx": 0.54,
-   "rs": 10.3,
-   "date": "2026-12-31",
-   "news": ""
-  },
-  {
-   "symbol": "TECHM",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 918.0,
-   "stop": 878.98,
-   "risk": 39.02,
-   "t1": 976.53,
-   "t2": 1035.05,
-   "rsi": 49.5,
-   "volx": 0.5,
-   "rs": 8.9,
-   "date": "2026-12-31",
-   "news": ""
-  },
-  {
-   "symbol": "MCX",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 3908.5,
-   "stop": 3755.3,
-   "risk": 153.2,
-   "t1": 4138.29,
-   "t2": 4368.09,
-   "rsi": 50.5,
-   "volx": 0.55,
-   "rs": 8.7,
-   "date": "2026-12-31",
-   "news": ""
-  },
-  {
-   "symbol": "PETRONET",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 336.95,
-   "stop": 328.73,
-   "risk": 8.22,
-   "t1": 349.28,
-   "t2": 361.6,
-   "rsi": 52.6,
-   "volx": 1.08,
-   "rs": 7.8,
-   "date": "2026-12-31",
-   "news": ""
-  },
-  {
-   "symbol": "HDFCBANK",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 847.9,
-   "stop": 827.57,
-   "risk": 20.33,
-   "t1": 878.4,
-   "t2": 908.9,
-   "rsi": 50.0,
-   "volx": 0.73,
-   "rs": 6.8,
-   "date": "2026-12-31",
-   "news": ""
-  },
-  {
-   "symbol": "AXISBANK",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1401.7,
-   "stop": 1368.66,
-   "risk": 33.04,
-   "t1": 1451.25,
-   "t2": 1500.81,
-   "rsi": 51.5,
-   "volx": 0.56,
-   "rs": 4.7,
-   "date": "2026-12-31",
-   "news": ""
-  },
-  {
-   "symbol": "HCLTECH",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 1434.5,
-   "stop": 1376.31,
-   "risk": 58.19,
-   "t1": 1521.78,
-   "t2": 1609.06,
-   "rsi": 49.8,
-   "volx": 0.69,
-   "rs": 4.4,
-   "date": "2026-12-31",
-   "news": ""
-  },
-  {
-   "symbol": "MARICO",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 937.05,
-   "stop": 917.65,
-   "risk": 19.4,
-   "t1": 966.15,
-   "t2": 995.25,
-   "rsi": 51.0,
-   "volx": 0.77,
-   "rs": 4.1,
-   "date": "2026-12-31",
-   "news": ""
-  },
-  {
-   "symbol": "HAL",
-   "setup": "Pullback",
-   "score": 4,
-   "checks": {
-    "Trend": true,
-    "RelStrength": true,
-    "Volume": false,
-    "Momentum": true,
-    "Setup": true
-   },
-   "entry": 5433.0,
-   "stop": 5215.69,
-   "risk": 217.31,
-   "t1": 5758.97,
-   "t2": 6084.94,
-   "rsi": 51.5,
-   "volx": 0.99,
-   "rs": 3.6,
-   "date": "2026-12-31",
+   "entry": 8846.0,
+   "stop": 8466.26,
+   "risk": 379.74,
+   "t1": 9415.61,
+   "t2": 9985.21,
+   "rsi": 74.5,
+   "volx": 3.64,
+   "rs": 12.0,
+   "date": "2027-01-01",
    "news": ""
   },
   {
@@ -302,15 +170,15 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 1670.0,
-   "stop": 1605.93,
-   "risk": 64.07,
-   "t1": 1766.11,
-   "t2": 1862.22,
-   "rsi": 47.7,
-   "volx": 0.6,
-   "rs": 2.4,
-   "date": "2026-12-31",
+   "entry": 1672.0,
+   "stop": 1605.99,
+   "risk": 66.01,
+   "t1": 1771.01,
+   "t2": 1870.02,
+   "rsi": 48.0,
+   "volx": 0.35,
+   "rs": 6.7,
+   "date": "2027-01-01",
    "news": ""
   },
   {
@@ -324,21 +192,156 @@
     "Momentum": true,
     "Setup": true
    },
-   "entry": 2122.0,
-   "stop": 2077.12,
-   "risk": 44.88,
-   "t1": 2189.32,
-   "t2": 2256.65,
-   "rsi": 48.3,
-   "volx": 0.41,
-   "rs": 1.9,
-   "date": "2026-12-31",
+   "entry": 2134.8,
+   "stop": 2090.16,
+   "risk": 44.64,
+   "t1": 2201.76,
+   "t2": 2268.72,
+   "rsi": 50.4,
+   "volx": 0.63,
+   "rs": 4.4,
+   "date": "2027-01-01",
+   "news": ""
+  },
+  {
+   "symbol": "ITC",
+   "setup": "Pullback",
+   "score": 4,
+   "checks": {
+    "Trend": true,
+    "RelStrength": true,
+    "Volume": false,
+    "Momentum": true,
+    "Setup": true
+   },
+   "entry": 297.25,
+   "stop": 291.41,
+   "risk": 5.84,
+   "t1": 306.0,
+   "t2": 314.76,
+   "rsi": 49.6,
+   "volx": 0.49,
+   "rs": 0.9,
+   "date": "2027-01-01",
    "news": ""
   }
  ],
  "exits": [],
  "news": {
-  "positive": [],
-  "negative": []
+  "positive": [
+   {
+    "symbol": "MEESHO",
+    "score": 4.2,
+    "signal": "BUY WATCH",
+    "price": 289.15,
+    "chg": 4.03,
+    "volx": 2.7,
+    "above20": true,
+    "news": [
+     {
+      "t": "Meesho Stock Price Hits Record High on NSE as Investors Turn Optimistic Ahead of Earnings; Shares to Be Added to F&O Segment - Kotak Neo",
+      "l": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQc1ZtaTJhcUp4VElvSkhrR1Y3cHNJZE1lSnk5S3VUQ1hQQVBESEhFV3ZTVHZSRkNULVR2a3BRS3RyaW9UYTZKZjhQbDRKb3NVbV82WE1FVjB4aTJVLS0xTHFQS09IQ3hLeFRfVEIxQ1laYWVXQzF4ZUE4a3hLSXcybjZZQVBfQWpjLXlSVlVzNlRMR0loT28xMXMwVEdXVDRzdVFvRTRrbFJaWllNTUhfdkZIenBqNy0zcERuVm1NTGk5MUhFSlRkTlpnZTkzbVpjQWlMT1RXMDAxZnNKZURTWVRVb01FMmFoUDRiZndnMVZYT3M5Q3VLaQ?oc=5",
+      "s": 2
+     },
+     {
+      "t": "Meesho shares hits record high on earnings hopes - BusinessLine",
+      "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUHRrajZpUGl6aVFLZTRvd0hUUWJsWE1INWhtUzA4bkVmMGlKYVUyMGsybVRtTkNyeVh3c3ZxNW4xNzVtTEdmNzhENTE3YUJwWDBLcFUtR1BLTzBKek44dkhDelRuMElOenQ1N0drMnkwN0JCa19TYmMwZURsZGFZVGptLU5kR29td09xc2czTGVXbzN2dnNDLVRXbGZaTEYybmVKbjdQNUhqTkVfcFd6YkFhVElDZ09aWVA1dnA5bk13aW150gHLAUFVX3lxTE0xcExWQU1DMVpkNlBucUI1MmNRRUtmeTNkdVVCcjR0bExUVlA4ZVM5NWJzaVFPb25RME1aRjNRRkZINF82aEMzMi1TdDQ0d29GWUwwRVc5UElqWG5jeERra0Vtblg3OE1lb1ptRjZGRk5KS25SM0E3Y2M0MklVMEJpT0FuRHAxLTFRTmZ0bVFTME95QXUtdExodG1pd1p2b1J0RzU1VnVfSGdsS28tZWpGMzJ0VXpLN2hLZGxNT2dqNUthZmsxMUdHYzZN?oc=5",
+      "s": 2
+     },
+     {
+      "t": "Meesho Shares Hit Record High of Rs 296.50 on Heavy Volume - Equitypandit",
+      "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY0FnRG82WDJLNGZpcVg4eTFqSVJUTXR0ZkVXNjQybjhheU5WZzRtM1BOS01YUzRSeVNndTk4NURrTENUTTAtTTk5b0hJdjJzVmFGWldYaFZsbFY1bFhyMFIweG1CMU5ZelV3bWxxeTBPbV9JNHNOeEl2YjNMUHNaZWVOZG16TGFQam1uMmFCVEpDQQ?oc=5",
+      "s": 2
+     }
+    ]
+   },
+   {
+    "symbol": "PATANJALI",
+    "score": 1.0,
+    "signal": "NEUTRAL",
+    "price": 271.0,
+    "chg": 6.69,
+    "volx": 2.93,
+    "above20": false,
+    "news": [
+     {
+      "t": "Patanjali Foods Shares Slide 8% Intraday on Buyback Jitters - Equitypandit",
+      "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ3paT3RPTFlKSTk2Z3JndHpCWnR2R1VYc0E2V1VpOHV1RnJWeXBwVElpemtPTE16R2pucVZvZGNPcTJnMVVXN0tJZ0tBLUVlb1cwbDVBald0a0pvNGZRWTlnRVpFUi1qdWVVV241VjBNWWtsTWdSaWJ4eGxGOEhreGhIUmpRSmpkYTlvT0xnbTRzUQ?oc=5",
+      "s": 2
+     }
+    ]
+   }
+  ],
+  "negative": [
+   {
+    "symbol": "HDFCBANK",
+    "score": -4.8,
+    "signal": "AVOID/SELL",
+    "price": 842.5,
+    "chg": -0.64,
+    "volx": 0.29,
+    "above20": false,
+    "news": [
+     {
+      "t": "HDFC Bank shares trade lower on first trading day of 2027 - TradingView",
+      "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0ZXUGdSUVpjVDB4MHkxQmFTbWl6U3c2WlpIUnlqdHZucWVEbml5Q3p3RGNyR3ZtSTFJbzZYWGpvZmFMbC1uOEo4eDFUWnBRVjBObXlxeWlvUWVkeXpOdTRVcjV1QU1GZEt4ZGtTdXd1T0pVY2F1OFJsbTJCOHQxc0VjQkNaMDl2ZW5BWWNBSFN1ZFowVnJ5eVBIMk11WUs1cWtvclZ1VjhrMWFDVVM4cDhobko?oc=5",
+      "s": -3
+     },
+     {
+      "t": "HDFC Bank shares slip on first trading session of 2027 - BusinessLine",
+      "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ05DZWZ0dy1JRTZGSno2RzRLLURtUVAyN3BjM2drN3V3YmpnQ2JxZHRBOVVtcVF3ZUFXLTBQNEM1bTRMZTdRdFNPbTJKQTlGNGZNcEttdWoxMXJ3MS14RTBpbll0NXM1RXR5YWFCVDBnek85X1RsUmZTWXNEVnBFRWZuUzhVZG0yZE03YjBuMHZQQkZ3S3BMVUc2eEJxd3o1Z0NxVlFOVWpKN25jN05rc3pJMU80dzEta3owV1BTc2NOX2Z2ejNXVFRqOUNzTDNCeHfSAdgBQVVfeXFMTUJ2VkxoNDUzenAxNkNjS2NLWWhOYWxLbFpKN1V6SC1iWUZ1MzFuckNnam83VUtVOFFWWGxlWG1SdUxzeTJ2Y0JsS0Y5R3FpX1lXeGZJNXVLTjEwZ3VGWUxtZWRsaGwzS0pobXZvdHRDc1F5UzRwU2dlN0I4OHlMNWpHNzAtQ0lyMV8ycVIzaWI0RHpRV09lbTVDaGhKbTBtaU1lYmdld0xRUEpzWkZLdGZQM3VtYk9XdjNjMVBKaG8wc2xlaHVPMXJMeDYzeVFPa0hzZnp0ZXNu?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "CANBK",
+    "score": -2.8,
+    "signal": "AVOID/SELL",
+    "price": 120.53,
+    "chg": 0.05,
+    "volx": 0.34,
+    "above20": false,
+    "news": [
+     {
+      "t": "Canara Bank Q3FY27 Results: Global business up 16.33% to \u20b931,56,620 crore - scanx.trade",
+      "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOE4xY0hyaUlTTnFzN3JhMGxGNm5Gbzd2WXRMOThQY0IwVVdNV3hyU2thc2daZHdnY2FFOTF6VldoWlJILXRfNXlRcWFhV21WU3g5Z1BJQ2YtdVdMSW1nUzNqMzE4NnZTMW9xOThRZjZaZDhvMEFoeVRzZEQxaTJHMmtqTUxydkl2dG1LU1FFZDMtMVlLOWNVUkVZMXplWGhMWjczaXpWWV9wTmlyNWZ3anVjMTV5R2RiSXhlME1RMXBNUQ?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "INDIANB",
+    "score": -2.7,
+    "signal": "AVOID/SELL",
+    "price": 834.5,
+    "chg": -1.24,
+    "volx": 0.22,
+    "above20": false,
+    "news": [
+     {
+      "t": "South Indian Bank Q3FY27 Results: Gross advances up 18.40% to \u20b91,14,572 crore - scanx.trade",
+      "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaWZ1OVRmUFNvRzI2bV9CZWdhMkF3NVotNzgyd1FBeWZ0Y2RjZkZXWml3NEFWblk0aXNtcUdqWTBqaU45YVVwWUNNbm9iMnc0bWdyNzlrVXE3b0V1T0FoRHRDbFBPZGM1U3ljMl9velhROGRNRkpaVV9CT0VuX3RBM1hqb2ctZU9UYnVxa191Vl8wMmtnQlNtUldkNnpKUWJJNHlKY2VrZWZRMmIzT2xsTFVxRk9TejFvSlVNMDhhNA?oc=5",
+      "s": -3
+     }
+    ]
+   },
+   {
+    "symbol": "ETERNAL",
+    "score": -2.3,
+    "signal": "NEG NEWS, price holding",
+    "price": 417.95,
+    "chg": 0.23,
+    "volx": 0.61,
+    "above20": true,
+    "news": [
+     {
+      "t": "Eternal, Urban Company, Honasa shares rally up to 5%, scale fresh highs - Business Standard",
+      "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN3VVcHlFZUFiQlhQYmV0SHNERjNfZUdvbVpFUks3TTZBblR5Xy1YdDlMVDR2OF81N3BMbHdSNTFqeFBJN3E0U2U3Y1dTazFCZUdLYjhoYUNiTkI4UGtodGZVY0hhUFZTMjNyY2ZkVVRCMk14VGlsRENGUEN3N3pJQzRzaVFCcXJNQzNZaXRNU0JJNXdEZldTejlXNnVWZk9ldmd3RXBER3pjREVsb3RaTFhLWW5aZk9RaW5hRUliamJURFBpSjdScHJNNUbSAdIBQVVfeXFMTjJ5ZDJDQjMxVm51c1pkNG5HWHI5bTFDanhvWlhya0hubHBhYkxYY0NULWdSSjluMk5BbkFHQmJ6Y2VqbnRpYzNjb0VPWm5QTE9ud1lkT1BKR3I1TzdLdDd6dEtWY1dacnlNVkhsVlFZYWxSUWhkbm9naFFlbkJwOElBdDN1ejVvaFZsNmFSUEtwQWpUUW1RTzVmbWZUTXYzbHlobHk5VlI3U2RqaVdZdEhiTEdLQ2NpSk5ZemV3cVRacGR2bFA0MVpUQlk2aEh1TF93?oc=5",
+      "s": -3
+     }
+    ]
+   }
+  ]
  }
 }
